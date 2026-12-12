@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 msgctxt "Addon Summary"
-msgid "DOS (DOSBox)"
+msgid "DOS (DOSBox-X)"
 msgstr ""
 
 msgctxt "Addon Description"
