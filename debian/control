@@ -13,5 +13,5 @@ Section: libs
 Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends}, kodi, kodi-game-libretro
 Enhances: kodi
-Description: DOS (DOSBox) core for kodi's retroplayer
- DOS (DOSBox) core for kodi's retroplayer
+Description: DOS (DOSBox-X) core for kodi's retroplayer
+ DOS (DOSBox-X) core for kodi's retroplayer

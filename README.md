@@ -1,4 +1,4 @@
-# DOS (DOSBox)
+# DOS (DOSBox-X)
 
 ### Description
 
@@ -12,7 +12,7 @@ GPLv2
 
 ### Icon
 
-![DOS (DOSBox) icon](game.libretro.dosbox/resources/icon.png)
+![DOS (DOSBox-X) icon](game.libretro.dosbox/resources/icon.png)
 
 ### Fanart
 

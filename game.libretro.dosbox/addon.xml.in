@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.dosbox"
-		name="DOS (DOSBox)"
+		name="DOS (DOSBox-X)"
 		version="4494.0.0.37"
-		provider-name="DOSBox Team">
+		provider-name="DOSBox Team, DOSBox-X Team">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
 	</requires>
@@ -14,7 +14,7 @@
 		<supports_standalone>true</supports_standalone>
 		<supports_disc_control>true</supports_disc_control>
 		<libretro_core>dosbox_libretro</libretro_core>
-		<savestate_features>null</savestate_features>
+		<savestate_features>basic</savestate_features>
 	</extension>
 	<extension point="xbmc.addon.metadata">
 		<license>GPLv2</license>
@@ -25,7 +25,7 @@
 		</assets>
 		<summary lang="cs_CZ">DOS (DOSBox)</summary>
 		<summary lang="da_DK">DOS (DOSBox)</summary>
-		<summary lang="en_GB">DOS (DOSBox)</summary>
+		<summary lang="en_GB">DOS (DOSBox-X)</summary>
 		<summary lang="es_ES">DOS (DOSBox)</summary>
 		<summary lang="ga">DOS (DOSBox)</summary>
 		<summary lang="it_IT">DOS (DOSBox)</summary>
