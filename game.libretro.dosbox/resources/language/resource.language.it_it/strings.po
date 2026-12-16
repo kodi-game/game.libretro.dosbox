@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.dosbox\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-07 11:08+0000\n"
+"PO-Revision-Date: 2026-12-16 06:02+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-dosbox/it_it/>\n"
 "Language: it_it\n"
@@ -15,11 +15,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "DOS (DOSBox-X)"
-msgstr "DOS (DOSBox)"
+msgstr "DOS (DOSBox-X)"
 
 msgctxt "Addon Description"
 msgid "DOSBox emulates an IBM PC compatible computer running MS-DOS.[CR][CR]DOSBox can be configured to run a wide range of DOS games, from CGA/Tandy/PCjr classics up to games from the Quake era."
@@ -55,7 +55,7 @@ msgstr "386"
 
 msgctxt "#30019"
 msgid "386_slow"
-msgstr ""
+msgstr "386_slow"
 
 msgctxt "#30020"
 msgid "486"
@@ -63,39 +63,39 @@ msgstr "486"
 
 msgctxt "#30021"
 msgid "486_slow"
-msgstr ""
+msgstr "486_slow"
 
 msgctxt "#30022"
 msgid "pentium_slow"
-msgstr ""
+msgstr "pentium_slow"
 
 msgctxt "#30023"
 msgid "386_prefetch"
-msgstr ""
+msgstr "386_prefetch"
 
 msgctxt "#30024"
 msgid "sb16"
-msgstr ""
+msgstr "sb16"
 
 msgctxt "#30025"
 msgid "sb1"
-msgstr ""
+msgstr "sb1"
 
 msgctxt "#30026"
 msgid "sb2"
-msgstr ""
+msgstr "sb2"
 
 msgctxt "#30027"
 msgid "sbpro1"
-msgstr ""
+msgstr "sbpro1"
 
 msgctxt "#30028"
 msgid "sbpro2"
-msgstr ""
+msgstr "sbpro2"
 
 msgctxt "#30029"
 msgid "gb"
-msgstr ""
+msgstr "gb"
 
 msgctxt "#30030"
 msgid "Enable IPX networking"
@@ -305,7 +305,7 @@ msgstr "Duplicazione dei fotogrammi (lieve aumento di velocità)"
 
 msgctxt "#30076"
 msgid "Can provide a (very) minor performance benefit by instructing the frontend to present the previous frame again without re-uploading it if there is no new frame. Some drivers might not correctly support this however. If you run into issues where you get a black screen that lasts until your next input, you can disable frame duping as a workaround."
-msgstr "Può offrire un vantaggio (molto) minore in termini di prestazioni, chiedendo al frontend di presentare di nuovo il fotogramma precedente senza ricaricarlo se non c'è un nuovo fotogramma. Alcuni driver potrebbero tuttavia non supportarlo correttamente. Se si verificano schermate nere che durano fino al successivo input, puoi disabilitare la duplicazione dei fotogrammi come soluzione."
+msgstr "Può offrire un vantaggio (molto) minore in termini di prestazioni, chiedendo al frontend di presentare di nuovo il fotogramma precedente senza ricaricarlo se non c'è un nuovo fotogramma. Alcuni driver potrebbero tuttavia non supportarlo correttamente. Se riscontri schermate nere che durano fino al successivo input, puoi disabilitare la duplicazione dei fotogrammi come soluzione alternativa."
 
 msgctxt "#30077"
 msgid "Thread synchronization method"
@@ -313,7 +313,7 @@ msgstr "Metodo di sincronizzazione dei thread"
 
 msgctxt "#30078"
 msgid "\"Wait\" is the recommended method and should work well on most systems. If for some reason it doesn't and you're seeing stutter, setting this to \"spin\" might help (or it might make it worse.) However, \"spin\" will also result in 100% usage on one of your CPU cores. This is \"idle load\" and doesn't increase CPU temperatures by much, but it will prevent the CPU from clocking down which on laptops will affect battery life. "
-msgstr "\"Wait\" è il metodo consigliato e dovrebbe funzionare bene sulla maggior parte dei sistemi. Se per qualche motivo non è così e noti scatti, impostare \"spin\" potrebbe aiutare (o peggiorare le cose). Tuttavia \"spin\" comporta anche un utilizzo del 100% di uno dei core della CPU. È un 'carico a vuoto' e non aumenta di molto le temperature della CPU, ma impedisce alla CPU di ridurre la frequenza, il che sui portatili influisce sulla durata della batteria. "
+msgstr "\"Wait\" è il metodo consigliato e dovrebbe funzionare bene sulla maggior parte dei sistemi. Se per qualche motivo non è così e noti scatti, impostare \"spin\" potrebbe aiutare (o peggiorare le cose). Tuttavia \"spin\" comporta anche un utilizzo del 100% di uno dei core della CPU. È un \"carico a vuoto\" e non aumenta di molto le temperature della CPU, ma impedisce alla CPU di ridurre la frequenza, il che sui portatili influisce sulla durata della batteria. "
 
 msgctxt "#30079"
 msgid "wait"
@@ -513,7 +513,7 @@ msgstr "tardivo"
 
 msgctxt "#30128"
 msgid "early"
-msgstr "anticipato"
+msgstr "precoce"
 
 msgctxt "#30129"
 msgid "3dfx Voodoo emulation (restart)"
@@ -1267,7 +1267,7 @@ msgstr "Correzione delle proporzioni"
 
 msgctxt "#30314"
 msgid "When enabled, the aspect ratio will match that of a CRT monitor. This is required for non-square pixel resolutions to look as intended. Disable this if you want unscaled square pixel aspect ratios (at the cost of a squashed or stretched image), or if the result looks clearly wrong (games that use 640x350 for example will look stretched with this enabled.)"
-msgstr "Se abilitata, le proporzioni corrispondono a quelle di un monitor CRT. Necessario perché le risoluzioni con pixel non quadrati appaiano come previsto. Disabilitala se vuoi proporzioni con pixel quadrati non scalati (a costo di un'immagine schiacciata o stirata), o se il risultato appare chiaramente sbagliato (ad esempio i giochi che usano 640x350 appariranno stirati con questa opzione abilitata)"
+msgstr "Se abilitata, le proporzioni corrispondono a quelle di un monitor CRT. Necessario perché le risoluzioni con pixel non quadrati appaiano come previsto. Disabilitala se vuoi proporzioni con pixel quadrati non scalati (a costo di un'immagine schiacciata o stirata), o se il risultato appare chiaramente sbagliato (ad esempio i giochi che usano 640x350 appariranno stirati con questa opzione abilitata.)"
 
 msgctxt "#30315"
 msgid "DOSBox scaler"
@@ -2659,7 +2659,7 @@ msgstr "OPL-3 Gold (AdLib Gold / OPL-3 / Yamaha YMF262)"
 
 msgctxt "#30662"
 msgid "SoundBlaster OPL provider"
-msgstr "Provider OPL della SoundBlaster"
+msgstr "Fornitore OPL della SoundBlaster"
 
 msgctxt "#30663"
 msgid "\"Nuked OPL3\" is a cycle-accurate OPL3 (YMF262) emulator. It offers the best quality, but is quite demanding on the CPU. \"Compat\" is the next best option. It is less accurate, but also less demanding."
@@ -2773,7 +2773,7 @@ msgid ""
 "The libretro driver forwards MIDI to the frontend, in which case you need to configure MIDI output there."
 msgstr ""
 "Il driver di emulazione MT-32 usa Munt e richiede le ROM corrette nella cartella di sistema del frontend.\n"
-"Il driver SC-55 usa Nuked-SC55 (da DOSBox Pure) e richiede le ROM di un modulo della famiglia Roland SC-55 (ROM1.BIN, ROM2.BIN e i file WAVEROM) in una cartella SC-55 dentro la cartella di sistema, o uno ZIP di essi chiamato SC-55.ZIP.\n"
+"Il driver SC-55 usa Nuked-SC55 (da DOSBox Pure) e richiede le ROM di un modulo della famiglia Roland SC-55 (ROM1.BIN, ROM2.BIN e i file WAVEROM) in una cartella SC-55 dentro la cartella di sistema, o uno ZIP di essi chiamato SC-55.zip.\n"
 "Per BASSMIDI devi scaricare le librerie BASS e BASSMIDI per il tuo sistema operativo da https://www.un4seen.com e collocarle nella cartella di sistema del frontend.\n"
 "Il driver libretro inoltra il MIDI al frontend, nel qual caso devi configurare lì l'uscita MIDI."
 
@@ -3635,11 +3635,11 @@ msgstr "Un hack che permette ad alcuni giochi di flipper di mostrare l'intero ta
 
 msgctxt "#30900"
 msgid "on"
-msgstr "attivato"
+msgstr "on"
 
 msgctxt "#30901"
 msgid "off"
-msgstr "disattivato"
+msgstr "off"
 
 msgctxt "#30902"
 msgid "Initial mode"
@@ -3647,7 +3647,7 @@ msgstr "Modalità iniziale"
 
 msgctxt "#30903"
 msgid "Whether or not to start with pinhack toggled on or off. It can be toggled on and off at any point with the Insert key."
-msgstr "Se avviare con pinhack attivato o disattivato. Può essere attivato e disattivato in qualsiasi momento con il tasto Ins."
+msgstr "Se avviare con pinhack attivato o disattivato. Può essere attivato e disattivato in qualsiasi momento con il tasto Inserisci."
 
 msgctxt "#30904"
 msgid "activated"
@@ -3887,7 +3887,7 @@ msgstr "Metodo di uscita"
 
 msgctxt "#30963"
 msgid "Where to send log output. \"Frontend\" will send it to the frontend, while \"stdout/stderr\" will print it to standard output or standard error (warnings and errors go to stderr, debug and informational messages to stdout.)"
-msgstr "Dove inviare l'output del log. \"Frontend\" lo invierà al frontend, mentre \"stdout/stderr\" lo stamperà sullo standard output o standard error (avvisi ed errori vanno su stderr, messaggi di debug e informativi su stdout)"
+msgstr "Dove inviare l'output del registro. \"Frontend\" lo invierà al frontend, mentre \"stdout/stderr\" lo stamperà sullo standard output o standard error (avvisi ed errori vanno su stderr, messaggi di debug e informativi su stdout.)"
 
 msgctxt "#30964"
 msgid "frontend"
