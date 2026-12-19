@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.dosbox\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-16 21:23+0000\n"
+"PO-Revision-Date: 2026-12-19 09:59+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-dosbox/es_es/>\n"
 "Language: es_es\n"
@@ -397,7 +397,7 @@ msgstr "Cuando un ZIP contiene varios programas, o sus programas están en una i
 
 msgctxt "#30099"
 msgid "Enable overlay file system (restart)"
-msgstr "Activar sistema de archivos superpuesto (reinicio)"
+msgstr "Activar sistema de archivos superpuesto (reiniciar)"
 
 msgctxt "#30100"
 msgid "Enable overlay file system to redirect filesystem changes to the save directory. Disable if you have problems starting some games."
@@ -413,7 +413,7 @@ msgstr "Configuración de la tarjeta de vídeo emulada."
 
 msgctxt "#30103"
 msgid "Emulated machine (restart)"
-msgstr "Máquina emulada (reinicio)"
+msgstr "Máquina emulada (reiniciar)"
 
 msgctxt "#30104"
 msgid "The type of video hardware DOSBox will emulate."
@@ -517,7 +517,7 @@ msgstr "temprano"
 
 msgctxt "#30129"
 msgid "3dfx Voodoo emulation (restart)"
-msgstr "Emulación 3dfx Voodoo (reinicio)"
+msgstr "Emulación 3dfx Voodoo (reiniciar)"
 
 msgctxt "#30130"
 msgid ""
@@ -537,7 +537,7 @@ msgstr "ninguno"
 
 msgctxt "#30133"
 msgid "Voodoo memory size (restart)"
-msgstr "Tamaño de memoria Voodoo (reinicio)"
+msgstr "Tamaño de memoria Voodoo (reiniciar)"
 
 msgctxt "#30134"
 msgid "The amount of memory that the emulated Voodoo card has. 4MB is the standard memory configuration for the original Voodoo. 12MB is a non-standard configuration."
@@ -561,7 +561,7 @@ msgstr "Especificaciones de CPU y RAM del PC DOS emulado."
 
 msgctxt "#30139"
 msgid "Memory size (restart)"
-msgstr "Tamaño de memoria (reinicio)"
+msgstr "Tamaño de memoria (reiniciar)"
 
 msgctxt "#30140"
 msgid "The amount of memory that the emulated machine has. This value is best left at its default to avoid problems with some games, though few games might require a higher value."
