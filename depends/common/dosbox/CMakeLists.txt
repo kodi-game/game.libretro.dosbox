@@ -48,22 +48,22 @@ if(CORE_SYSTEM_NAME STREQUAL windows)
 
   set(BUILD_COMMAND ${MINGW_MAKE}
                     -C libretro
-                    -f Makefile.libretro
+                    -f Makefile
                     ${build_job_count}
                     ${LIBRETRO_DEBUG}
                     GIT_VERSION=
                     MSYSTEM=${MSYSTEM}
                     platform=win
-                    BUNDLED_SDL=1)
+                    )
 elseif(CORE_SYSTEM_NAME STREQUAL linux)
   set(BUILD_COMMAND $(MAKE)
                     -C libretro
-                    -f Makefile.libretro
+                    -f Makefile
                     ${build_job_count}
                     ${LIBRETRO_DEBUG}
                     GIT_VERSION=
                     platform=unix
-                    BUNDLED_SDL=1)
+                    )
 elseif(CORE_SYSTEM_NAME STREQUAL osx)
   set(LIBRETRO_CROSS_COMPILE CROSS_COMPILE=1)
   string(TOLOWER "${CMAKE_HOST_SYSTEM_PROCESSOR}" LIBRETRO_HOST_CPU)
@@ -91,7 +91,7 @@ elseif(CORE_SYSTEM_NAME STREQUAL osx)
   endif()
   set(BUILD_COMMAND $(MAKE)
                     -C libretro
-                    -f Makefile.libretro
+                    -f Makefile
                     ${build_job_count}
                     ${LIBRETRO_DEBUG}
                     CC=${CMAKE_C_COMPILER}
@@ -106,7 +106,7 @@ elseif(CORE_SYSTEM_NAME STREQUAL osx)
                     LIBRETRO_APPLE_PLATFORM=${CPU}-apple-macos${CMAKE_OSX_DEPLOYMENT_TARGET}
                     platform=osx
                     ${PLATFORM_CMAKE_OPTIONS}
-                    BUNDLED_SDL=1)
+                    )
 elseif(CORE_SYSTEM_NAME STREQUAL ios OR CORE_SYSTEM_NAME STREQUAL darwin_embedded)
   if(CORE_PLATFORM_NAME STREQUAL ios)
     set(LIBRETRO_SONAME dosbox_libretro_ios${CMAKE_SHARED_LIBRARY_SUFFIX})
@@ -117,22 +117,22 @@ elseif(CORE_SYSTEM_NAME STREQUAL ios OR CORE_SYSTEM_NAME STREQUAL darwin_embedde
     endif()
     set(BUILD_COMMAND IOSSDK=${CMAKE_OSX_SYSROOT} $(MAKE)
                                                   -C libretro
-                                                  -f Makefile.libretro
+                                                  -f Makefile
                                                   ${build_job_count}
                                                   ${LIBRETRO_DEBUG}
                                                   GIT_VERSION=
                                                   platform=${PLATFORM}
-                                                  BUNDLED_SDL=1)
+                                                  )
   elseif(CORE_PLATFORM_NAME STREQUAL tvos)
     set(LIBRETRO_SONAME dosbox_libretro_tvos${CMAKE_SHARED_LIBRARY_SUFFIX})
     set(BUILD_COMMAND IOSSDK=${CMAKE_OSX_SYSROOT} $(MAKE)
                                                   -C libretro
-                                                  -f Makefile.libretro
+                                                  -f Makefile
                                                   ${build_job_count}
                                                   ${LIBRETRO_DEBUG}
                                                   GIT_VERSION=
                                                   platform=tvos-arm64
-                                                  BUNDLED_SDL=1)
+                                                  )
   endif()
 elseif(CORE_SYSTEM_NAME STREQUAL android)
   if(NOT NDKROOT)
@@ -155,34 +155,17 @@ elseif(CORE_SYSTEM_NAME STREQUAL android)
                                     NDK_LIBS_OUT=${PROJECT_SOURCE_DIR}/${LIBRETRO_BINARY_DIR}
                                     V=1
                                     V7NEONOPTIMIZATION=1
-                                    BUNDLED_SDL=1
+                                    
                     && cp ${PROJECT_SOURCE_DIR}/${LIBRETRO_BINARY_DIR}/${PLATFORM}/${LIBRETRO_JNISONAME} ${PROJECT_SOURCE_DIR}/${LIBRETRO_BINARY_DIR}/${LIBRETRO_SONAME})
 elseif(CORE_SYSTEM_NAME STREQUAL freebsd)
   set(BUILD_COMMAND $(MAKE)
                     -C libretro
-                    -f Makefile.libretro
+                    -f Makefile
                     ${build_job_count}
                     ${LIBRETRO_DEBUG}
                     GIT_VERSION=
                     platform=unix
-                    BUNDLED_SDL=1)
-elseif(CORE_SYSTEM_NAME STREQUAL wasm)
-  # Kodi loads cores with dlopen(), so the emscripten platform has to link a
-  # side module, with the core's own libretro-common (STATIC_LINKING=0).
-  set(BUILD_COMMAND $(MAKE)
-                    -C libretro
-                    -f Makefile.libretro
-                    ${build_job_count}
-                    ${LIBRETRO_DEBUG}
-                    "CC=${CMAKE_C_COMPILER} -pthread -fPIC"
-                    "CXX=${CMAKE_CXX_COMPILER} -pthread -fPIC"
-                    AR=${CMAKE_AR}
-                    "LDFLAGS=-pthread -sSIDE_MODULE=1"
-                    GIT_VERSION=
-                    platform=emscripten
-                    STATIC_LINKING=0
-                    TARGET=${LIBRETRO_SONAME}
-                    BUNDLED_SDL=1)
+                    )
 else()
   message(FATAL_ERROR "${PROJECT_NAME} - Unknown system: ${CORE_SYSTEM_NAME}")
 endif()
