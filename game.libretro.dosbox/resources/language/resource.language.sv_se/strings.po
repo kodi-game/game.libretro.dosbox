@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.dosbox\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-23 06:36+0000\n"
+"PO-Revision-Date: 2026-12-26 11:37+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-dosbox/sv_se/>\n"
 "Language: sv_se\n"
@@ -23,7 +23,7 @@ msgstr "DOS (DOSBox)"
 
 msgctxt "Addon Description"
 msgid "DOSBox emulates an IBM PC compatible computer running MS-DOS.[CR][CR]DOSBox can be configured to run a wide range of DOS games, from CGA/Tandy/PCjr classics up to games from the Quake era."
-msgstr "DOSBox emulerar en IBM PC-kompatibel dator som kör MS-DOS.[CR][CR]DOSBox kan konfigureras för att köra ett brett utbud av DOS-spel, från CGA/Tandy/PCjr-klassiker till spel från Quake-eran."
+msgstr "DOSBox emulerar en IBM PC-kompatibel dator som kör MS-DOS.[CR][CR]DOSBox kan konfigureras för att köra ett brett utbud av DOS-spel, från klassiker för CGA, Tandy och PCjr till spel från Quake-eran."
 
 msgctxt "#30007"
 msgid "CPU core"
@@ -273,7 +273,7 @@ msgstr "Metod för trådsynkronisering"
 
 msgctxt "#30078"
 msgid "\"Wait\" is the recommended method and should work well on most systems. If for some reason it doesn't and you're seeing stutter, setting this to \"spin\" might help (or it might make it worse.) However, \"spin\" will also result in 100% usage on one of your CPU cores. This is \"idle load\" and doesn't increase CPU temperatures by much, but it will prevent the CPU from clocking down which on laptops will affect battery life. "
-msgstr "\"wait\" är den rekommenderade metoden och bör fungera bra på de flesta system. Om den av någon anledning inte fungerar och bilden rycker kan \"spin\" hjälpa (eller göra det värre). \"spin\" belastar också en av processorkärnorna till 100 %. Det är en vilobelastning som inte höjer processortemperaturen särskilt mycket, men förhindrar att processorn sänker klockfrekvensen. På bärbara datorer påverkar det batteritiden. "
+msgstr "”Wait” rekommenderas och bör fungera bra på de flesta system. Om det av någon anledning inte fungerar och bilden rycker kan ”spin” hjälpa, men det kan också göra problemet värre. ”Spin” belastar en av processorkärnorna till 100 %. Det är en vilobelastning som inte höjer processortemperaturen särskilt mycket, men hindrar processorn från att sänka klockfrekvensen. På bärbara datorer påverkar det batteritiden. "
 
 msgctxt "#30079"
 msgid "wait"
@@ -301,7 +301,7 @@ msgstr "När en DOS-körbar fil läses in direkt i stället för en .conf-fil ka
 
 msgctxt "#30085"
 msgid "content directory"
-msgstr "content directory"
+msgstr "innehållskatalog"
 
 msgctxt "#30086"
 msgid "parent directory of content"
@@ -855,7 +855,7 @@ msgstr "Läge för CPU-cykler"
 
 msgctxt "#30221"
 msgid "Method to determine the amount of emulated CPU cycles per millisecond. \"Fixed\" mode emulates the amount of cycles you have set. \"Max\" mode will emulate as many cycles as possible, depending on the limits you have set. You can configure a maximum CPU load percentage as well as a cycle amount as limits. \"Auto\" will emulate the fixed cycle amount set in the \"real mode\" cycles options when running real mode games, while for protected mode games it will switch to \"max\" mode. \"Fixed\" mode in combination with an appropriate cycle amount is the most compatible setting, as \"auto\" and \"max\" have issues on many systems."
-msgstr "Metod för att bestämma antalet emulerade CPU-cykler per millisekund. I läget \"fast\" emuleras det inställda antalet cykler. I läget \"maximalt\" emuleras så många cykler som möjligt, inom de angivna gränserna. Du kan ange både en maximal CPU-belastning i procent och ett maxvärde för antalet cykler. I läget \"auto\" används det fasta cykelantalet från inställningarna för realläge när spel i realläge körs, medan spel i skyddat läge använder läget \"maximalt\". Läget \"fast\" med ett lämpligt cykelantal är mest kompatibelt, eftersom \"auto\" och \"maximalt\" orsakar problem på många system."
+msgstr "Metod för att bestämma antalet emulerade CPU-cykler per millisekund. I läget ”fixed” emuleras det inställda antalet cykler. I läget ”max” emuleras så många cykler som möjligt inom de angivna gränserna. Du kan ange både en maximal CPU-belastning i procent och ett högsta antal cykler. I läget ”auto” används det fasta cykelantalet för realläge när spel i realläge körs, medan spel i skyddat läge använder läget ”max”. Läget ”fixed” med ett lämpligt cykelantal är mest kompatibelt, eftersom ”auto” och ”max” har problem på många system."
 
 msgctxt "#30222"
 msgid "fixed"
@@ -963,7 +963,7 @@ msgstr "Maxgräns för CPU-cykler"
 
 msgctxt "#30248"
 msgid "Limit the maximum amount of CPU cycles used when using \"max\" mode."
-msgstr "Begränsa det högsta antalet CPU-cykler som används i läget \"maximalt\"."
+msgstr "Begränsa det högsta antalet CPU-cykler som används i läget ”max”."
 
 msgctxt "#30249"
 msgid "10%"
@@ -1227,7 +1227,7 @@ msgstr "Korrigering av bildförhållande"
 
 msgctxt "#30314"
 msgid "When enabled, the aspect ratio will match that of a CRT monitor. This is required for non-square pixel resolutions to look as intended. Disable this if you want unscaled square pixel aspect ratios (at the cost of a squashed or stretched image), or if the result looks clearly wrong (games that use 640x350 for example will look stretched with this enabled.)"
-msgstr "Påslaget ger bildskärmen CRT:ns bildförhållande, vilket behövs för att upplösningar med icke-kvadratiska bildpunkter ska visas rätt. Stäng av det om du vill ha oskalade, kvadratiska bildpunkter, även om bilden då kan bli hoptryckt eller utdragen. Stäng också av om resultatet ser fel ut (spel i 640 × 350 blir till exempel utdragna när alternativet är på.)"
+msgstr "När alternativet är aktiverat får bilden samma bildförhållande som på en CRT-skärm. Det behövs för att upplösningar med icke-kvadratiska bildpunkter ska visas som avsett. Inaktivera det om du vill ha oskalade, kvadratiska bildpunkter, även om bilden då kan bli hoptryckt eller utdragen. Inaktivera det också om resultatet ser fel ut (spel i 640 × 350 blir till exempel utdragna när alternativet är aktiverat)."
 
 msgctxt "#30315"
 msgid "DOSBox scaler"
@@ -1235,7 +1235,7 @@ msgstr "DOSBox-skalare"
 
 msgctxt "#30316"
 msgid "Built-in, CPU-based DOSBox scalers. These are provided here only as a last resort. You should generally set this to \"none\" and instead use the scaling options and shaders that are provided by your frontend."
-msgstr "Inbyggda, processorbaserade skalare i DOSBox. De finns bara som en sista utväg. I vanliga fall bör du välja ”ingen” här och i stället använda skalningsalternativen och shaderprogrammen i ditt gränssnitt."
+msgstr "Inbyggda, processorbaserade skalningsfunktioner i DOSBox. De finns bara som en sista utväg. I vanliga fall bör du välja ”none” här och i stället använda skalningsalternativen och skuggningseffekterna i gränssnittet."
 
 msgctxt "#30317"
 msgid "advmame2x"
@@ -2623,7 +2623,7 @@ msgstr "OPL-implementation för Sound Blaster"
 
 msgctxt "#30663"
 msgid "\"Nuked OPL3\" is a cycle-accurate OPL3 (YMF262) emulator. It offers the best quality, but is quite demanding on the CPU. \"Compat\" is the next best option. It is less accurate, but also less demanding."
-msgstr "”Nuked OPL3” är en cykeltrogen emulator för OPL3 (YMF262). Den ger bäst ljudkvalitet men belastar processorn ganska mycket. ”Kompatibelt läge” är det näst bästa alternativet. Det är mindre exakt men belastar också processorn mindre."
+msgstr "”Nuked OPL3” är en cykeltrogen emulator för OPL3 (YMF262). Den ger bäst kvalitet men belastar processorn ganska mycket. ”Compat” är det näst bästa alternativet. Det är mindre exakt men belastar också processorn mindre."
 
 msgctxt "#30664"
 msgid "Nuked OPL3"
@@ -3465,7 +3465,7 @@ msgid ""
 "Gen 2: Re-orders the LA32 output bits as in the later generations MT-32 and CM-32Ls."
 msgstr ""
 "Hög kvalitet: Skapar sampel med dubbla volymen, utan speciallösningar. Högre kvalitet än den fysiska maskinvaran.\n"
-"Ren: Skapar sampel som exakt motsvarar bitarna från den emulerade LA32-enheten. Har bättre överstyrningsegenskaper än DAC-lägena med speciallösningar (sampel klipps helt enkelt inom intervallet). Risken för överstyrning är mycket mindre än i andra lägen. Volymen är hälften av volymen i de andra lägena.\n"
+"Ren: Skapar sampel som exakt motsvarar bitarna från den emulerade LA32-enheten. Har bättre överstyrningsegenskaper än DAC-lägena med speciallösningar (sampel begränsas helt enkelt till intervallet). Risken för överstyrning är mycket mindre än i andra lägen. Volymen är hälften av volymen i de andra lägena.\n"
 "Generation 1: Ändrar ordningen på LA32-enhetens utdatabitar enligt den första generationens MT-32.\n"
 "Generation 2: Ändrar ordningen på LA32-enhetens utdatabitar enligt de senare generationerna av MT-32 och CM-32L."
 
