@@ -81,6 +81,214 @@ msgctxt "#30307"
 msgid "20000"
 msgstr "20000"
 
+msgctxt "#30971"
+msgid "Machine (restart)"
+msgstr ""
+
+msgctxt "#30972"
+msgid "Memory in MB (restart)"
+msgstr ""
+
+msgctxt "#30973"
+msgid "CPU core (restart)"
+msgstr ""
+
+msgctxt "#30974"
+msgid "dynamic"
+msgstr ""
+
+msgctxt "#30975"
+msgid "CPU type (restart)"
+msgstr ""
+
+msgctxt "#30976"
+msgid "pentium"
+msgstr ""
+
+msgctxt "#30977"
+msgid "pentium_mmx"
+msgstr ""
+
+msgctxt "#30978"
+msgid "ppro_slow"
+msgstr ""
+
+msgctxt "#30979"
+msgid "pentium_ii"
+msgstr ""
+
+msgctxt "#30980"
+msgid "286"
+msgstr ""
+
+msgctxt "#30981"
+msgid "8086"
+msgstr ""
+
+msgctxt "#30982"
+msgid "CPU cycles (restart)"
+msgstr ""
+
+msgctxt "#30983"
+msgid "50000"
+msgstr ""
+
+msgctxt "#30984"
+msgid "200000"
+msgstr ""
+
+msgctxt "#30985"
+msgid "Sound Blaster (restart)"
+msgstr ""
+
+msgctxt "#30986"
+msgid "ess1688"
+msgstr ""
+
+msgctxt "#30987"
+msgid "Gravis Ultrasound (restart)"
+msgstr ""
+
+msgctxt "#30988"
+msgid "XMS memory (restart)"
+msgstr ""
+
+msgctxt "#30989"
+msgid "EMS memory (restart)"
+msgstr ""
+
+msgctxt "#30990"
+msgid "Upper memory blocks (restart)"
+msgstr ""
+
+msgctxt "#30991"
+msgid "DOS keyboard layout (restart)"
+msgstr ""
+
+msgctxt "#30992"
+msgid "us"
+msgstr ""
+
+msgctxt "#30993"
+msgid "uk"
+msgstr ""
+
+msgctxt "#30994"
+msgid "fr"
+msgstr ""
+
+msgctxt "#30995"
+msgid "gr"
+msgstr ""
+
+msgctxt "#30996"
+msgid "it"
+msgstr ""
+
+msgctxt "#30997"
+msgid "sp"
+msgstr ""
+
+msgctxt "#30998"
+msgid "be"
+msgstr ""
+
+msgctxt "#30999"
+msgid "sf"
+msgstr ""
+
+msgctxt "#31000"
+msgid "sg"
+msgstr ""
+
+msgctxt "#31001"
+msgid "nl"
+msgstr ""
+
+msgctxt "#31002"
+msgid "dk"
+msgstr ""
+
+msgctxt "#31003"
+msgid "sv"
+msgstr ""
+
+msgctxt "#31004"
+msgid "su"
+msgstr ""
+
+msgctxt "#31005"
+msgid "po"
+msgstr ""
+
+msgctxt "#31006"
+msgid "br"
+msgstr ""
+
+msgctxt "#31007"
+msgid "pl"
+msgstr ""
+
+msgctxt "#31008"
+msgid "cz"
+msgstr ""
+
+msgctxt "#31009"
+msgid "hu"
+msgstr ""
+
+msgctxt "#31010"
+msgid "ru"
+msgstr ""
+
+msgctxt "#31011"
+msgid "MIDI (restart)"
+msgstr ""
+
+msgctxt "#31012"
+msgid "soundfont"
+msgstr ""
+
+msgctxt "#31013"
+msgid "mt32"
+msgstr ""
+
+msgctxt "#31014"
+msgid "retroarch"
+msgstr ""
+
+msgctxt "#31015"
+msgid "Gamepad as joystick (left stick, A and B)"
+msgstr ""
+
+msgctxt "#31016"
+msgid "Frame rate (60, or the emulated monitor's, such as 70 Hz VGA, for VRR displays)"
+msgstr ""
+
+#~ msgctxt "#30001"
+#~ msgid "Enable core-options"
+#~ msgstr "Abilita le opzioni core"
+
+#~ msgctxt "#30002"
+#~ msgid "Enable advanced core-options"
+#~ msgstr "Abilita le opzioni core avanzate"
+
+#~ msgctxt "#30003"
+#~ msgid "Emulated machine"
+#~ msgstr "Macchina emulata"
+
+#~ msgctxt "#30004"
+#~ msgid "Scaler"
+#~ msgstr "Scaler"
+
+#~ msgctxt "#30005"
+#~ msgid "Gamepad emulated mouse"
+#~ msgstr "Mouse emulato con gamepad"
+
+#~ msgctxt "#30006"
+#~ msgid "Gamepad emulated deadzone"
+#~ msgstr "Zona morta emulata dal gamepad"
+
 #~ msgctxt "#30007"
 #~ msgid "CPU core"
 #~ msgstr "Core CPU"
@@ -88,6 +296,26 @@ msgstr "20000"
 #~ msgctxt "#30008"
 #~ msgid "CPU type"
 #~ msgstr "Tipo CPU"
+
+#~ msgctxt "#30009"
+#~ msgid "CPU cycle mode"
+#~ msgstr "Modalità ciclo CPU"
+
+#~ msgctxt "#30010"
+#~ msgid "CPU cycle multiplier"
+#~ msgstr "Moltiplicatore ciclo CPU"
+
+#~ msgctxt "#30011"
+#~ msgid "CPU cycles"
+#~ msgstr "Cicli CPU"
+
+#~ msgctxt "#30012"
+#~ msgid "Sound Blaster type"
+#~ msgstr "Tipo Sound Blaster"
+
+#~ msgctxt "#30013"
+#~ msgid "Enable PC-Speaker"
+#~ msgstr "Abilita altoparlante PC"
 
 #~ msgctxt "#30014"
 #~ msgid "normal2x"
@@ -3916,50 +4144,6 @@ msgstr "20000"
 #~ msgctxt "#30970"
 #~ msgid "errors"
 #~ msgstr "errori"
-
-#~ msgctxt "#30001"
-#~ msgid "Enable core-options"
-#~ msgstr "Abilita le opzioni core"
-
-#~ msgctxt "#30002"
-#~ msgid "Enable advanced core-options"
-#~ msgstr "Abilita le opzioni core avanzate"
-
-#~ msgctxt "#30003"
-#~ msgid "Emulated machine"
-#~ msgstr "Macchina emulata"
-
-#~ msgctxt "#30004"
-#~ msgid "Scaler"
-#~ msgstr "Scaler"
-
-#~ msgctxt "#30005"
-#~ msgid "Gamepad emulated mouse"
-#~ msgstr "Mouse emulato con gamepad"
-
-#~ msgctxt "#30006"
-#~ msgid "Gamepad emulated deadzone"
-#~ msgstr "Zona morta emulata dal gamepad"
-
-#~ msgctxt "#30009"
-#~ msgid "CPU cycle mode"
-#~ msgstr "Modalità ciclo CPU"
-
-#~ msgctxt "#30010"
-#~ msgid "CPU cycle multiplier"
-#~ msgstr "Moltiplicatore ciclo CPU"
-
-#~ msgctxt "#30011"
-#~ msgid "CPU cycles"
-#~ msgstr "Cicli CPU"
-
-#~ msgctxt "#30012"
-#~ msgid "Sound Blaster type"
-#~ msgstr "Tipo Sound Blaster"
-
-#~ msgctxt "#30013"
-#~ msgid "Enable PC-Speaker"
-#~ msgstr "Abilita altoparlante PC"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"

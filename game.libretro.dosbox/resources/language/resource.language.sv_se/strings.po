@@ -41,6 +41,26 @@ msgctxt "#30020"
 msgid "486"
 msgstr "486"
 
+msgctxt "#30024"
+msgid "sb16"
+msgstr "sb16"
+
+msgctxt "#30025"
+msgid "sb1"
+msgstr "sb1"
+
+msgctxt "#30026"
+msgid "sb2"
+msgstr "sb2"
+
+msgctxt "#30028"
+msgid "sbpro2"
+msgstr "sbpro2"
+
+msgctxt "#30029"
+msgid "gb"
+msgstr "gb"
+
 msgctxt "#30223"
 msgid "max"
 msgstr "maximalt"
@@ -61,6 +81,214 @@ msgctxt "#30307"
 msgid "20000"
 msgstr "20000"
 
+msgctxt "#30971"
+msgid "Machine (restart)"
+msgstr ""
+
+msgctxt "#30972"
+msgid "Memory in MB (restart)"
+msgstr ""
+
+msgctxt "#30973"
+msgid "CPU core (restart)"
+msgstr ""
+
+msgctxt "#30974"
+msgid "dynamic"
+msgstr ""
+
+msgctxt "#30975"
+msgid "CPU type (restart)"
+msgstr ""
+
+msgctxt "#30976"
+msgid "pentium"
+msgstr ""
+
+msgctxt "#30977"
+msgid "pentium_mmx"
+msgstr ""
+
+msgctxt "#30978"
+msgid "ppro_slow"
+msgstr ""
+
+msgctxt "#30979"
+msgid "pentium_ii"
+msgstr ""
+
+msgctxt "#30980"
+msgid "286"
+msgstr ""
+
+msgctxt "#30981"
+msgid "8086"
+msgstr ""
+
+msgctxt "#30982"
+msgid "CPU cycles (restart)"
+msgstr ""
+
+msgctxt "#30983"
+msgid "50000"
+msgstr ""
+
+msgctxt "#30984"
+msgid "200000"
+msgstr ""
+
+msgctxt "#30985"
+msgid "Sound Blaster (restart)"
+msgstr ""
+
+msgctxt "#30986"
+msgid "ess1688"
+msgstr ""
+
+msgctxt "#30987"
+msgid "Gravis Ultrasound (restart)"
+msgstr ""
+
+msgctxt "#30988"
+msgid "XMS memory (restart)"
+msgstr ""
+
+msgctxt "#30989"
+msgid "EMS memory (restart)"
+msgstr ""
+
+msgctxt "#30990"
+msgid "Upper memory blocks (restart)"
+msgstr ""
+
+msgctxt "#30991"
+msgid "DOS keyboard layout (restart)"
+msgstr ""
+
+msgctxt "#30992"
+msgid "us"
+msgstr ""
+
+msgctxt "#30993"
+msgid "uk"
+msgstr ""
+
+msgctxt "#30994"
+msgid "fr"
+msgstr ""
+
+msgctxt "#30995"
+msgid "gr"
+msgstr ""
+
+msgctxt "#30996"
+msgid "it"
+msgstr ""
+
+msgctxt "#30997"
+msgid "sp"
+msgstr ""
+
+msgctxt "#30998"
+msgid "be"
+msgstr ""
+
+msgctxt "#30999"
+msgid "sf"
+msgstr ""
+
+msgctxt "#31000"
+msgid "sg"
+msgstr ""
+
+msgctxt "#31001"
+msgid "nl"
+msgstr ""
+
+msgctxt "#31002"
+msgid "dk"
+msgstr ""
+
+msgctxt "#31003"
+msgid "sv"
+msgstr ""
+
+msgctxt "#31004"
+msgid "su"
+msgstr ""
+
+msgctxt "#31005"
+msgid "po"
+msgstr ""
+
+msgctxt "#31006"
+msgid "br"
+msgstr ""
+
+msgctxt "#31007"
+msgid "pl"
+msgstr ""
+
+msgctxt "#31008"
+msgid "cz"
+msgstr ""
+
+msgctxt "#31009"
+msgid "hu"
+msgstr ""
+
+msgctxt "#31010"
+msgid "ru"
+msgstr ""
+
+msgctxt "#31011"
+msgid "MIDI (restart)"
+msgstr ""
+
+msgctxt "#31012"
+msgid "soundfont"
+msgstr ""
+
+msgctxt "#31013"
+msgid "mt32"
+msgstr ""
+
+msgctxt "#31014"
+msgid "retroarch"
+msgstr ""
+
+msgctxt "#31015"
+msgid "Gamepad as joystick (left stick, A and B)"
+msgstr ""
+
+msgctxt "#31016"
+msgid "Frame rate (60, or the emulated monitor's, such as 70 Hz VGA, for VRR displays)"
+msgstr ""
+
+#~ msgctxt "#30001"
+#~ msgid "Enable core-options"
+#~ msgstr "Aktivera kärnalternativ"
+
+#~ msgctxt "#30002"
+#~ msgid "Enable advanced core-options"
+#~ msgstr "Aktivera avancerade kärnalternativ"
+
+#~ msgctxt "#30003"
+#~ msgid "Emulated machine"
+#~ msgstr "Emulerad maskin"
+
+#~ msgctxt "#30004"
+#~ msgid "Scaler"
+#~ msgstr "Skalare"
+
+#~ msgctxt "#30005"
+#~ msgid "Gamepad emulated mouse"
+#~ msgstr "Gamepad-emulerad mus"
+
+#~ msgctxt "#30006"
+#~ msgid "Gamepad emulated deadzone"
+#~ msgstr "Gamepad-emulerad dödzon"
+
 #~ msgctxt "#30007"
 #~ msgid "CPU core"
 #~ msgstr "CPU-kärna"
@@ -69,6 +297,26 @@ msgstr "20000"
 #~ msgid "CPU type"
 #~ msgstr "CPU-typ"
 
+#~ msgctxt "#30009"
+#~ msgid "CPU cycle mode"
+#~ msgstr "CPU-cykelläge"
+
+#~ msgctxt "#30010"
+#~ msgid "CPU cycle multiplier"
+#~ msgstr "CPU-cykelmultiplicerare"
+
+#~ msgctxt "#30011"
+#~ msgid "CPU cycles"
+#~ msgstr "CPU-cykler"
+
+#~ msgctxt "#30012"
+#~ msgid "Sound Blaster type"
+#~ msgstr "Sound Blaster-typ"
+
+#~ msgctxt "#30013"
+#~ msgid "Enable PC-Speaker"
+#~ msgstr "Aktivera PC-högtalare"
+
 #~ msgctxt "#30014"
 #~ msgid "normal2x"
 #~ msgstr "normal2x"
@@ -76,6 +324,26 @@ msgstr "20000"
 #~ msgctxt "#30015"
 #~ msgid "normal3x"
 #~ msgstr "normal3x"
+
+#~ msgctxt "#30019"
+#~ msgid "386_slow"
+#~ msgstr "386_slow"
+
+#~ msgctxt "#30021"
+#~ msgid "486_slow"
+#~ msgstr "486_slow"
+
+#~ msgctxt "#30022"
+#~ msgid "pentium_slow"
+#~ msgstr "pentium_slow"
+
+#~ msgctxt "#30023"
+#~ msgid "386_prefetch"
+#~ msgstr "386_prefetch"
+
+#~ msgctxt "#30027"
+#~ msgid "sbpro1"
+#~ msgstr "sbpro1"
 
 #~ msgctxt "#30030"
 #~ msgid "Enable IPX networking"
@@ -3876,90 +4144,6 @@ msgstr "20000"
 #~ msgctxt "#30970"
 #~ msgid "errors"
 #~ msgstr "Fel"
-
-#~ msgctxt "#30001"
-#~ msgid "Enable core-options"
-#~ msgstr "Aktivera kärnalternativ"
-
-#~ msgctxt "#30002"
-#~ msgid "Enable advanced core-options"
-#~ msgstr "Aktivera avancerade kärnalternativ"
-
-#~ msgctxt "#30003"
-#~ msgid "Emulated machine"
-#~ msgstr "Emulerad maskin"
-
-#~ msgctxt "#30004"
-#~ msgid "Scaler"
-#~ msgstr "Skalare"
-
-#~ msgctxt "#30005"
-#~ msgid "Gamepad emulated mouse"
-#~ msgstr "Gamepad-emulerad mus"
-
-#~ msgctxt "#30006"
-#~ msgid "Gamepad emulated deadzone"
-#~ msgstr "Gamepad-emulerad dödzon"
-
-#~ msgctxt "#30009"
-#~ msgid "CPU cycle mode"
-#~ msgstr "CPU-cykelläge"
-
-#~ msgctxt "#30010"
-#~ msgid "CPU cycle multiplier"
-#~ msgstr "CPU-cykelmultiplicerare"
-
-#~ msgctxt "#30011"
-#~ msgid "CPU cycles"
-#~ msgstr "CPU-cykler"
-
-#~ msgctxt "#30012"
-#~ msgid "Sound Blaster type"
-#~ msgstr "Sound Blaster-typ"
-
-#~ msgctxt "#30013"
-#~ msgid "Enable PC-Speaker"
-#~ msgstr "Aktivera PC-högtalare"
-
-#~ msgctxt "#30019"
-#~ msgid "386_slow"
-#~ msgstr "386_slow"
-
-#~ msgctxt "#30021"
-#~ msgid "486_slow"
-#~ msgstr "486_slow"
-
-#~ msgctxt "#30022"
-#~ msgid "pentium_slow"
-#~ msgstr "pentium_slow"
-
-#~ msgctxt "#30023"
-#~ msgid "386_prefetch"
-#~ msgstr "386_prefetch"
-
-#~ msgctxt "#30024"
-#~ msgid "sb16"
-#~ msgstr "sb16"
-
-#~ msgctxt "#30025"
-#~ msgid "sb1"
-#~ msgstr "sb1"
-
-#~ msgctxt "#30026"
-#~ msgid "sb2"
-#~ msgstr "sb2"
-
-#~ msgctxt "#30027"
-#~ msgid "sbpro1"
-#~ msgstr "sbpro1"
-
-#~ msgctxt "#30028"
-#~ msgid "sbpro2"
-#~ msgstr "sbpro2"
-
-#~ msgctxt "#30029"
-#~ msgid "gb"
-#~ msgstr "gb"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
