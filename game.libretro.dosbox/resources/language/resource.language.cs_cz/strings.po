@@ -25,22 +25,6 @@ msgctxt "Addon Description"
 msgid "DOSBox emulates an IBM PC compatible computer running MS-DOS.[CR][CR]DOSBox can be configured to run a wide range of DOS games, from CGA/Tandy/PCjr classics up to games from the Quake era."
 msgstr "DOSBox emuluje počítač kompatibilní s IBM PC se systémem MS-DOS.[CR][CR]DOSBox lze nakonfigurovat pro spouštění široké škály her pro DOS, od klasik pro CGA/Tandy/PCjr až po hry z éry Quake."
 
-msgctxt "#30007"
-msgid "CPU core"
-msgstr "Jádro CPU"
-
-msgctxt "#30008"
-msgid "CPU type"
-msgstr "Typ CPU"
-
-msgctxt "#30014"
-msgid "normal2x"
-msgstr "normal2x"
-
-msgctxt "#30015"
-msgid "normal3x"
-msgstr "normal3x"
-
 msgctxt "#30016"
 msgid "normal"
 msgstr "normal"
@@ -57,3825 +41,3841 @@ msgctxt "#30020"
 msgid "486"
 msgstr "486"
 
-msgctxt "#30030"
-msgid "Enable IPX networking"
-msgstr "Povolit síťovou komunikaci přes IPX"
-
-msgctxt "#30031"
-msgid "Enable IPX over UDP tunneling."
-msgstr "Povolit tunelování IPX přes UDP."
-
-msgctxt "#30032"
-msgid "true"
-msgstr "ano"
-
-msgctxt "#30033"
-msgid "false"
-msgstr "ne"
-
-msgctxt "#30034"
-msgid "Core option behavior"
-msgstr "Chování voleb jádra"
-
-msgctxt "#30035"
-msgid "Options relating to the behavior of the core options themselves."
-msgstr "Volby týkající se chování samotných voleb jádra."
-
-msgctxt "#30036"
-msgid "Core option handling"
-msgstr "Zpracování voleb jádra"
-
-msgctxt "#30037"
-msgid ""
-"When configuring emulation settings using the loaded .conf file's INI properties or with DOSBox commands (like \"config -set\",) there will be conflicts with the core options. This setting specifies how those conflicts should be handled.\n"
-"\n"
-"Lock changed options: Lock the core option to a single value. No changes will be allowed through the core options UI. The core option becomes purely informational, simply displaying the current value that was set in the .conf file or through DOSBox commands.\n"
-"\n"
-"Disable changed options: Disable and hide the core option. Its current value will not be changed. If the frontend doesn't support option hiding, changing the option will have no effect."
-msgstr ""
-"Při nastavování emulace pomocí parametrů INI z načteného souboru .conf nebo pomocí příkazů DOSBoxu (například „config -set“) dochází ke konfliktům s volbami jádra. Toto nastavení určuje, jak se mají tyto konflikty řešit.\n"
-"\n"
-"Zamknout změněné volby: Volba jádra se uzamkne na jedné hodnotě. V rozhraní voleb jádra ji už nelze změnit. Slouží pouze pro informaci a zobrazuje aktuální hodnotu nastavenou v souboru .conf nebo příkazem DOSBoxu.\n"
-"\n"
-"Zakázat změněné volby: Volba jádra se zakáže a skryje. Její aktuální hodnota zůstane stejná. Pokud frontend nepodporuje skrývání voleb, změna volby nebude mít žádný účinek."
-
-msgctxt "#30038"
-msgid "lock changed options"
-msgstr "zamknout změněné volby"
-
-msgctxt "#30039"
-msgid "disable changed options"
-msgstr "zakázat změněné volby"
-
-msgctxt "#30040"
-msgid "Always load DOSBox.conf"
-msgstr "Vždy načíst DOSBox.conf"
-
-msgctxt "#30041"
-msgid ""
-"Always load the DOSBox.conf file if it exists in the libretro saves directory. Normally, this is not done when loading a custom conf file as content. This is the equivalent to using the \"-userconf\" option with stand-alone dosbox.\n"
-"\n"
-"A DOSBox.conf file based on the current dosbox settings can be generated with the \"config -wcd\" command."
-msgstr ""
-"Vždy načíst soubor DOSBox.conf, pokud existuje v adresáři uložených dat Libretro. Při načítání vlastního konfiguračního souboru jako obsahu se to běžně nedělá. Odpovídá to použití přepínače „-userconf“ v samostatném DOSBoxu.\n"
-"\n"
-"Soubor DOSBox.conf lze podle aktuálního nastavení DOSBoxu vytvořit příkazem „config -wcd“."
-
-msgctxt "#30042"
-msgid "Show all options"
-msgstr "Zobrazit všechny volby"
-
-msgctxt "#30043"
-msgid "Show all options, including those that usually do not require changing."
-msgstr "Zobrazit všechny volby včetně těch, které obvykle není třeba měnit."
-
-msgctxt "#30044"
-msgid "Show keyboard mapping options"
-msgstr "Zobrazit volby mapování klávesnice"
-
-msgctxt "#30045"
-msgid "Timing"
-msgstr "Časování"
-
-msgctxt "#30046"
-msgid "Timing and synchronization."
-msgstr "Časování a synchronizace."
-
-msgctxt "#30047"
-msgid "Frame timing mode"
-msgstr "Režim časování snímků"
-
-msgctxt "#30048"
-msgid "External mode is the recommended setting. It enables the frontend to drive frame pacing. It has no input lag and allows frontend features like DRC and Frame Delay to work correctly. Internal mode runs out of sync with the frontend. This allows for 60FPS output when running 70FPS games, but input lag and stutter/judder are increased. If you have a high refresh rate display (70Hz or better,) then use external mode. It also works great with VRR (g-sync/freesync.) Internal mode is mostly only useful for 60Hz displays in order to get rid of tearing in 70FPS games."
-msgstr "Doporučuje se externí režim. Umožňuje frontendu řídit časování výstupu snímků. Nevnáší zpoždění vstupu a umožňuje správné fungování funkcí frontendu, jako jsou DRC a Frame Delay. Interní režim běží bez synchronizace s frontendem. Umožňuje výstup při 60 FPS u her běžících při 70 FPS, zvyšuje ale zpoždění vstupu, zadrhávání a nerovnoměrnost pohybu. Pokud máte displej s vysokou obnovovací frekvencí (70 Hz nebo vyšší), použijte externí režim. Funguje velmi dobře i s VRR (G-SYNC/FreeSync). Interní režim se hodí prakticky jen u displejů s frekvencí 60 Hz k odstranění trhání obrazu ve hrách běžících při 70 FPS."
-
-msgctxt "#30049"
-msgid "external"
-msgstr "externí"
-
-msgctxt "#30050"
-msgid "internal (fixed 60FPS)"
-msgstr "interní (pevně 60 FPS)"
-
-msgctxt "#30051"
-msgid "Override emulated video refresh rate"
-msgstr "Vynutit obnovovací frekvenci emulovaného obrazu"
-
-msgctxt "#30052"
-msgid ""
-"Forces the emulated refresh rate to a specific value. This can be useful as a method of slowing down game speed without affecting audio speed. Only works in games that use vsync to limit their speed. Keep in mind that this is a hack and might break some games. Using external timing mode is recommended when enabling this.\n"
-"\n"
-"Example use cases for this option are forcing Turrican 2 to run at 50Hz in order to match the speed of the original Amiga version, or forcing a 70Hz game to run at a slower 60Hz if you don't have a high refresh rate display and you don't mind the slower game speed."
-msgstr ""
-"Vynutí konkrétní hodnotu emulované obnovovací frekvence. To se může hodit ke zpomalení hry při zachování rychlosti zvuku. Funguje pouze u her, které svou rychlost omezují pomocí VSync. Jde o obezličku, která může u některých her způsobit nesprávné fungování. Při použití této volby se doporučuje externí režim časování.\n"
-"\n"
-"Tuto volbu můžete například použít k vynucení frekvence 50 Hz ve hře Turrican 2, aby běžela stejnou rychlostí jako původní verze pro Amigu. Můžete také snížit frekvenci hry ze 70 Hz na 60 Hz, pokud nemáte displej s vysokou obnovovací frekvencí a pomalejší běh hry vám nevadí."
-
-msgctxt "#30053"
-msgid "OFF"
-msgstr "Vypnuto"
-
-msgctxt "#30054"
-msgid "50Hz"
-msgstr "50 Hz"
-
-msgctxt "#30055"
-msgid "51Hz"
-msgstr "51 Hz"
-
-msgctxt "#30056"
-msgid "52Hz"
-msgstr "52 Hz"
-
-msgctxt "#30057"
-msgid "53Hz"
-msgstr "53 Hz"
-
-msgctxt "#30058"
-msgid "54Hz"
-msgstr "54 Hz"
-
-msgctxt "#30059"
-msgid "55Hz"
-msgstr "55 Hz"
-
-msgctxt "#30060"
-msgid "56Hz"
-msgstr "56 Hz"
-
-msgctxt "#30061"
-msgid "57Hz"
-msgstr "57 Hz"
-
-msgctxt "#30062"
-msgid "58Hz"
-msgstr "58 Hz"
-
-msgctxt "#30063"
-msgid "59Hz"
-msgstr "59 Hz"
-
-msgctxt "#30064"
-msgid "60Hz"
-msgstr "60 Hz"
-
-msgctxt "#30065"
-msgid "61Hz"
-msgstr "61 Hz"
-
-msgctxt "#30066"
-msgid "62Hz"
-msgstr "62 Hz"
-
-msgctxt "#30067"
-msgid "63Hz"
-msgstr "63 Hz"
-
-msgctxt "#30068"
-msgid "64Hz"
-msgstr "64 Hz"
-
-msgctxt "#30069"
-msgid "65Hz"
-msgstr "65 Hz"
-
-msgctxt "#30070"
-msgid "66Hz"
-msgstr "66 Hz"
-
-msgctxt "#30071"
-msgid "67Hz"
-msgstr "67 Hz"
-
-msgctxt "#30072"
-msgid "68Hz"
-msgstr "68 Hz"
-
-msgctxt "#30073"
-msgid "69Hz"
-msgstr "69 Hz"
-
-msgctxt "#30074"
-msgid "70Hz"
-msgstr "70 Hz"
-
-msgctxt "#30075"
-msgid "Frame duping (minor speedup)"
-msgstr "Opakované zobrazení snímků (mírné zrychlení)"
-
-msgctxt "#30076"
-msgid "Can provide a (very) minor performance benefit by instructing the frontend to present the previous frame again without re-uploading it if there is no new frame. Some drivers might not correctly support this however. If you run into issues where you get a black screen that lasts until your next input, you can disable frame duping as a workaround."
-msgstr "Pokud není k dispozici nový snímek, frontend znovu zobrazí předchozí snímek bez opětovného přenosu jeho dat. Výkon se tak může (velmi) mírně zvýšit. Některé ovladače ale tuto funkci nemusí správně podporovat. Pokud se objeví černá obrazovka, která zmizí až při dalším vstupu, můžete problém obejít vypnutím opakovaného zobrazování snímků."
-
-msgctxt "#30077"
-msgid "Thread synchronization method"
-msgstr "Způsob synchronizace vláken"
-
-msgctxt "#30078"
-msgid "\"Wait\" is the recommended method and should work well on most systems. If for some reason it doesn't and you're seeing stutter, setting this to \"spin\" might help (or it might make it worse.) However, \"spin\" will also result in 100% usage on one of your CPU cores. This is \"idle load\" and doesn't increase CPU temperatures by much, but it will prevent the CPU from clocking down which on laptops will affect battery life. "
-msgstr "Doporučuje se metoda „čekání“, která by měla fungovat dobře na většině systémů. Pokud z nějakého důvodu nefunguje dobře a obraz se zadrhává, může pomoci přepnutí na „aktivní čekání“ (může ale situaci i zhoršit). Aktivní čekání také vytíží jedno jádro CPU na 100 %. Jde o „zátěž při nečinnosti“, která teplotu CPU příliš nezvýší, ale zabrání snížení jeho taktovací frekvence. U notebooků to ovlivní výdrž baterie. "
-
-msgctxt "#30079"
-msgid "wait"
-msgstr "čekání"
-
-msgctxt "#30080"
-msgid "spin"
-msgstr "aktivní čekání"
-
-msgctxt "#30081"
-msgid "Storage"
-msgstr "Úložiště"
-
-msgctxt "#30082"
-msgid "File and disk options."
-msgstr "Volby souborů a disků."
-
-msgctxt "#30083"
-msgid "Mount drive C as"
-msgstr "Připojit jako jednotku C"
-
-msgctxt "#30084"
-msgid "When directly loading a DOS executable rather than a .conf file, the C drive can be mounted to be either the executable's directory, or its parent directory. For example, when loading DUKE3D.EXE that is located in a directory called DUKE3D, setting this option to \"content\" will result in DOS finding the file in C:\\DUKE3D.EXE. If this option is set to \"parent\", the file will be found in C:\\DUKE3D\\DUKE3D.EXE instead."
-msgstr "Při přímém načítání spustitelného souboru pro DOS místo souboru .conf lze jako jednotku C připojit adresář spustitelného souboru nebo jeho nadřazený adresář. Pokud je například soubor DUKE3D.EXE v adresáři DUKE3D a vyberete „adresář obsahu“ (content), DOS soubor najde na cestě C:\\DUKE3D.EXE. Pokud vyberete „nadřazený adresář obsahu“ (parent), soubor bude na cestě C:\\DUKE3D\\DUKE3D.EXE."
-
-msgctxt "#30085"
-msgid "content directory"
-msgstr "adresář obsahu"
-
-msgctxt "#30086"
-msgid "parent directory of content"
-msgstr "nadřazený adresář obsahu"
-
-msgctxt "#30087"
-msgid "Free space for default-mounted drive C"
-msgstr "Volné místo na jednotce C při výchozím připojení"
-
-msgctxt "#30088"
-msgid "This is the \"-freesize\" value to use for drive C when loading a DOS executable instead of a .conf file that contains its own MOUNT command."
-msgstr "Hodnota přepínače „-freesize“, která se použije pro jednotku C při načítání spustitelného souboru pro DOS místo souboru .conf s vlastním příkazem MOUNT."
-
-msgctxt "#30089"
-msgid "256MB"
-msgstr "256 MB"
-
-msgctxt "#30090"
-msgid "384MB"
-msgstr "384 MB"
-
-msgctxt "#30091"
-msgid "512MB"
-msgstr "512 MB"
-
-msgctxt "#30092"
-msgid "768MB"
-msgstr "768 MB"
-
-msgctxt "#30093"
-msgid "1GB"
-msgstr "1 GB"
-
-msgctxt "#30094"
-msgid "1.25GB"
-msgstr "1,25 GB"
-
-msgctxt "#30095"
-msgid "1.5GB"
-msgstr "1,5 GB"
-
-msgctxt "#30096"
-msgid "1.75GB"
-msgstr "1,75 GB"
-
-msgctxt "#30097"
-msgid "Start menu for ZIP content"
-msgstr "Nabídka spuštění obsahu ZIP"
-
-msgctxt "#30098"
-msgid "When a ZIP holds several programs, or its programs are on a disk image inside it, show a menu to pick the one to start. Disabled, the core stops at the C:\\> prompt instead. A game that is the only program in the ZIP starts either way."
-msgstr "Pokud archiv ZIP obsahuje několik programů nebo jsou jeho programy v obrazu disku uvnitř archivu, zobrazí se nabídka pro výběr programu ke spuštění. Při vypnutí této volby se jádro zastaví na příkazovém řádku s výzvou C:\\>. Hra, která je v archivu ZIP jediným programem, se spustí v obou případech."
-
-msgctxt "#30099"
-msgid "Enable overlay file system (restart)"
-msgstr "Povolit překryvný systém souborů (restart)"
-
-msgctxt "#30100"
-msgid "Enable overlay file system to redirect filesystem changes to the save directory. Disable if you have problems starting some games."
-msgstr "Povolte překryvný systém souborů, aby se změny v systému souborů přesměrovaly do adresáře uložených dat. Pokud máte potíže se spouštěním některých her, volbu vypněte."
-
-msgctxt "#30101"
-msgid "Video card"
-msgstr "Grafická karta"
-
-msgctxt "#30102"
-msgid "Configuration of the emulated video card."
-msgstr "Konfigurace emulované grafické karty."
-
-msgctxt "#30103"
-msgid "Emulated machine (restart)"
-msgstr "Emulovaný stroj (restart)"
-
-msgctxt "#30104"
-msgid "The type of video hardware DOSBox will emulate."
-msgstr "Typ grafického hardwaru, který bude DOSBox emulovat."
-
-msgctxt "#30105"
-msgid "Hercules"
-msgstr "Hercules"
-
-msgctxt "#30106"
-msgid "CGA"
-msgstr "CGA"
-
-msgctxt "#30107"
-msgid "Tandy"
-msgstr "Tandy"
-
-msgctxt "#30108"
-msgid "PCjr"
-msgstr "PCjr"
-
-msgctxt "#30109"
-msgid "EGA"
-msgstr "EGA"
-
-msgctxt "#30110"
-msgid "VGA"
-msgstr "VGA"
-
-msgctxt "#30111"
-msgid "SVGA (S3 Trio64)"
-msgstr "SVGA (S3 Trio64)"
-
-msgctxt "#30112"
-msgid "SVGA (S3 Trio64 no-line buffer hack)"
-msgstr "SVGA (S3 Trio64, bez lineárního framebufferu kvůli kompatibilitě)"
-
-msgctxt "#30113"
-msgid "SVGA (S3 Trio64 VESA 1.3)"
-msgstr "SVGA (S3 Trio64 VESA 1.3)"
-
-msgctxt "#30114"
-msgid "SVGA (Tseng Labs ET3000)"
-msgstr "SVGA (Tseng Labs ET3000)"
-
-msgctxt "#30115"
-msgid "SVGA (Tseng Labs ET4000)"
-msgstr "SVGA (Tseng Labs ET4000)"
-
-msgctxt "#30116"
-msgid "SVGA (Paradise PVGA1A)"
-msgstr "SVGA (Paradise PVGA1A)"
-
-msgctxt "#30117"
-msgid "Hercules color mode"
-msgstr "Barevný režim karty Hercules"
-
-msgctxt "#30118"
-msgid "The color scheme for hercules emulation."
-msgstr "Barevné schéma emulace karty Hercules."
-
-msgctxt "#30119"
-msgid "black & white"
-msgstr "černá a bílá"
-
-msgctxt "#30120"
-msgid "black & amber"
-msgstr "černá a jantarová"
-
-msgctxt "#30121"
-msgid "black & green"
-msgstr "černá a zelená"
-
-msgctxt "#30122"
-msgid "CGA composite mode toggle"
-msgstr "Přepínač kompozitního režimu CGA"
-
-msgctxt "#30123"
-msgid "Enable or disable CGA composite mode."
-msgstr "Povolit nebo zakázat kompozitní režim CGA."
-
-msgctxt "#30124"
-msgid "auto"
-msgstr "automaticky"
-
-msgctxt "#30125"
-msgid "CGA model"
-msgstr "Model CGA"
-
-msgctxt "#30126"
-msgid "The type of CGA model in the emulated system."
-msgstr "Typ modelu CGA v emulovaném systému."
-
-msgctxt "#30127"
-msgid "late"
-msgstr "pozdní"
-
-msgctxt "#30128"
-msgid "early"
-msgstr "raný"
-
-msgctxt "#30129"
-msgid "3dfx Voodoo emulation (restart)"
-msgstr "Emulace 3dfx Voodoo (restart)"
-
-msgctxt "#30130"
-msgid ""
-"This emulates the actual 3dfx hardware. This is not a glide emulator and as a result a glide wrapper is neither needed nor supported.\n"
-"Only slow (VERY slow), software-based emulation is supported at the moment. It is probably not possible to get playable speeds in most games."
-msgstr ""
-"Emuluje přímo hardware 3dfx. Emulaci Glide neposkytuje, takže žádnou obalovou vrstvu pro Glide nevyžaduje ani nepodporuje.\n"
-"V současnosti je podporována pouze pomalá (VELMI pomalá) softwarová emulace. U většiny her pravděpodobně nelze dosáhnout hratelné rychlosti."
-
-msgctxt "#30131"
-msgid "software"
-msgstr "softwarově"
-
-msgctxt "#30132"
-msgid "none"
-msgstr "vypnuto"
-
-msgctxt "#30133"
-msgid "Voodoo memory size (restart)"
-msgstr "Velikost paměti Voodoo (restart)"
-
-msgctxt "#30134"
-msgid "The amount of memory that the emulated Voodoo card has. 4MB is the standard memory configuration for the original Voodoo. 12MB is a non-standard configuration."
-msgstr "Množství paměti emulované karty Voodoo. Původní karta Voodoo má ve standardní konfiguraci 4 MB. Konfigurace s 12 MB je nestandardní."
-
-msgctxt "#30135"
-msgid "4MB"
-msgstr "4 MB"
-
-msgctxt "#30136"
-msgid "12MB"
-msgstr "12 MB"
-
-msgctxt "#30137"
-msgid "Specs"
-msgstr "Parametry"
-
-msgctxt "#30138"
-msgid "CPU and RAM specifications of the emulated DOS PC."
-msgstr "Parametry CPU a RAM emulovaného počítače s DOSem."
-
-msgctxt "#30139"
-msgid "Memory size (restart)"
-msgstr "Velikost paměti (restart)"
-
-msgctxt "#30140"
-msgid "The amount of memory that the emulated machine has. This value is best left at its default to avoid problems with some games, though few games might require a higher value."
-msgstr "Množství paměti emulovaného stroje. Nejlepší je ponechat výchozí hodnotu, abyste předešli potížím s některými hrami. Několik her však může vyžadovat vyšší hodnotu."
-
-msgctxt "#30141"
-msgid "1MB"
-msgstr "1 MB"
-
-msgctxt "#30142"
-msgid "2MB"
-msgstr "2 MB"
-
-msgctxt "#30143"
-msgid "3MB"
-msgstr "3 MB"
-
-msgctxt "#30144"
-msgid "5MB"
-msgstr "5MB"
-
-msgctxt "#30145"
-msgid "6MB"
-msgstr "6 MB"
-
-msgctxt "#30146"
-msgid "7MB"
-msgstr "7 MB"
-
-msgctxt "#30147"
-msgid "8MB"
-msgstr "8 MB"
-
-msgctxt "#30148"
-msgid "9MB"
-msgstr "9 MB"
-
-msgctxt "#30149"
-msgid "10MB"
-msgstr "10 MB"
-
-msgctxt "#30150"
-msgid "11MB"
-msgstr "11 MB"
-
-msgctxt "#30151"
-msgid "13MB"
-msgstr "13 MB"
-
-msgctxt "#30152"
-msgid "14MB"
-msgstr "14 MB"
-
-msgctxt "#30153"
-msgid "15MB"
-msgstr "15 MB"
-
-msgctxt "#30154"
-msgid "16MB"
-msgstr "16 MB"
-
-msgctxt "#30155"
-msgid "17MB"
-msgstr "17 MB"
-
-msgctxt "#30156"
-msgid "18MB"
-msgstr "18 MB"
-
-msgctxt "#30157"
-msgid "19MB"
-msgstr "19 MB"
-
-msgctxt "#30158"
-msgid "20MB"
-msgstr "20 MB"
-
-msgctxt "#30159"
-msgid "21MB"
-msgstr "21 MB"
-
-msgctxt "#30160"
-msgid "22MB"
-msgstr "22 MB"
-
-msgctxt "#30161"
-msgid "23MB"
-msgstr "23 MB"
-
-msgctxt "#30162"
-msgid "24MB"
-msgstr "24 MB"
-
-msgctxt "#30163"
-msgid "25MB"
-msgstr "25 MB"
-
-msgctxt "#30164"
-msgid "26MB"
-msgstr "26 MB"
-
-msgctxt "#30165"
-msgid "27MB"
-msgstr "27 MB"
-
-msgctxt "#30166"
-msgid "28MB"
-msgstr "28 MB"
-
-msgctxt "#30167"
-msgid "29MB"
-msgstr "29 MB"
-
-msgctxt "#30168"
-msgid "30MB"
-msgstr "30 MB"
-
-msgctxt "#30169"
-msgid "31MB"
-msgstr "31 MB"
-
-msgctxt "#30170"
-msgid "32MB"
-msgstr "32 MB"
-
-msgctxt "#30171"
-msgid "33MB"
-msgstr "33 MB"
-
-msgctxt "#30172"
-msgid "34MB"
-msgstr "34 MB"
-
-msgctxt "#30173"
-msgid "35MB"
-msgstr "35 MB"
-
-msgctxt "#30174"
-msgid "36MB"
-msgstr "36 MB"
-
-msgctxt "#30175"
-msgid "37MB"
-msgstr "37 MB"
-
-msgctxt "#30176"
-msgid "38MB"
-msgstr "38 MB"
-
-msgctxt "#30177"
-msgid "39MB"
-msgstr "39 MB"
-
-msgctxt "#30178"
-msgid "40MB"
-msgstr "40 MB"
-
-msgctxt "#30179"
-msgid "41MB"
-msgstr "41 MB"
-
-msgctxt "#30180"
-msgid "42MB"
-msgstr "42 MB"
-
-msgctxt "#30181"
-msgid "43MB"
-msgstr "43 MB"
-
-msgctxt "#30182"
-msgid "44MB"
-msgstr "44 MB"
-
-msgctxt "#30183"
-msgid "45MB"
-msgstr "45 MB"
-
-msgctxt "#30184"
-msgid "46MB"
-msgstr "46 MB"
-
-msgctxt "#30185"
-msgid "47MB"
-msgstr "47 MB"
-
-msgctxt "#30186"
-msgid "48MB"
-msgstr "48 MB"
-
-msgctxt "#30187"
-msgid "49MB"
-msgstr "49 MB"
-
-msgctxt "#30188"
-msgid "50MB"
-msgstr "50 MB"
-
-msgctxt "#30189"
-msgid "51MB"
-msgstr "51 MB"
-
-msgctxt "#30190"
-msgid "52MB"
-msgstr "52 MB"
-
-msgctxt "#30191"
-msgid "53MB"
-msgstr "53 MB"
-
-msgctxt "#30192"
-msgid "54MB"
-msgstr "54 MB"
-
-msgctxt "#30193"
-msgid "55MB"
-msgstr "55 MB"
-
-msgctxt "#30194"
-msgid "56MB"
-msgstr "56 MB"
-
-msgctxt "#30195"
-msgid "57MB"
-msgstr "57 MB"
-
-msgctxt "#30196"
-msgid "58MB"
-msgstr "58 MB"
-
-msgctxt "#30197"
-msgid "59MB"
-msgstr "59 MB"
-
-msgctxt "#30198"
-msgid "60MB"
-msgstr "60 MB"
-
-msgctxt "#30199"
-msgid "61MB"
-msgstr "61 MB"
-
-msgctxt "#30200"
-msgid "62MB"
-msgstr "62 MB"
-
-msgctxt "#30201"
-msgid "63MB"
-msgstr "63 MB"
-
-msgctxt "#30202"
-msgid "XMS support"
-msgstr "Podpora XMS"
-
-msgctxt "#30203"
-msgid "Extended memory (XMS) is usually required by protected mode games."
-msgstr "Hry běžící v chráněném režimu obvykle vyžadují rozšířenou paměť (XMS)."
-
-msgctxt "#30204"
-msgid "EMS support"
-msgstr "Podpora EMS"
-
-msgctxt "#30205"
-msgid ""
-"Expanded memory (EMS) is needed or recommended by some older games. However, some games will not run at all with it enabled (Ultima 7, for example,) or will run better with it disabled.\n"
-"\n"
-"Mixed mode is the most compatible setting for most games that use EMS memory."
-msgstr ""
-"Některé starší hry stránkovanou paměť (EMS) vyžadují nebo doporučují. Některé hry s povolenou pamětí EMS ovšem vůbec nepoběží (například Ultima 7) nebo poběží lépe s vypnutou pamětí EMS.\n"
-"\n"
-"Smíšený režim je nejkompatibilnější volbou pro většinu her využívajících paměť EMS."
-
-msgctxt "#30206"
-msgid "mixed mode"
-msgstr "smíšený režim"
-
-msgctxt "#30207"
-msgid "map EMS to XMS (EMM386)"
-msgstr "mapovat EMS na XMS (EMM386)"
-
-msgctxt "#30208"
-msgid "emulate physical EMS memory board"
-msgstr "emulovat fyzickou paměťovou kartu EMS"
-
-msgctxt "#30209"
-msgid "UMB support"
-msgstr "Podpora UMB"
-
-msgctxt "#30210"
-msgid "The upper memory block (UMB) is usually not needed by games, but can be used to load TSR programs into it without using any of the 640KB base memory."
-msgstr "Hry blok horní paměti (UMB) obvykle nepotřebují. Lze do něj ale načíst programy TSR, aniž by zabíraly místo v 640 KB základní paměti."
-
-msgctxt "#30211"
-msgid "CPU core used for emulation. When set to \"auto\", the \"normal\" interpreter core will be used for real mode games, while the faster \"dynamic\" recompiler core will be used for protected mode games. The \"simple\" interpreter core is optimized for old real mode games."
-msgstr "Jádro CPU používané k emulaci. Při nastavení na „automaticky“ se pro hry v reálném režimu použije interpretační jádro „normal“ a pro hry v chráněném režimu rychlejší jádro s dynamickou rekompilací („dynamic“). Interpretační jádro „simple“ je optimalizované pro staré hry v reálném režimu."
-
-msgctxt "#30212"
-msgid "dynamic recompiler (x86-64 optimized)"
-msgstr "dynamický rekompilátor (optimalizovaný pro x86-64)"
-
-msgctxt "#30213"
-msgid "Emulated CPU type. \"Auto\" is the fastest choice."
-msgstr "Typ emulovaného CPU. Nejrychlejší volbou je „automaticky“."
-
-msgctxt "#30214"
-msgid "386 (slow)"
-msgstr "386 (pomalý)"
-
-msgctxt "#30215"
-msgid "386 (prefetch queue emulation)"
-msgstr "386 (emulace fronty předběžného načítání)"
-
-msgctxt "#30216"
-msgid "486 (slow)"
-msgstr "486 (pomalý)"
-
-msgctxt "#30217"
-msgid "pentium (slow)"
-msgstr "Pentium (pomalý)"
-
-msgctxt "#30218"
-msgid "CPU speed from the game's year"
-msgstr "Rychlost CPU podle roku vydání hry"
-
-msgctxt "#30219"
-msgid "When the game's year is known - from its name, as in \"Game (1993).zip\", or from the automatic gamepad mapping database - emulate a CPU of that time in real mode (capped at 1996's) and run protected mode games at full speed, as DOSBox Pure does. This takes the place of the cycle options below for such games."
-msgstr "Pokud je znám rok vydání hry, ať už z jejího názvu, například „Game (1993).zip“, nebo z databáze automatického mapování gamepadu, v reálném režimu se emuluje CPU z té doby (nejpozději však z roku 1996) a hry v chráněném režimu běží plnou rychlostí stejně jako v DOSBox Pure. U těchto her se toto nastavení použije místo níže uvedených voleb cyklů."
-
-msgctxt "#30220"
-msgid "CPU cycles mode"
-msgstr "Režim cyklů CPU"
-
-msgctxt "#30221"
-msgid "Method to determine the amount of emulated CPU cycles per millisecond. \"Fixed\" mode emulates the amount of cycles you have set. \"Max\" mode will emulate as many cycles as possible, depending on the limits you have set. You can configure a maximum CPU load percentage as well as a cycle amount as limits. \"Auto\" will emulate the fixed cycle amount set in the \"real mode\" cycles options when running real mode games, while for protected mode games it will switch to \"max\" mode. \"Fixed\" mode in combination with an appropriate cycle amount is the most compatible setting, as \"auto\" and \"max\" have issues on many systems."
-msgstr "Způsob určení počtu emulovaných cyklů CPU za milisekundu. V režimu „pevný“ se emuluje nastavený počet cyklů. V režimu „maximum“ se emuluje co nejvíce cyklů v mezích nastavených limitů. Jako limity můžete nastavit maximální procentuální vytížení CPU i počet cyklů. Režim „automaticky“ u her v reálném režimu emuluje pevný počet cyklů nastavený ve volbách cyklů pro reálný režim. U her v chráněném režimu přepíná na režim „maximum“. Pevný režim s vhodným počtem cyklů je nejkompatibilnější nastavení, protože režimy „automaticky“ a „maximum“ mají na mnoha systémech potíže."
-
-msgctxt "#30222"
-msgid "fixed"
-msgstr "pevný"
-
 msgctxt "#30223"
 msgid "max"
 msgstr "maximum"
-
-msgctxt "#30224"
-msgid "Real mode coarse CPU cycles multiplier"
-msgstr "Násobitel pro hrubé nastavení cyklů CPU v reálném režimu"
-
-msgctxt "#30225"
-msgid "Multiplier for coarse CPU cycles tuning when running real mode games in \"auto\" cycles mode."
-msgstr "Násobitel pro hrubé nastavení cyklů CPU pro hry v reálném režimu při nastavení cyklů na „automaticky“."
-
-msgctxt "#30226"
-msgid "100"
-msgstr "100"
-
-msgctxt "#30227"
-msgid "1000"
-msgstr "1000"
-
-msgctxt "#30228"
-msgid "10000"
-msgstr "10000"
 
 msgctxt "#30229"
 msgid "100000"
 msgstr "100000"
 
-msgctxt "#30230"
-msgid "Real mode coarse CPU cycles value"
-msgstr "Hodnota pro hrubé nastavení cyklů CPU v reálném režimu"
-
-msgctxt "#30231"
-msgid "Value for coarse CPU cycles tuning when running real mode games in \"auto\" cycles mode."
-msgstr "Hodnota pro hrubé nastavení cyklů CPU pro hry v reálném režimu při nastavení cyklů na „automaticky“."
-
-msgctxt "#30232"
-msgid "0"
-msgstr "0"
-
-msgctxt "#30233"
-msgid "1"
-msgstr "1"
-
-msgctxt "#30234"
-msgid "2"
-msgstr "2"
-
-msgctxt "#30235"
-msgid "3"
-msgstr "3"
-
-msgctxt "#30236"
-msgid "4"
-msgstr "4"
-
-msgctxt "#30237"
-msgid "5"
-msgstr "5"
-
-msgctxt "#30238"
-msgid "6"
-msgstr "6"
-
-msgctxt "#30239"
-msgid "7"
-msgstr "7"
-
-msgctxt "#30240"
-msgid "8"
-msgstr "8"
-
-msgctxt "#30241"
-msgid "9"
-msgstr "9"
-
-msgctxt "#30242"
-msgid "Real mode fine CPU cycles multiplier"
-msgstr "Násobitel pro jemné nastavení cyklů CPU v reálném režimu"
-
-msgctxt "#30243"
-msgid "Multiplier for fine CPU cycles tuning when running real mode games in \"auto\" cycles mode."
-msgstr "Násobitel pro jemné nastavení cyklů CPU pro hry v reálném režimu při nastavení cyklů na „automaticky“."
-
-msgctxt "#30244"
-msgid "10"
-msgstr "10"
-
-msgctxt "#30245"
-msgid "Real mode fine CPU cycles value"
-msgstr "Hodnota pro jemné nastavení cyklů CPU v reálném režimu"
-
-msgctxt "#30246"
-msgid "Value for fine CPU cycles tuning when running real mode games in \"auto\" cycles mode."
-msgstr "Hodnota pro jemné nastavení cyklů CPU pro hry v reálném režimu při nastavení cyklů na „automaticky“."
-
-msgctxt "#30247"
-msgid "Max CPU cycles limit"
-msgstr "Horní limit počtu cyklů CPU"
-
-msgctxt "#30248"
-msgid "Limit the maximum amount of CPU cycles used when using \"max\" mode."
-msgstr "Omezí maximální počet cyklů CPU v režimu „maximum“."
-
-msgctxt "#30249"
-msgid "10%"
-msgstr "10 %"
-
-msgctxt "#30250"
-msgid "20%"
-msgstr "20 %"
-
-msgctxt "#30251"
-msgid "30%"
-msgstr "30 %"
-
-msgctxt "#30252"
-msgid "40%"
-msgstr "40 %"
-
-msgctxt "#30253"
-msgid "50%"
-msgstr "50 %"
-
-msgctxt "#30254"
-msgid "60%"
-msgstr "60 %"
-
-msgctxt "#30255"
-msgid "70%"
-msgstr "70 %"
-
-msgctxt "#30256"
-msgid "80%"
-msgstr "80 %"
-
-msgctxt "#30257"
-msgid "90%"
-msgstr "90 %"
-
-msgctxt "#30258"
-msgid "100%"
-msgstr "100 %"
-
-msgctxt "#30259"
-msgid "105%"
-msgstr "105 %"
-
-msgctxt "#30260"
-msgid "Coarse CPU cycles multiplier"
-msgstr "Násobitel pro hrubé nastavení cyklů CPU"
-
-msgctxt "#30261"
-msgid "Multiplier for coarse CPU cycles tuning."
-msgstr "Násobitel pro hrubé nastavení cyklů CPU."
-
-msgctxt "#30262"
-msgid "Coarse CPU cycles value"
-msgstr "Hodnota pro hrubé nastavení cyklů CPU"
-
-msgctxt "#30263"
-msgid "Value for coarse CPU cycles tuning."
-msgstr "Hodnota pro hrubé nastavení cyklů CPU."
-
-msgctxt "#30264"
-msgid "Fine CPU cycles multiplier"
-msgstr "Násobitel pro jemné nastavení cyklů CPU"
-
-msgctxt "#30265"
-msgid "Multiplier for fine CPU cycles tuning."
-msgstr "Násobitel pro jemné doladění počtu cyklů CPU."
-
-msgctxt "#30266"
-msgid "Fine CPU cycles value"
-msgstr "Hodnota pro jemné doladění počtu cyklů CPU"
-
-msgctxt "#30267"
-msgid "Value for fine CPU cycles tuning."
-msgstr "Hodnota pro jemné doladění počtu cyklů CPU."
-
-msgctxt "#30268"
-msgid "Cycle increment for Ctrl-F12"
-msgstr "Krok zvýšení počtu cyklů při stisku Ctrl-F12"
-
-msgctxt "#30269"
-msgid "Values from 100 and up are cycles. Values below 100 are percentages."
-msgstr "Hodnoty od 100 výše udávají počet cyklů. Hodnoty pod 100 udávají procenta."
-
-msgctxt "#30270"
-msgid "1%"
-msgstr "1 %"
-
-msgctxt "#30271"
-msgid "2%"
-msgstr "2 %"
-
-msgctxt "#30272"
-msgid "3%"
-msgstr "3 %"
-
-msgctxt "#30273"
-msgid "4%"
-msgstr "4 %"
-
-msgctxt "#30274"
-msgid "5%"
-msgstr "5 %"
-
-msgctxt "#30275"
-msgid "6%"
-msgstr "6 %"
-
-msgctxt "#30276"
-msgid "7%"
-msgstr "7 %"
-
-msgctxt "#30277"
-msgid "8%"
-msgstr "8 %"
-
-msgctxt "#30278"
-msgid "9%"
-msgstr "9 %"
-
-msgctxt "#30279"
-msgid "15%"
-msgstr "15 %"
-
-msgctxt "#30280"
-msgid "25%"
-msgstr "25 %"
-
-msgctxt "#30281"
-msgid "35%"
-msgstr "35 %"
-
-msgctxt "#30282"
-msgid "45%"
-msgstr "45 %"
-
-msgctxt "#30283"
-msgid "150"
-msgstr "150"
-
-msgctxt "#30284"
-msgid "200"
-msgstr "200"
-
-msgctxt "#30285"
-msgid "250"
-msgstr "250"
-
-msgctxt "#30286"
-msgid "300"
-msgstr "300"
-
-msgctxt "#30287"
-msgid "400"
-msgstr "400"
-
-msgctxt "#30288"
-msgid "450"
-msgstr "450"
-
-msgctxt "#30289"
-msgid "500"
-msgstr "500"
-
-msgctxt "#30290"
-msgid "600"
-msgstr "600"
-
-msgctxt "#30291"
-msgid "700"
-msgstr "700"
-
-msgctxt "#30292"
-msgid "800"
-msgstr "800"
-
-msgctxt "#30293"
-msgid "900"
-msgstr "900"
-
-msgctxt "#30294"
-msgid "1500"
-msgstr "1500"
-
-msgctxt "#30295"
-msgid "2000"
-msgstr "2000"
-
-msgctxt "#30296"
-msgid "2500"
-msgstr "2500"
-
 msgctxt "#30297"
 msgid "3000"
 msgstr "3000"
-
-msgctxt "#30298"
-msgid "3500"
-msgstr "3500"
-
-msgctxt "#30299"
-msgid "4000"
-msgstr "4000"
-
-msgctxt "#30300"
-msgid "4500"
-msgstr "4500"
-
-msgctxt "#30301"
-msgid "5000"
-msgstr "5000"
-
-msgctxt "#30302"
-msgid "6000"
-msgstr "6000"
-
-msgctxt "#30303"
-msgid "7000"
-msgstr "7000"
 
 msgctxt "#30304"
 msgid "8000"
 msgstr "8000"
 
-msgctxt "#30305"
-msgid "9000"
-msgstr "9000"
-
-msgctxt "#30306"
-msgid "15000"
-msgstr "15000"
-
 msgctxt "#30307"
 msgid "20000"
 msgstr "20000"
 
-msgctxt "#30308"
-msgid "25000"
-msgstr "25000"
-
-msgctxt "#30309"
-msgid "30000"
-msgstr "30000"
-
-msgctxt "#30310"
-msgid "Cycle decrement for Ctrl-F11"
-msgstr "Krok snížení počtu cyklů při stisku Ctrl-F11"
-
-msgctxt "#30311"
-msgid "Scaling"
-msgstr "Škálování"
-
-msgctxt "#30312"
-msgid "Image scaling options."
-msgstr "Volby škálování obrazu."
-
-msgctxt "#30313"
-msgid "Aspect ratio correction"
-msgstr "Korekce poměru stran"
-
-msgctxt "#30314"
-msgid "When enabled, the aspect ratio will match that of a CRT monitor. This is required for non-square pixel resolutions to look as intended. Disable this if you want unscaled square pixel aspect ratios (at the cost of a squashed or stretched image), or if the result looks clearly wrong (games that use 640x350 for example will look stretched with this enabled.)"
-msgstr "Po zapnutí bude poměr stran odpovídat zobrazení na monitoru CRT. Tato korekce je nutná, aby se obraz v rozlišeních s nečtvercovými pixely zobrazoval tak, jak bylo zamýšleno. Vypněte ji, pokud chcete zachovat poměr stran daný čtvercovými pixely bez změny měřítka (za cenu stlačeného nebo roztaženého obrazu) nebo pokud výsledek vypadá zjevně nesprávně (hry používající například rozlišení 640x350 budou při zapnuté korekci vypadat roztaženě)."
-
-msgctxt "#30315"
-msgid "DOSBox scaler"
-msgstr "Škálovač DOSBoxu"
-
-msgctxt "#30316"
-msgid "Built-in, CPU-based DOSBox scalers. These are provided here only as a last resort. You should generally set this to \"none\" and instead use the scaling options and shaders that are provided by your frontend."
-msgstr "Vestavěné škálovače DOSBoxu využívající CPU. Jsou zde jen jako krajní možnost. Obvykle je vhodné nastavit tuto volbu na „vypnuto“ a místo toho použít možnosti škálování a shadery, které nabízí frontend."
-
-msgctxt "#30317"
-msgid "advmame2x"
-msgstr "advmame2x"
-
-msgctxt "#30318"
-msgid "advmame3x"
-msgstr "advmame3x"
-
-msgctxt "#30319"
-msgid "advinterp2x"
-msgstr "advinterp2x"
-
-msgctxt "#30320"
-msgid "advinterp3x"
-msgstr "advinterp3x"
-
-msgctxt "#30321"
-msgid "hq2x"
-msgstr "hq2x"
-
-msgctxt "#30322"
-msgid "hq3x"
-msgstr "hq3x"
-
-msgctxt "#30323"
-msgid "2xsai"
-msgstr "2xsai"
-
-msgctxt "#30324"
-msgid "super2xsai"
-msgstr "super2xsai"
-
-msgctxt "#30325"
-msgid "supereagle"
-msgstr "supereagle"
-
-msgctxt "#30326"
-msgid "tv2x"
-msgstr "tv2x"
-
-msgctxt "#30327"
-msgid "tv3x"
-msgstr "tv3x"
-
-msgctxt "#30328"
-msgid "rgb2x"
-msgstr "rgb2x"
-
-msgctxt "#30329"
-msgid "rgb3x"
-msgstr "rgb3x"
-
-msgctxt "#30330"
-msgid "scan2x"
-msgstr "scan2x"
-
-msgctxt "#30331"
-msgid "scan3x"
-msgstr "scan3x"
-
-msgctxt "#30332"
-msgid "Input"
-msgstr "Vstup"
-
-msgctxt "#30333"
-msgid "Emulated joystick and mouse."
-msgstr "Emulovaný joystick a myš."
-
-msgctxt "#30334"
-msgid "Automatic gamepad mapping"
-msgstr "Automatické mapování gamepadu"
-
-msgctxt "#30335"
-msgid "For games in the Keyb2Joypad database (from DOSBox Pure), map the first gamepad to the game's keys instead of the emulated joystick. Takes effect when content is loaded."
-msgstr "U her v databázi Keyb2Joypad (z DOSBox Pure) namapuje první gamepad na klávesy hry místo na emulovaný joystick. Nastavení se projeví při načtení obsahu."
-
-msgctxt "#30336"
-msgid "Force 2-axis/2-button"
-msgstr "Vynutit 2 osy a 2 tlačítka"
-
-msgctxt "#30337"
-msgid "Normally, when only one port is assigned a joystick or gamepad, 4 axes and 4 buttons are emulated on that port. Some (usually older) games however do not work correctly without a classic 2-axis/2-button joystick."
-msgstr "Pokud je joystickem nebo gamepadem obsazen jen jeden port, standardně se na něm emulují 4 osy a 4 tlačítka. Některé hry (obvykle starší) však bez klasického joysticku se 2 osami a 2 tlačítky nefungují správně."
-
-msgctxt "#30338"
-msgid "Enable joystick timed intervals"
-msgstr "Povolit časované intervaly joysticku"
-
-msgctxt "#30339"
-msgid "Enable timed intervals for joystick axes. Experiment with this option if your joystick drifts."
-msgstr "Povolí časované intervaly pro osy joysticku. Pokud joystick samovolně hlásí pohyb, vyzkoušejte tuto volbu."
-
-msgctxt "#30340"
-msgid "Gamepad emulated mouse deadzone"
-msgstr "Mrtvá zóna myši emulované gamepadem"
-
-msgctxt "#30341"
-msgid "Deadzone of the gamepad emulated mouse. Experiment with this value if the mouse cursor drifts."
-msgstr "Mrtvá zóna myši emulované gamepadem. Pokud se kurzor myši samovolně pohybuje, vyzkoušejte jinou hodnotu."
-
-msgctxt "#30342"
-msgid "0%"
-msgstr "0 %"
-
-msgctxt "#30343"
-msgid "Horizontal mouse speed"
-msgstr "Vodorovná rychlost myši"
-
-msgctxt "#30344"
-msgid "Experiment with this value if the mouse is too fast when moving left/right."
-msgstr "Pokud je pohyb myši doleva nebo doprava příliš rychlý, vyzkoušejte jinou hodnotu."
-
-msgctxt "#30345"
-msgid "11"
-msgstr "11"
-
-msgctxt "#30346"
-msgid "12"
-msgstr "12"
-
-msgctxt "#30347"
-msgid "13"
-msgstr "13"
-
-msgctxt "#30348"
-msgid "14"
-msgstr "14"
-
-msgctxt "#30349"
-msgid "15"
-msgstr "15"
-
-msgctxt "#30350"
-msgid "16"
-msgstr "16"
-
-msgctxt "#30351"
-msgid "17"
-msgstr "17"
-
-msgctxt "#30352"
-msgid "18"
-msgstr "18"
-
-msgctxt "#30353"
-msgid "19"
-msgstr "19"
-
-msgctxt "#30354"
-msgid "20"
-msgstr "20"
-
-msgctxt "#30355"
-msgid "21"
-msgstr "21"
-
-msgctxt "#30356"
-msgid "22"
-msgstr "22"
-
-msgctxt "#30357"
-msgid "23"
-msgstr "23"
-
-msgctxt "#30358"
-msgid "24"
-msgstr "24"
-
-msgctxt "#30359"
-msgid "25"
-msgstr "25"
-
-msgctxt "#30360"
-msgid "26"
-msgstr "26"
-
-msgctxt "#30361"
-msgid "27"
-msgstr "27"
-
-msgctxt "#30362"
-msgid "28"
-msgstr "28"
-
-msgctxt "#30363"
-msgid "29"
-msgstr "29"
-
-msgctxt "#30364"
-msgid "30"
-msgstr "30"
-
-msgctxt "#30365"
-msgid "31"
-msgstr "31"
-
-msgctxt "#30366"
-msgid "32"
-msgstr "32"
-
-msgctxt "#30367"
-msgid "33"
-msgstr "33"
-
-msgctxt "#30368"
-msgid "34"
-msgstr "34"
-
-msgctxt "#30369"
-msgid "35"
-msgstr "35"
-
-msgctxt "#30370"
-msgid "36"
-msgstr "36"
-
-msgctxt "#30371"
-msgid "37"
-msgstr "37"
-
-msgctxt "#30372"
-msgid "38"
-msgstr "38"
-
-msgctxt "#30373"
-msgid "39"
-msgstr "39"
-
-msgctxt "#30374"
-msgid "40"
-msgstr "40"
-
-msgctxt "#30375"
-msgid "41"
-msgstr "41"
-
-msgctxt "#30376"
-msgid "42"
-msgstr "42"
-
-msgctxt "#30377"
-msgid "43"
-msgstr "43"
-
-msgctxt "#30378"
-msgid "44"
-msgstr "44"
-
-msgctxt "#30379"
-msgid "45"
-msgstr "45"
-
-msgctxt "#30380"
-msgid "46"
-msgstr "46"
-
-msgctxt "#30381"
-msgid "47"
-msgstr "47"
-
-msgctxt "#30382"
-msgid "48"
-msgstr "48"
-
-msgctxt "#30383"
-msgid "49"
-msgstr "49"
-
-msgctxt "#30384"
-msgid "50"
-msgstr "50"
-
-msgctxt "#30385"
-msgid "51"
-msgstr "51"
-
-msgctxt "#30386"
-msgid "52"
-msgstr "52"
-
-msgctxt "#30387"
-msgid "53"
-msgstr "53"
-
-msgctxt "#30388"
-msgid "54"
-msgstr "54"
-
-msgctxt "#30389"
-msgid "55"
-msgstr "55"
-
-msgctxt "#30390"
-msgid "56"
-msgstr "56"
-
-msgctxt "#30391"
-msgid "57"
-msgstr "57"
-
-msgctxt "#30392"
-msgid "58"
-msgstr "58"
-
-msgctxt "#30393"
-msgid "59"
-msgstr "59"
-
-msgctxt "#30394"
-msgid "60"
-msgstr "60"
-
-msgctxt "#30395"
-msgid "61"
-msgstr "61"
-
-msgctxt "#30396"
-msgid "62"
-msgstr "62"
-
-msgctxt "#30397"
-msgid "63"
-msgstr "63"
-
-msgctxt "#30398"
-msgid "64"
-msgstr "64"
-
-msgctxt "#30399"
-msgid "65"
-msgstr "65"
-
-msgctxt "#30400"
-msgid "66"
-msgstr "66"
-
-msgctxt "#30401"
-msgid "67"
-msgstr "67"
-
-msgctxt "#30402"
-msgid "68"
-msgstr "68"
-
-msgctxt "#30403"
-msgid "69"
-msgstr "69"
-
-msgctxt "#30404"
-msgid "70"
-msgstr "70"
-
-msgctxt "#30405"
-msgid "71"
-msgstr "71"
-
-msgctxt "#30406"
-msgid "72"
-msgstr "72"
-
-msgctxt "#30407"
-msgid "73"
-msgstr "73"
-
-msgctxt "#30408"
-msgid "74"
-msgstr "74"
-
-msgctxt "#30409"
-msgid "75"
-msgstr "75"
-
-msgctxt "#30410"
-msgid "76"
-msgstr "76"
-
-msgctxt "#30411"
-msgid "77"
-msgstr "77"
-
-msgctxt "#30412"
-msgid "78"
-msgstr "78"
-
-msgctxt "#30413"
-msgid "79"
-msgstr "79"
-
-msgctxt "#30414"
-msgid "80"
-msgstr "80"
-
-msgctxt "#30415"
-msgid "81"
-msgstr "81"
-
-msgctxt "#30416"
-msgid "82"
-msgstr "82"
-
-msgctxt "#30417"
-msgid "83"
-msgstr "83"
-
-msgctxt "#30418"
-msgid "84"
-msgstr "84"
-
-msgctxt "#30419"
-msgid "85"
-msgstr "85"
-
-msgctxt "#30420"
-msgid "86"
-msgstr "86"
-
-msgctxt "#30421"
-msgid "87"
-msgstr "87"
-
-msgctxt "#30422"
-msgid "88"
-msgstr "88"
-
-msgctxt "#30423"
-msgid "89"
-msgstr "89"
-
-msgctxt "#30424"
-msgid "90"
-msgstr "90"
-
-msgctxt "#30425"
-msgid "91"
-msgstr "91"
-
-msgctxt "#30426"
-msgid "92"
-msgstr "92"
-
-msgctxt "#30427"
-msgid "93"
-msgstr "93"
-
-msgctxt "#30428"
-msgid "94"
-msgstr "94"
-
-msgctxt "#30429"
-msgid "95"
-msgstr "95"
-
-msgctxt "#30430"
-msgid "96"
-msgstr "96"
-
-msgctxt "#30431"
-msgid "97"
-msgstr "97"
-
-msgctxt "#30432"
-msgid "98"
-msgstr "98"
-
-msgctxt "#30433"
-msgid "99"
-msgstr "99"
-
-msgctxt "#30434"
-msgid "101"
-msgstr "101"
-
-msgctxt "#30435"
-msgid "102"
-msgstr "102"
-
-msgctxt "#30436"
-msgid "103"
-msgstr "103"
-
-msgctxt "#30437"
-msgid "104"
-msgstr "104"
-
-msgctxt "#30438"
-msgid "105"
-msgstr "105"
-
-msgctxt "#30439"
-msgid "106"
-msgstr "106"
-
-msgctxt "#30440"
-msgid "107"
-msgstr "107"
-
-msgctxt "#30441"
-msgid "108"
-msgstr "108"
-
-msgctxt "#30442"
-msgid "109"
-msgstr "109"
-
-msgctxt "#30443"
-msgid "110"
-msgstr "110"
-
-msgctxt "#30444"
-msgid "111"
-msgstr "111"
-
-msgctxt "#30445"
-msgid "112"
-msgstr "112"
-
-msgctxt "#30446"
-msgid "113"
-msgstr "113"
-
-msgctxt "#30447"
-msgid "114"
-msgstr "114"
-
-msgctxt "#30448"
-msgid "115"
-msgstr "115"
-
-msgctxt "#30449"
-msgid "116"
-msgstr "116"
-
-msgctxt "#30450"
-msgid "117"
-msgstr "117"
-
-msgctxt "#30451"
-msgid "118"
-msgstr "118"
-
-msgctxt "#30452"
-msgid "119"
-msgstr "119"
-
-msgctxt "#30453"
-msgid "120"
-msgstr "120"
-
-msgctxt "#30454"
-msgid "121"
-msgstr "121"
-
-msgctxt "#30455"
-msgid "122"
-msgstr "122"
-
-msgctxt "#30456"
-msgid "123"
-msgstr "123"
-
-msgctxt "#30457"
-msgid "124"
-msgstr "124"
-
-msgctxt "#30458"
-msgid "125"
-msgstr "125"
-
-msgctxt "#30459"
-msgid "126"
-msgstr "126"
-
-msgctxt "#30460"
-msgid "127"
-msgstr "127"
-
-msgctxt "#30461"
-msgid "Vertical mouse speed"
-msgstr "Svislá rychlost myši"
-
-msgctxt "#30462"
-msgid "Experiment with this value if the mouse is too fast when moving up/down."
-msgstr "Pokud je pohyb myši nahoru nebo dolů příliš rychlý, vyzkoušejte jinou hodnotu."
-
-msgctxt "#30463"
-msgid "Mouse speed multiplier"
-msgstr "Násobitel rychlosti myši"
-
-msgctxt "#30464"
-msgid "Since the possible mouse speed range is 1 to 127 due to a libretro limitation, this option can be used to increase mouse speed further."
-msgstr "Libretro omezuje rychlost myši na hodnoty od 1 do 127. Touto volbou ji lze ještě zvýšit."
-
-msgctxt "#30465"
-msgid "1x"
-msgstr "1x"
-
-msgctxt "#30466"
-msgid "2x"
-msgstr "2x"
-
-msgctxt "#30467"
-msgid "3x"
-msgstr "3x"
-
-msgctxt "#30468"
-msgid "4x"
-msgstr "4x"
-
-msgctxt "#30469"
-msgid "5x"
-msgstr "5x"
-
-msgctxt "#30470"
-msgid "Vertical mouse sensitivity correction"
-msgstr "Korekce svislé citlivosti myši"
-
-msgctxt "#30471"
-msgid "A hack that modifies vertical sensitivity depending on the current video mode. Try enabling this for games that switch between different video modes and result in inconsistent vertical mouse speed."
-msgstr "Tato pomocná úprava mění svislou citlivost myši podle aktuálního režimu zobrazení. Zkuste ji zapnout u her, které přepínají mezi různými režimy zobrazení a kvůli tomu se v nich mění rychlost svislého pohybu myši."
-
-msgctxt "#30472"
-msgid "Clamp minimum mouse speed"
-msgstr "Vynutit minimální rychlost myši"
-
-msgctxt "#30473"
-msgid "Forces very slow mouse movements to be registered as slightly faster. This can be useful in games that don't register mouse movements that are slower than a certain threshold. Flight of the Amazon Queen is an example of such a game. Do not enable this option in games that don't have this problem. It makes mouse movement worse."
-msgstr "Tato volba vynutí, aby se velmi pomalé pohyby myši vyhodnocovaly jako o něco rychlejší. To se může hodit ve hrách, které nezaznamenávají pohyby myši pomalejší než určitá mez. Příkladem je Flight of the Amazon Queen. Ve hrách, které tento problém nemají, tuto volbu nezapínejte. Zhoršuje ovládání myši."
-
-msgctxt "#30474"
-msgid "Virtual keyboard"
-msgstr "Virtuální klávesnice"
-
-msgctxt "#30475"
-msgid "On-screen virtual keyboard."
-msgstr "Virtuální klávesnice na obrazovce."
-
-msgctxt "#30476"
-msgid "Virtual Keyboard Support"
-msgstr "Podpora virtuální klávesnice"
-
-msgctxt "#30477"
-msgid "Color theme"
-msgstr "Barevný motiv"
-
-msgctxt "#30478"
-msgid "Light (shadow)"
-msgstr "Světlý (se stínem)"
-
-msgctxt "#30479"
-msgid "Light (outline)"
-msgstr "Světlý (s obrysem)"
-
-msgctxt "#30480"
-msgid "Dark (shadow)"
-msgstr "Tmavý (se stínem)"
-
-msgctxt "#30481"
-msgid "Dark (outline)"
-msgstr "Tmavý (s obrysem)"
-
-msgctxt "#30482"
-msgid "Transparency"
-msgstr "Průhlednost"
-
-msgctxt "#30483"
-msgid "75%"
-msgstr "75 %"
-
-msgctxt "#30484"
-msgid "Gamepad/Joystick 1 keyboard mappings"
-msgstr "Mapování gamepadu/joysticku 1 na klávesy"
-
-msgctxt "#30485"
-msgid "It's impossible to map \"Gamepad\" or \"Joystick\" port inputs to keyboard keys using the frontend's UI. You need to use these core options instead."
-msgstr "V uživatelském rozhraní frontendu nelze vstupy z portů s přiřazeným zařízením typu „Gamepad“ nebo „Joystick“ namapovat na klávesy. K tomu je nutné použít tyto volby jádra."
-
-msgctxt "#30486"
-msgid "(J1) D-Pad Up"
-msgstr "(J1) Směrový ovladač nahoru"
-
-msgctxt "#30487"
-msgid "---"
-msgstr "---"
-
-msgctxt "#30488"
-msgid "A"
-msgstr "A"
-
-msgctxt "#30489"
-msgid "B"
-msgstr "B"
-
-msgctxt "#30490"
-msgid "C"
-msgstr "C"
-
-msgctxt "#30491"
-msgid "D"
-msgstr "D"
-
-msgctxt "#30492"
-msgid "E"
-msgstr "E"
-
-msgctxt "#30493"
-msgid "F"
-msgstr "F"
-
-msgctxt "#30494"
-msgid "G"
-msgstr "G"
-
-msgctxt "#30495"
-msgid "H"
-msgstr "H"
-
-msgctxt "#30496"
-msgid "I"
-msgstr "I"
-
-msgctxt "#30497"
-msgid "J"
-msgstr "J"
-
-msgctxt "#30498"
-msgid "K"
-msgstr "K"
-
-msgctxt "#30499"
-msgid "L"
-msgstr "L"
-
-msgctxt "#30500"
-msgid "M"
-msgstr "M"
-
-msgctxt "#30501"
-msgid "N"
-msgstr "N"
-
-msgctxt "#30502"
-msgid "O"
-msgstr "O"
-
-msgctxt "#30503"
-msgid "P"
-msgstr "P"
-
-msgctxt "#30504"
-msgid "Q"
-msgstr "Q"
-
-msgctxt "#30505"
-msgid "R"
-msgstr "R"
-
-msgctxt "#30506"
-msgid "S"
-msgstr "S"
-
-msgctxt "#30507"
-msgid "T"
-msgstr "T"
-
-msgctxt "#30508"
-msgid "U"
-msgstr "U"
-
-msgctxt "#30509"
-msgid "V"
-msgstr "V"
-
-msgctxt "#30510"
-msgid "W"
-msgstr "W"
-
-msgctxt "#30511"
-msgid "X"
-msgstr "X"
-
-msgctxt "#30512"
-msgid "Y"
-msgstr "Y"
-
-msgctxt "#30513"
-msgid "Z"
-msgstr "Z"
-
-msgctxt "#30514"
-msgid "F1"
-msgstr "F1"
-
-msgctxt "#30515"
-msgid "F2"
-msgstr "F2"
-
-msgctxt "#30516"
-msgid "F3"
-msgstr "F3"
-
-msgctxt "#30517"
-msgid "F4"
-msgstr "F4"
-
-msgctxt "#30518"
-msgid "F5"
-msgstr "F5"
-
-msgctxt "#30519"
-msgid "F6"
-msgstr "F6"
-
-msgctxt "#30520"
-msgid "F7"
-msgstr "F7"
-
-msgctxt "#30521"
-msgid "F8"
-msgstr "F8"
-
-msgctxt "#30522"
-msgid "F9"
-msgstr "F9"
-
-msgctxt "#30523"
-msgid "F10"
-msgstr "F10"
-
-msgctxt "#30524"
-msgid "F11"
-msgstr "F11"
-
-msgctxt "#30525"
-msgid "F12"
-msgstr "F12"
-
-msgctxt "#30526"
-msgid "Esc"
-msgstr "Esc"
-
-msgctxt "#30527"
-msgid "Tab"
-msgstr "Tab"
-
-msgctxt "#30528"
-msgid "Backspace"
-msgstr "Backspace"
-
-msgctxt "#30529"
-msgid "Return/Enter"
-msgstr "Return/Enter"
-
-msgctxt "#30530"
-msgid "Space"
-msgstr "Mezerník"
-
-msgctxt "#30531"
-msgid "Left Alt"
-msgstr "Levý Alt"
-
-msgctxt "#30532"
-msgid "Right Alt"
-msgstr "Pravý Alt"
-
-msgctxt "#30533"
-msgid "Left Ctrl"
-msgstr "Levý Ctrl"
-
-msgctxt "#30534"
-msgid "Right Ctrl"
-msgstr "Pravý Ctrl"
-
-msgctxt "#30535"
-msgid "Left Shift"
-msgstr "Levý Shift"
-
-msgctxt "#30536"
-msgid "Right Shift"
-msgstr "Pravý Shift"
-
-msgctxt "#30537"
-msgid "Caps Lock"
-msgstr "Caps Lock"
-
-msgctxt "#30538"
-msgid "Scroll Lock"
-msgstr "Scroll Lock"
-
-msgctxt "#30539"
-msgid "Num Lock"
-msgstr "Num Lock"
-
-msgctxt "#30540"
-msgid "-"
-msgstr "-"
-
-msgctxt "#30541"
-msgid "="
-msgstr "="
-
-msgctxt "#30542"
-msgid "\\"
-msgstr "\\"
-
-msgctxt "#30543"
-msgid "["
-msgstr "["
-
-msgctxt "#30544"
-msgid "]"
-msgstr "]"
-
-msgctxt "#30545"
-msgid ";"
-msgstr ";"
-
-msgctxt "#30546"
-msgid "'"
-msgstr "'"
-
-msgctxt "#30547"
-msgid "."
-msgstr "."
-
-msgctxt "#30548"
-msgid ","
-msgstr ","
-
-msgctxt "#30549"
-msgid "/"
-msgstr "/"
-
-msgctxt "#30550"
-msgid "SysReq/PrintScr"
-msgstr "SysReq/PrintScr"
-
-msgctxt "#30551"
-msgid "Pause"
-msgstr "Pause"
-
-msgctxt "#30552"
-msgid "Insert"
-msgstr "Insert"
-
-msgctxt "#30553"
-msgid "Home"
-msgstr "Home"
-
-msgctxt "#30554"
-msgid "Page Up"
-msgstr "Page Up"
-
-msgctxt "#30555"
-msgid "Page Down"
-msgstr "Page Down"
-
-msgctxt "#30556"
-msgid "Delete"
-msgstr "Delete"
-
-msgctxt "#30557"
-msgid "End"
-msgstr "End"
-
-msgctxt "#30558"
-msgid "Left"
-msgstr "Šipka vlevo"
-
-msgctxt "#30559"
-msgid "Up"
-msgstr "Šipka nahoru"
-
-msgctxt "#30560"
-msgid "Down"
-msgstr "Šipka dolů"
-
-msgctxt "#30561"
-msgid "Right"
-msgstr "Šipka vpravo"
-
-msgctxt "#30562"
-msgid "Keypad 1"
-msgstr "Numerická klávesnice 1"
-
-msgctxt "#30563"
-msgid "Keypad 2"
-msgstr "Numerická klávesnice 2"
-
-msgctxt "#30564"
-msgid "Keypad 3"
-msgstr "Numerická klávesnice 3"
-
-msgctxt "#30565"
-msgid "Keypad 4"
-msgstr "Numerická klávesnice 4"
-
-msgctxt "#30566"
-msgid "Keypad 5"
-msgstr "Numerická klávesnice 5"
-
-msgctxt "#30567"
-msgid "Keypad 6"
-msgstr "Numerická klávesnice 6"
-
-msgctxt "#30568"
-msgid "Keypad 7"
-msgstr "Numerická klávesnice 7"
-
-msgctxt "#30569"
-msgid "Keypad 8"
-msgstr "Numerická klávesnice 8"
-
-msgctxt "#30570"
-msgid "Keypad 9"
-msgstr "Numerická klávesnice 9"
-
-msgctxt "#30571"
-msgid "Keypad 0"
-msgstr "Numerická klávesnice 0"
-
-msgctxt "#30572"
-msgid "Keypad /"
-msgstr "Numerická klávesnice /"
-
-msgctxt "#30573"
-msgid "Keypad *"
-msgstr "Numerická klávesnice *"
-
-msgctxt "#30574"
-msgid "Keypad -"
-msgstr "Numerická klávesnice -"
-
-msgctxt "#30575"
-msgid "Keypad +"
-msgstr "Numerická klávesnice +"
-
-msgctxt "#30576"
-msgid "Keypad Enter"
-msgstr "Numerická klávesnice Enter"
-
-msgctxt "#30577"
-msgid "Keypad ."
-msgstr "Numerická klávesnice ."
-
-msgctxt "#30578"
-msgid "`"
-msgstr "`"
-
-msgctxt "#30579"
-msgid "(J1) D-Pad Down"
-msgstr "(J1) Směrový ovladač dolů"
-
-msgctxt "#30580"
-msgid "(J1) D-Pad Left"
-msgstr "(J1) Směrový ovladač vlevo"
-
-msgctxt "#30581"
-msgid "(J1) D-Pad Right"
-msgstr "(J1) Směrový ovladač vpravo"
-
-msgctxt "#30582"
-msgid "(J1) B"
-msgstr "(J1) B"
-
-msgctxt "#30583"
-msgid "(J1) A"
-msgstr "(J1) A"
-
-msgctxt "#30584"
-msgid "(J1) Y"
-msgstr "(J1) Y"
-
-msgctxt "#30585"
-msgid "(J1) X"
-msgstr "(J1) X"
-
-msgctxt "#30586"
-msgid "(J1) Select"
-msgstr "(J1) Select"
-
-msgctxt "#30587"
-msgid "(J1) Start"
-msgstr "(J1) Start"
-
-msgctxt "#30588"
-msgid "(J1) Left Bumper"
-msgstr "(J1) Levé ramenní tlačítko"
-
-msgctxt "#30589"
-msgid "(J1) Right Bumper"
-msgstr "(J1) Pravé ramenní tlačítko"
-
-msgctxt "#30590"
-msgid "(J1) Left Trigger"
-msgstr "(J1) Levá spoušť"
-
-msgctxt "#30591"
-msgid "(J1) Right Trigger"
-msgstr "(J1) Pravá spoušť"
-
-msgctxt "#30592"
-msgid "(J1) Left Thumb"
-msgstr "(J1) Stisknutí levé analogové páčky"
-
-msgctxt "#30593"
-msgid "(J1) Right Thumb"
-msgstr "(J1) Stisknutí pravé analogové páčky"
-
-msgctxt "#30594"
-msgid "(J1) Left Analog Up"
-msgstr "(J1) Levá analogová páčka nahoru"
-
-msgctxt "#30595"
-msgid "(J1) Left Analog Down"
-msgstr "(J1) Levá analogová páčka dolů"
-
-msgctxt "#30596"
-msgid "(J1) Left Analog Left"
-msgstr "(J1) Levá analogová páčka vlevo"
-
-msgctxt "#30597"
-msgid "(J1) Left Analog Right"
-msgstr "(J1) Levá analogová páčka vpravo"
-
-msgctxt "#30598"
-msgid "(J1) Right Analog Up"
-msgstr "(J1) Pravá analogová páčka nahoru"
-
-msgctxt "#30599"
-msgid "(J1) Right Analog Down"
-msgstr "(J1) Pravá analogová páčka dolů"
-
-msgctxt "#30600"
-msgid "(J1) Right Analog Left"
-msgstr "(J1) Pravá analogová páčka vlevo"
-
-msgctxt "#30601"
-msgid "(J1) Right Analog Right"
-msgstr "(J1) Pravá analogová páčka vpravo"
-
-msgctxt "#30602"
-msgid "Gamepad/Joystick 2 keyboard mappings"
-msgstr "Mapování gamepadu/joysticku 2 na klávesy"
-
-msgctxt "#30603"
-msgid "(J2) D-Pad Up"
-msgstr "(J2) Směrový ovladač nahoru"
-
-msgctxt "#30604"
-msgid "(J2) D-Pad Down"
-msgstr "(J2) Směrový ovladač dolů"
-
-msgctxt "#30605"
-msgid "(J2) D-Pad Left"
-msgstr "(J2) Směrový ovladač vlevo"
-
-msgctxt "#30606"
-msgid "(J2) D-Pad Right"
-msgstr "(J2) Směrový ovladač vpravo"
-
-msgctxt "#30607"
-msgid "(J2) B"
-msgstr "(J2) B"
-
-msgctxt "#30608"
-msgid "(J2) A"
-msgstr "(J2) A"
-
-msgctxt "#30609"
-msgid "(J2) Y"
-msgstr "(J2) Y"
-
-msgctxt "#30610"
-msgid "(J2) X"
-msgstr "(J2) X"
-
-msgctxt "#30611"
-msgid "(J2) Select"
-msgstr "(J2) Select"
-
-msgctxt "#30612"
-msgid "(J2) Start"
-msgstr "(J2) Start"
-
-msgctxt "#30613"
-msgid "(J2) Left Bumper"
-msgstr "(J2) Levé ramenní tlačítko"
-
-msgctxt "#30614"
-msgid "(J2) Right Bumper"
-msgstr "(J2) Pravé ramenní tlačítko"
-
-msgctxt "#30615"
-msgid "(J2) Left Trigger"
-msgstr "(J2) Levá spoušť"
-
-msgctxt "#30616"
-msgid "(J2) Right Trigger"
-msgstr "(J2) Pravá spoušť"
-
-msgctxt "#30617"
-msgid "(J2) Left Thumb"
-msgstr "(J2) Stisknutí levé analogové páčky"
-
-msgctxt "#30618"
-msgid "(J2) Right Thumb"
-msgstr "(J2) Stisknutí pravé analogové páčky"
-
-msgctxt "#30619"
-msgid "(J2) Left Analog Up"
-msgstr "(J2) Levá analogová páčka nahoru"
-
-msgctxt "#30620"
-msgid "(J2) Left Analog Down"
-msgstr "(J2) Levá analogová páčka dolů"
-
-msgctxt "#30621"
-msgid "(J2) Left Analog Left"
-msgstr "(J2) Levá analogová páčka vlevo"
-
-msgctxt "#30622"
-msgid "(J2) Left Analog Right"
-msgstr "(J2) Levá analogová páčka vpravo"
-
-msgctxt "#30623"
-msgid "(J2) Right Analog Up"
-msgstr "(J2) Pravá analogová páčka nahoru"
-
-msgctxt "#30624"
-msgid "(J2) Right Analog Down"
-msgstr "(J2) Pravá analogová páčka dolů"
-
-msgctxt "#30625"
-msgid "(J2) Right Analog Left"
-msgstr "(J2) Pravá analogová páčka vlevo"
-
-msgctxt "#30626"
-msgid "(J2) Right Analog Right"
-msgstr "(J2) Pravá analogová páčka vpravo"
-
-msgctxt "#30627"
-msgid "Sound"
-msgstr "Zvuk"
-
-msgctxt "#30628"
-msgid "Emulated audio device parameters."
-msgstr "Parametry emulovaných zvukových zařízení."
-
-msgctxt "#30629"
-msgid "SoundBlaster type"
-msgstr "Typ Sound Blasteru"
-
-msgctxt "#30630"
-msgid "Type of emulated SoundBlaster card."
-msgstr "Typ emulované karty Sound Blaster."
-
-msgctxt "#30631"
-msgid "SoundBlaster 1.0"
-msgstr "Sound Blaster 1.0"
-
-msgctxt "#30632"
-msgid "SoundBlaster 2.0"
-msgstr "Sound Blaster 2.0"
-
-msgctxt "#30633"
-msgid "SoundBlaster Pro"
-msgstr "Sound Blaster Pro"
-
-msgctxt "#30634"
-msgid "SoundBlaster Pro 2"
-msgstr "Sound Blaster Pro 2"
-
-msgctxt "#30635"
-msgid "SoundBlaster 16"
-msgstr "Sound Blaster 16"
-
-msgctxt "#30636"
-msgid "GameBlaster"
-msgstr "Game Blaster"
-
-msgctxt "#30637"
-msgid "SoundBlaster Base Address"
-msgstr "Základní adresa karty Sound Blaster"
-
-msgctxt "#30638"
-msgid "The I/O address for the emulated SoundBlaster card."
-msgstr "Vstupně-výstupní adresa emulované karty Sound Blaster."
-
-msgctxt "#30639"
-msgid "220"
-msgstr "220"
-
-msgctxt "#30640"
-msgid "240"
-msgstr "240"
-
-msgctxt "#30641"
-msgid "260"
-msgstr "260"
-
-msgctxt "#30642"
-msgid "280"
-msgstr "280"
-
-msgctxt "#30643"
-msgid "2a0"
-msgstr "2a0"
-
-msgctxt "#30644"
-msgid "2c0"
-msgstr "2c0"
-
-msgctxt "#30645"
-msgid "2e0"
-msgstr "2e0"
-
-msgctxt "#30646"
-msgid "SoundBlaster IRQ Number"
-msgstr "Číslo IRQ karty Sound Blaster"
-
-msgctxt "#30647"
-msgid "The IRQ number for the emulated SoundBlaster card."
-msgstr "Číslo IRQ emulované karty Sound Blaster."
-
-msgctxt "#30648"
-msgid "SoundBlaster DMA Number"
-msgstr "Číslo kanálu DMA karty Sound Blaster"
-
-msgctxt "#30649"
-msgid "The DMA number for the emulated SoundBlaster card."
-msgstr "Číslo kanálu DMA emulované karty Sound Blaster."
-
-msgctxt "#30650"
-msgid "SoundBlaster High DMA Number"
-msgstr "Číslo vysokého kanálu DMA karty Sound Blaster"
-
-msgctxt "#30651"
-msgid "The High DMA number for the emulated SoundBlaster card."
-msgstr "Číslo vysokého kanálu DMA emulované karty Sound Blaster."
-
-msgctxt "#30652"
-msgid "SoundBlaster mixer"
-msgstr "Směšovač Sound Blasteru"
-
-msgctxt "#30653"
-msgid "This exposes the DOSBox mixer to games as a SoundBlaster mixer. Disable this if you don't want games to be able to override your custom mixer volume levels."
-msgstr "Tato volba zpřístupní hrám směšovač DOSBoxu jako směšovač Sound Blasteru. Vypněte ji, pokud nechcete, aby hry mohly přepsat úrovně hlasitosti, které jste ve směšovači nastavili."
-
-msgctxt "#30654"
-msgid "SoundBlaster OPL mode"
-msgstr "Režim OPL Sound Blasteru"
-
-msgctxt "#30655"
-msgid "The SoundBlaster emulated OPL mode. All modes are Adlib compatible except cms."
-msgstr "Režim OPL emulované karty Sound Blaster. Všechny režimy kromě CMS jsou kompatibilní se systémem AdLib."
-
-msgctxt "#30656"
-msgid "auto (select based on the SoundBlaster type)"
-msgstr "Automaticky (vybrat podle typu Sound Blasteru)"
-
-msgctxt "#30657"
-msgid "CMS (Creative Music System / GameBlaster)"
-msgstr "CMS (Creative Music System / Game Blaster)"
-
-msgctxt "#30658"
-msgid "OPL-2 (AdLib / OPL-2 / Yamaha 3812)"
-msgstr "OPL-2 (AdLib / OPL-2 / Yamaha 3812)"
-
-msgctxt "#30659"
-msgid "Dual OPL-2 (used by SoundBlaster Pro 1.0 for stereo sound)"
-msgstr "Dvojice OPL-2 (karta Sound Blaster Pro 1.0 ji používá pro stereofonní zvuk)"
-
-msgctxt "#30660"
-msgid "OPL-3 (AdLib / OPL-3 / Yamaha YMF262)"
-msgstr "OPL-3 (AdLib / OPL-3 / Yamaha YMF262)"
-
-msgctxt "#30661"
-msgid "OPL-3 Gold (AdLib Gold / OPL-3 / Yamaha YMF262)"
-msgstr "OPL-3 Gold (AdLib Gold / OPL-3 / Yamaha YMF262)"
-
-msgctxt "#30662"
-msgid "SoundBlaster OPL provider"
-msgstr "Implementace emulace OPL pro Sound Blaster"
-
-msgctxt "#30663"
-msgid "\"Nuked OPL3\" is a cycle-accurate OPL3 (YMF262) emulator. It offers the best quality, but is quite demanding on the CPU. \"Compat\" is the next best option. It is less accurate, but also less demanding."
-msgstr "„Nuked OPL3“ je emulátor OPL3 (YMF262) s přesností na jednotlivé cykly. Nabízí nejlepší kvalitu, ale je poměrně náročný na výkon CPU. Druhou nejlepší volbou je „Kompatibilní (compat)“. Je méně přesná, ale také méně náročná."
-
-msgctxt "#30664"
-msgid "Nuked OPL3"
-msgstr "Nuked OPL3"
-
-msgctxt "#30665"
-msgid "compat"
-msgstr "Kompatibilní (compat)"
-
-msgctxt "#30666"
-msgid "mame"
-msgstr "MAME"
-
-msgctxt "#30667"
-msgid "fast"
-msgstr "Rychlá (fast)"
-
-msgctxt "#30668"
-msgid "Gravis Ultrasound support"
-msgstr "Podpora Gravis UltraSound"
-
-msgctxt "#30669"
-msgid "Enables Gravis Ultrasound emulation. The ULTRADIR directory is not configurable. It is always set to C:\\ULTRASND."
-msgstr "Povolí emulaci karty Gravis UltraSound. Cestu ULTRADIR nelze změnit. Je vždy nastavena na C:\\ULTRASND."
-
-msgctxt "#30670"
-msgid "Ultrasound IO address"
-msgstr "Vstupně-výstupní adresa karty UltraSound"
-
-msgctxt "#30671"
-msgid "The IO base address for the emulated Gravis Ultrasound card."
-msgstr "Základní vstupně-výstupní adresa emulované karty Gravis UltraSound."
-
-msgctxt "#30672"
-msgid "Ultrasound IRQ"
-msgstr "IRQ karty UltraSound"
-
-msgctxt "#30673"
-msgid "The IRQ number for the emulated Gravis Ultrasound card."
-msgstr "Číslo IRQ emulované karty Gravis UltraSound."
-
-msgctxt "#30674"
-msgid "Ultrasound DMA"
-msgstr "DMA karty UltraSound"
-
-msgctxt "#30675"
-msgid "The DMA channel for the emulated Gravis Ultrasound card."
-msgstr "Kanál DMA emulované karty Gravis UltraSound."
-
-msgctxt "#30676"
-msgid "Enable PC speaker"
-msgstr "Povolit PC speaker"
-
-msgctxt "#30677"
-msgid "Enable PC speaker emulation."
-msgstr "Povolí emulaci PC speakeru."
-
-msgctxt "#30678"
-msgid "Enable Tandy Sound System"
-msgstr "Povolit Tandy Sound System"
-
-msgctxt "#30679"
-msgid "Enable Tandy Sound System Emulation. Auto only works if machine is set to tandy."
-msgstr "Povolí emulaci Tandy Sound System. Automatický režim funguje pouze při nastavení typu emulovaného počítače na „tandy“."
-
-msgctxt "#30680"
-msgid "Enable Disney Sound Source"
-msgstr "Povolit Disney Sound Source"
-
-msgctxt "#30681"
-msgid "Enable Disney Sound Source Emulation."
-msgstr "Povolí emulaci Disney Sound Source."
-
-msgctxt "#30682"
-msgid "MIDI"
-msgstr "MIDI"
-
-msgctxt "#30683"
-msgid "MIDI emulation and output."
-msgstr "Emulace a výstup MIDI."
-
-msgctxt "#30684"
-msgid "MPU-401 type"
-msgstr "Typ rozhraní MPU-401"
-
-msgctxt "#30685"
-msgid "Type of MPU-401 MIDI interface to emulate. \"Intelligent\" mode is the best choice."
-msgstr "Typ rozhraní MIDI MPU-401, které se má emulovat. Nejlepší volbou je režim „Inteligentní“."
-
-msgctxt "#30686"
-msgid "intelligent"
-msgstr "Inteligentní"
-
-msgctxt "#30687"
-msgid "UART"
-msgstr "UART"
-
-msgctxt "#30688"
-msgid "MIDI driver"
-msgstr "Ovladač MIDI"
-
-msgctxt "#30689"
-msgid ""
-"The MT-32 emulation driver uses Munt and needs the correct ROMs in the frontend's system directory.\n"
-"The SC-55 driver uses Nuked-SC55 (from DOSBox Pure) and needs the ROMs of a Roland SC-55 family module - ROM1.BIN, ROM2.BIN and the WAVEROM files - in an SC-55 directory in the system directory, or a ZIP of them named SC-55.zip.\n"
-"For BASSMIDI, you need to download the BASS and BASSMIDI libraries for your OS from https://www.un4seen.com and place them in the frontend's system directory.\n"
-"The libretro driver forwards MIDI to the frontend, in which case you need to configure MIDI output there."
-msgstr ""
-"Ovladač emulace MT-32 používá Munt a vyžaduje odpovídající soubory ROM v systémovém adresáři frontendu.\n"
-"Ovladač SC-55 používá Nuked-SC55 (z DOSBoxu Pure) a vyžaduje soubory ROM z modulu řady Roland SC-55 – ROM1.BIN, ROM2.BIN a soubory WAVEROM – buď v podadresáři SC-55 v systémovém adresáři, nebo v archivu ZIP s názvem SC-55.zip.\n"
-"Pro BASSMIDI je třeba z https://www.un4seen.com stáhnout knihovny BASS a BASSMIDI pro váš operační systém a umístit je do systémového adresáře frontendu.\n"
-"Ovladač libretro předává MIDI frontendu. V takovém případě je třeba ve frontendu nastavit výstup MIDI."
-
-msgctxt "#30690"
-msgid "ALSA"
-msgstr "ALSA"
-
-msgctxt "#30691"
-msgid "BASSMIDI"
-msgstr "BASSMIDI"
-
-msgctxt "#30692"
-msgid "FluidSynth"
-msgstr "FluidSynth"
-
-msgctxt "#30693"
-msgid "MT-32 emulator"
-msgstr "Emulátor MT-32"
-
-msgctxt "#30694"
-msgid "Roland SC-55 (Nuked-SC55)"
-msgstr "Roland SC-55 (Nuked-SC55)"
-
-msgctxt "#30695"
-msgid "libretro"
-msgstr "libretro"
-
-msgctxt "#30696"
-msgid "ALSA MIDI port"
-msgstr "Port MIDI v ALSA"
-
-msgctxt "#30697"
-msgid "ALSA port to send MIDI to."
-msgstr "Port ALSA, na který se má odesílat MIDI."
-
-msgctxt "#30698"
-msgid "Autodetect GS port (use GM if GS is not found)"
-msgstr "Automaticky rozpoznat port GS (použít GM, pokud se GS nenajde)"
-
-msgctxt "#30699"
-msgid "Autodetect GM port"
-msgstr "Automaticky rozpoznat port GM"
-
-msgctxt "#30700"
-msgid "Autodetect MT-32 port"
-msgstr "Automaticky rozpoznat port MT-32"
-
-msgctxt "#30701"
-msgid "Autodetect XG port"
-msgstr "Automaticky rozpoznat port XG"
-
-msgctxt "#30702"
-msgid "Autodetect GM2 port"
-msgstr "Automaticky rozpoznat port GM2"
-
-msgctxt "#30703"
-msgid "BASSMIDI soundfont"
-msgstr "Zvuková banka pro BASSMIDI"
-
-msgctxt "#30704"
-msgid "Soundfonts are looked for in the \"soundfonts\" directory inside the frontend's system directory. Supported formats are SF2 and SFZ."
-msgstr "Zvukové banky se hledají v podadresáři „soundfonts“ v systémovém adresáři frontendu. Podporované jsou formáty SF2 a SFZ."
-
-msgctxt "#30705"
-msgid "(no soundfonts found)"
-msgstr "(žádné zvukové banky nebyly nalezeny)"
-
-msgctxt "#30706"
-msgid "BASSMIDI soundfont volume"
-msgstr "Hlasitost SoundFontu v BASSMIDI"
-
-msgctxt "#30707"
-msgid "0.0"
-msgstr "0.0"
-
-msgctxt "#30708"
-msgid "0.1"
-msgstr "0.1"
-
-msgctxt "#30709"
-msgid "0.2"
-msgstr "0.2"
-
-msgctxt "#30710"
-msgid "0.3"
-msgstr "0.3"
-
-msgctxt "#30711"
-msgid "0.4"
-msgstr "0.4"
-
-msgctxt "#30712"
-msgid "0.5"
-msgstr "0.5"
-
-msgctxt "#30713"
-msgid "0.6"
-msgstr "0.6"
-
-msgctxt "#30714"
-msgid "0.7"
-msgstr "0.7"
-
-msgctxt "#30715"
-msgid "0.8"
-msgstr "0.8"
-
-msgctxt "#30716"
-msgid "0.9"
-msgstr "0.9"
-
-msgctxt "#30717"
-msgid "1.0"
-msgstr "1.0"
-
-msgctxt "#30718"
-msgid "1.1"
-msgstr "1.1"
-
-msgctxt "#30719"
-msgid "1.2"
-msgstr "1.2"
-
-msgctxt "#30720"
-msgid "1.3"
-msgstr "1.3"
-
-msgctxt "#30721"
-msgid "1.4"
-msgstr "1.4"
-
-msgctxt "#30722"
-msgid "1.5"
-msgstr "1.5"
-
-msgctxt "#30723"
-msgid "1.6"
-msgstr "1.6"
-
-msgctxt "#30724"
-msgid "1.7"
-msgstr "1.7"
-
-msgctxt "#30725"
-msgid "1.8"
-msgstr "1.8"
-
-msgctxt "#30726"
-msgid "1.9"
-msgstr "1.9"
-
-msgctxt "#30727"
-msgid "2.0"
-msgstr "2.0"
-
-msgctxt "#30728"
-msgid "2.5"
-msgstr "2.5"
-
-msgctxt "#30729"
-msgid "3.0"
-msgstr "3.0"
-
-msgctxt "#30730"
-msgid "3.5"
-msgstr "3.5"
-
-msgctxt "#30731"
-msgid "4.0"
-msgstr "4.0"
-
-msgctxt "#30732"
-msgid "4.5"
-msgstr "4.5"
-
-msgctxt "#30733"
-msgid "5.0"
-msgstr "5.0"
-
-msgctxt "#30734"
-msgid "6.0"
-msgstr "6.0"
-
-msgctxt "#30735"
-msgid "7.0"
-msgstr "7.0"
-
-msgctxt "#30736"
-msgid "8.0"
-msgstr "8.0"
-
-msgctxt "#30737"
-msgid "9.0"
-msgstr "9.0"
-
-msgctxt "#30738"
-msgid "10.0"
-msgstr "10.0"
-
-msgctxt "#30739"
-msgid "BASSMIDI voice count"
-msgstr "Počet hlasů BASSMIDI"
-
-msgctxt "#30740"
-msgid "Maximum number of samples that can play together. This is not the same thing as the maximum number of notes; multiple samples may be played for a single note. "
-msgstr "Maximální počet vzorků, které lze přehrávat současně. Tento limit se liší od maximálního počtu tónů, protože pro jeden tón se může přehrávat více vzorků. "
-
-msgctxt "#30741"
-msgid "140"
-msgstr "140"
-
-msgctxt "#30742"
-msgid "160"
-msgstr "160"
-
-msgctxt "#30743"
-msgid "180"
-msgstr "180"
-
-msgctxt "#30744"
-msgid "350"
-msgstr "350"
-
-msgctxt "#30745"
-msgid "FluidSynth soundfont"
-msgstr "Zvuková banka pro FluidSynth"
-
-msgctxt "#30746"
-msgid "Soundfonts are looked for in the \"soundfonts\" directory inside the frontend's system directory. Supported formats are SF2, SF3, DLS and GIG. SF2 and SF3 are the recommended formats."
-msgstr "Zvukové banky se hledají v adresáři „soundfonts“ uvnitř systémového adresáře frontendu. Podporované formáty jsou SF2, SF3, DLS a GIG. Doporučené formáty jsou SF2 a SF3."
-
-msgctxt "#30747"
-msgid "FluidSynth sample rate"
-msgstr "Vzorkovací frekvence FluidSynthu"
-
-msgctxt "#30748"
-msgid "The sample rate of the audio generated by the synthesizer."
-msgstr "Vzorkovací frekvence zvuku generovaného syntetizérem."
-
-msgctxt "#30749"
-msgid "8kHz"
-msgstr "8 kHz"
-
-msgctxt "#30750"
-msgid "11.025kHz"
-msgstr "11,025 kHz"
-
-msgctxt "#30751"
-msgid "16kHz"
-msgstr "16 kHz"
-
-msgctxt "#30752"
-msgid "22.05kHz"
-msgstr "22,05 kHz"
-
-msgctxt "#30753"
-msgid "32kHz"
-msgstr "32 kHz"
-
-msgctxt "#30754"
-msgid "44.1kHz"
-msgstr "44,1 kHz"
-
-msgctxt "#30755"
-msgid "48kHz"
-msgstr "48 kHz"
-
-msgctxt "#30756"
-msgid "96kHz"
-msgstr "96 kHz"
-
-msgctxt "#30757"
-msgid "FluidSynth volume gain"
-msgstr "Výstupní zesílení FluidSynthu"
-
-msgctxt "#30758"
-msgid "The volume gain is applied to the final output of the synthesizer. Usually this needs to be rather low (0.2-0.5) for most soundfonts to avoid audio clipping and distortion. "
-msgstr "Zesílení se použije na konečný výstup syntetizéru. U většiny souborů SoundFont bývá potřeba nastavit poměrně nízkou hodnotu (0,2–0,5), aby nedocházelo k ořezávání signálu a zkreslení zvuku. "
-
-msgctxt "#30759"
-msgid "FluidSynth polyphony"
-msgstr "Polyfonie FluidSynthu"
-
-msgctxt "#30760"
-msgid "The polyphony defines how many voices can be played in parallel. Higher values are more CPU intensive."
-msgstr "Polyfonie určuje, kolik hlasů může znít současně. Vyšší hodnoty více zatěžují CPU."
-
-msgctxt "#30761"
-msgid "128"
-msgstr "128"
-
-msgctxt "#30762"
-msgid "256"
-msgstr "256"
-
-msgctxt "#30763"
-msgid "384"
-msgstr "384"
-
-msgctxt "#30764"
-msgid "512"
-msgstr "512"
-
-msgctxt "#30765"
-msgid "768"
-msgstr "768"
-
-msgctxt "#30766"
-msgid "1024"
-msgstr "1024"
-
-msgctxt "#30767"
-msgid "1536"
-msgstr "1536"
-
-msgctxt "#30768"
-msgid "2048"
-msgstr "2048"
-
-msgctxt "#30769"
-msgid "3072"
-msgstr "3072"
-
-msgctxt "#30770"
-msgid "4096"
-msgstr "4096"
-
-msgctxt "#30771"
-msgid "FluidSynth CPU cores"
-msgstr "Počet jader CPU pro FluidSynth"
-
-msgctxt "#30772"
-msgid "Sets the number of synthesis CPU cores. If set to a value greater than 1, then additional synthesis threads will be created to take advantage of a multi CPU or CPU core system."
-msgstr "Nastavuje počet jader CPU používaných pro syntézu. Pokud je nastavena hodnota větší než 1, vytvoří se další vlákna pro syntézu, aby bylo možné využít více procesorů nebo více jader CPU."
-
-msgctxt "#30773"
-msgid "FluidSynth enable reverb"
-msgstr "Povolit dozvuk ve FluidSynthu"
-
-msgctxt "#30774"
-msgid "FluidSynth reverb room size"
-msgstr "Velikost místnosti pro dozvuk ve FluidSynthu"
-
-msgctxt "#30775"
-msgid "FluidSynth reverb damping"
-msgstr "Tlumení dozvuku ve FluidSynthu"
-
-msgctxt "#30776"
-msgid "FluidSynth reverb width"
-msgstr "Šířka dozvuku ve FluidSynthu"
-
-msgctxt "#30777"
-msgid "12.0"
-msgstr "12.0"
-
-msgctxt "#30778"
-msgid "14.0"
-msgstr "14.0"
-
-msgctxt "#30779"
-msgid "16.0"
-msgstr "16.0"
-
-msgctxt "#30780"
-msgid "18.0"
-msgstr "18.0"
-
-msgctxt "#30781"
-msgid "20.0"
-msgstr "20.0"
-
-msgctxt "#30782"
-msgid "25.0"
-msgstr "25.0"
-
-msgctxt "#30783"
-msgid "30.0"
-msgstr "30.0"
-
-msgctxt "#30784"
-msgid "35.0"
-msgstr "35.0"
-
-msgctxt "#30785"
-msgid "40.0"
-msgstr "40.0"
-
-msgctxt "#30786"
-msgid "45.0"
-msgstr "45.0"
-
-msgctxt "#30787"
-msgid "50.0"
-msgstr "50.0"
-
-msgctxt "#30788"
-msgid "60.0"
-msgstr "60.0"
-
-msgctxt "#30789"
-msgid "70.0"
-msgstr "70.0"
-
-msgctxt "#30790"
-msgid "80.0"
-msgstr "80.0"
-
-msgctxt "#30791"
-msgid "90.0"
-msgstr "90.0"
-
-msgctxt "#30792"
-msgid "100.0"
-msgstr "100.0"
-
-msgctxt "#30793"
-msgid "FluidSynth reverb level"
-msgstr "Úroveň dozvuku ve FluidSynthu"
-
-msgctxt "#30794"
-msgid "FluidSynth enable chorus"
-msgstr "Povolit efekt chorus ve FluidSynthu"
-
-msgctxt "#30795"
-msgid "FluidSynth chorus voices"
-msgstr "Počet hlasů efektu chorus ve FluidSynthu"
-
-msgctxt "#30796"
-msgid "FluidSynth chorus level"
-msgstr "Úroveň efektu chorus ve FluidSynthu"
-
-msgctxt "#30797"
-msgid "2.2"
-msgstr "2.2"
-
-msgctxt "#30798"
-msgid "2.4"
-msgstr "2.4"
-
-msgctxt "#30799"
-msgid "2.6"
-msgstr "2.6"
-
-msgctxt "#30800"
-msgid "2.8"
-msgstr "2.8"
-
-msgctxt "#30801"
-msgid "5.5"
-msgstr "5.5"
-
-msgctxt "#30802"
-msgid "6.5"
-msgstr "6.5"
-
-msgctxt "#30803"
-msgid "7.5"
-msgstr "7.5"
-
-msgctxt "#30804"
-msgid "8.5"
-msgstr "8.5"
-
-msgctxt "#30805"
-msgid "9.5"
-msgstr "9.5"
-
-msgctxt "#30806"
-msgid "FluidSynth chorus speed"
-msgstr "Rychlost efektu chorus ve FluidSynthu"
-
-msgctxt "#30807"
-msgid "2.1"
-msgstr "2.1"
-
-msgctxt "#30808"
-msgid "2.3"
-msgstr "2.3"
-
-msgctxt "#30809"
-msgid "2.7"
-msgstr "2.7"
-
-msgctxt "#30810"
-msgid "2.9"
-msgstr "2.9"
-
-msgctxt "#30811"
-msgid "3.1"
-msgstr "3.1"
-
-msgctxt "#30812"
-msgid "3.2"
-msgstr "3.2"
-
-msgctxt "#30813"
-msgid "3.3"
-msgstr "3.3"
-
-msgctxt "#30814"
-msgid "3.4"
-msgstr "3.4"
-
-msgctxt "#30815"
-msgid "3.6"
-msgstr "3.6"
-
-msgctxt "#30816"
-msgid "3.7"
-msgstr "3.7"
-
-msgctxt "#30817"
-msgid "3.8"
-msgstr "3.8"
-
-msgctxt "#30818"
-msgid "3.9"
-msgstr "3.9"
-
-msgctxt "#30819"
-msgid "4.1"
-msgstr "4.1"
-
-msgctxt "#30820"
-msgid "4.2"
-msgstr "4.2"
-
-msgctxt "#30821"
-msgid "4.3"
-msgstr "4.3"
-
-msgctxt "#30822"
-msgid "4.4"
-msgstr "4.4"
-
-msgctxt "#30823"
-msgid "4.6"
-msgstr "4.6"
-
-msgctxt "#30824"
-msgid "4.7"
-msgstr "4.7"
-
-msgctxt "#30825"
-msgid "4.8"
-msgstr "4.8"
-
-msgctxt "#30826"
-msgid "4.9"
-msgstr "4.9"
-
-msgctxt "#30827"
-msgid "FluidSynth chorus depth"
-msgstr "Hloubka efektu chorus ve FluidSynthu"
-
-msgctxt "#30828"
-msgid "192"
-msgstr "192"
-
-msgctxt "#30829"
-msgid "224"
-msgstr "224"
-
-msgctxt "#30830"
-msgid "MT-32 hardware type"
-msgstr "Typ hardwaru MT-32"
-
-msgctxt "#30831"
-msgid "Type of MT-32 module to emulate. MT-32 is the older, original model. The CM-32L and LAPC-I are later models that provide some extra instruments not found on the original MT-32. Some games make use of these extra sounds and won't sound correct on the original MT-32."
-msgstr "Typ modulu MT-32, který se má emulovat. MT-32 je starší, původní model. CM-32L a LAPC-I jsou pozdější modely, které nabízejí i nástroje, jež původní MT-32 nemá. Některé hry tyto dodatečné zvuky využívají a na původním MT-32 nebudou znít správně."
-
-msgctxt "#30832"
-msgid "MT-32"
-msgstr "MT-32"
-
-msgctxt "#30833"
-msgid "CM-32L/LAPC-I"
-msgstr "CM-32L/LAPC-I"
-
-msgctxt "#30834"
-msgid "MT-32 reverse stereo channels"
-msgstr "Prohodit stereofonní kanály MT-32"
-
-msgctxt "#30835"
-msgid "MT-32 threaded emulation"
-msgstr "Emulace MT-32 v samostatném vlákně"
-
-msgctxt "#30836"
-msgid "Run MT-32 emulation in its own thread. Improves performance on multi-core CPUs."
-msgstr "Spustí emulaci MT-32 v samostatném vlákně. Zvyšuje výkon na vícejádrových procesorech."
-
-msgctxt "#30837"
-msgid "MT-32 threaded chunk size"
-msgstr "Velikost bloku při emulaci MT-32 ve vlákně"
-
-msgctxt "#30838"
-msgid "Minimum milliseconds of data to render at once. Increasing this value reduces rendering overhead which may improve performance but also increases audio lag."
-msgstr "Udává minimální počet milisekund zvuku, které se vygenerují najednou. Zvýšení hodnoty snižuje režii generování zvuku, což může zvýšit výkon, ale také zvětšuje zpoždění zvuku."
-
-msgctxt "#30839"
-msgid "2ms"
-msgstr "2 ms"
-
-msgctxt "#30840"
-msgid "3ms"
-msgstr "3 ms"
-
-msgctxt "#30841"
-msgid "4ms"
-msgstr "4 ms"
-
-msgctxt "#30842"
-msgid "5ms"
-msgstr "5 ms"
-
-msgctxt "#30843"
-msgid "7ms"
-msgstr "7 ms"
-
-msgctxt "#30844"
-msgid "10ms"
-msgstr "10 ms"
-
-msgctxt "#30845"
-msgid "13ms"
-msgstr "13 ms"
-
-msgctxt "#30846"
-msgid "16ms"
-msgstr "16 ms"
-
-msgctxt "#30847"
-msgid "20ms"
-msgstr "20 ms"
-
-msgctxt "#30848"
-msgid "24ms"
-msgstr "24 ms"
-
-msgctxt "#30849"
-msgid "28ms"
-msgstr "28 ms"
-
-msgctxt "#30850"
-msgid "32ms"
-msgstr "32 ms"
-
-msgctxt "#30851"
-msgid "40ms"
-msgstr "40 ms"
-
-msgctxt "#30852"
-msgid "48ms"
-msgstr "48 ms"
-
-msgctxt "#30853"
-msgid "56ms"
-msgstr "56 ms"
-
-msgctxt "#30854"
-msgid "64ms"
-msgstr "64 ms"
-
-msgctxt "#30855"
-msgid "80ms"
-msgstr "80 ms"
-
-msgctxt "#30856"
-msgid "96ms"
-msgstr "96 ms"
-
-msgctxt "#30857"
-msgid "MT-32 threaded prebuffer size"
-msgstr "Velikost předběžné vyrovnávací paměti při emulaci MT-32 ve vlákně"
-
-msgctxt "#30858"
-msgid "How many milliseconds of data to render ahead. Increasing this value may help to avoid underruns but also increases audio lag. Cannot be set less than or equal to the chunk size value."
-msgstr "Udává, kolik milisekund zvuku se má vygenerovat předem. Zvýšení hodnoty může pomoci zabránit výpadkům způsobeným nedostatkem dat ve vyrovnávací paměti, ale také zvětšuje zpoždění zvuku. Hodnota musí být větší než velikost bloku."
-
-msgctxt "#30859"
-msgid "112ms"
-msgstr "112 ms"
-
-msgctxt "#30860"
-msgid "128ms"
-msgstr "128 ms"
-
-msgctxt "#30861"
-msgid "144ms"
-msgstr "144 ms"
-
-msgctxt "#30862"
-msgid "160ms"
-msgstr "160 ms"
-
-msgctxt "#30863"
-msgid "176ms"
-msgstr "176 ms"
-
-msgctxt "#30864"
-msgid "192ms"
-msgstr "192 ms"
-
-msgctxt "#30865"
-msgid "MT-32 max partials"
-msgstr "Maximální počet zvukových složek MT-32"
-
-msgctxt "#30866"
-msgid "The maximum number of partials playing simultaneously. A value of 32 matches real MT-32 hardware. Lowering this value increases performance at the cost of notes getting cut off sooner. Increasing it allows more notes to stay audible compared to real hardware at the cost of performance."
-msgstr "Maximální počet zvukových složek, které mohou znít současně. Hodnota 32 odpovídá skutečnému hardwaru MT-32. Snížení hodnoty zvyšuje výkon, ale tóny se ukončují dříve. Zvýšení hodnoty umožňuje, aby oproti skutečnému hardwaru zůstalo slyšitelných více tónů, ale snižuje výkon."
-
-msgctxt "#30867"
-msgid "144"
-msgstr "144"
-
-msgctxt "#30868"
-msgid "176"
-msgstr "176"
-
-msgctxt "#30869"
-msgid "MT-32 DAC input emulation mode"
-msgstr "Režim emulace vstupu DAC u MT-32"
-
-msgctxt "#30870"
-msgid ""
-"High quality: Produces samples at double the volume, without tricks. Higher quality than the real devices.\n"
-"Pure: Produces samples that exactly match the bits output from the emulated LA32. Nicer overdrive characteristics than the DAC hacks (it simply clips samples within range.) Much less likely to overdrive than any other mode. Half the volume of any of the other modes.\n"
-"Gen 1: Re-orders the LA32 output bits as in the early generation MT-32.\n"
-"Gen 2: Re-orders the LA32 output bits as in the later generations MT-32 and CM-32Ls."
-msgstr ""
-"Vysoká kvalita: Generuje vzorky s dvojnásobnou hlasitostí bez zvláštních úprav. Nabízí vyšší kvalitu než skutečná zařízení.\n"
-"Čistý: Generuje vzorky, které bitově přesně odpovídají výstupu emulovaného čipu LA32. Při přebuzení se chová lépe než režimy s úpravami pro DAC (hodnoty vzorků jednoduše omezí na povolený rozsah). Pravděpodobnost přebuzení je mnohem nižší než v kterémkoli jiném režimu. Má poloviční hlasitost oproti kterémukoli jinému režimu.\n"
-"1. generace: Mění pořadí výstupních bitů čipu LA32 stejně jako raná generace MT-32.\n"
-"2. generace: Mění pořadí výstupních bitů čipu LA32 stejně jako pozdější verze MT-32 a model CM-32L."
-
-msgctxt "#30871"
-msgid "high quality"
-msgstr "vysoká kvalita"
-
-msgctxt "#30872"
-msgid "pure"
-msgstr "čistý"
-
-msgctxt "#30873"
-msgid "gen 1"
-msgstr "1. generace"
-
-msgctxt "#30874"
-msgid "gen 2"
-msgstr "2. generace"
-
-msgctxt "#30875"
-msgid "MT-32 analog output emulation mode"
-msgstr "Režim emulace analogového výstupu MT-32"
-
-msgctxt "#30876"
-msgid ""
-"Digital: Only digital path is emulated. The output samples correspond to the digital output signal appeared at the DAC entrance. Fastest mode.\n"
-"Coarse: Coarse emulation of LPF circuit. High frequencies are boosted, sample rate remains unchanged. A bit better sounding but also a bit slower.\n"
-"Accurate: Finer emulation of LPF circuit. Output signal is upsampled to 48 kHz to allow emulation of audible mirror spectra above 16 kHz, which is passed through the LPF circuit without significant attenuation. Sounding is closer to the analog output from real hardware but also slower than \"digital\" and \"coarse\".\n"
-"Oversampled: Same as \"accurate\" but the output signal is 2x oversampled, i.e. the output sample rate is 96 kHz. Even slower than all the other modes but better retains highest frequencies while further resampled in DOSBox mixer."
-msgstr ""
-"Digitální: Emuluje se pouze digitální cesta signálu. Výstupní vzorky odpovídají digitálnímu signálu na vstupu DAC. Nejrychlejší režim.\n"
-"Hrubý: Hrubá emulace obvodu dolní propusti (LPF). Vysoké frekvence se zesilují a vzorkovací frekvence zůstává stejná. Zvuk je o něco lepší, zpracování však o něco pomalejší.\n"
-"Přesný: Jemnější emulace obvodu LPF. Vzorkovací frekvence výstupního signálu se zvyšuje na 48 kHz, aby bylo možné emulovat slyšitelné zrcadlové složky spektra nad 16 kHz, které procházejí obvodem LPF bez výrazného útlumu. Zvuk se více blíží analogovému výstupu skutečného hardwaru, zpracování je však pomalejší než v režimech „digitální“ a „hrubý“.\n"
-"S nadvzorkováním: Stejný jako režim „přesný“, ale výstupní signál se nadvzorkuje 2×, tedy na výstupní vzorkovací frekvenci 96 kHz. Je ještě pomalejší než všechny ostatní režimy, ale lépe zachovává nejvyšší frekvence při následném převzorkování ve směšovači DOSBoxu."
-
-msgctxt "#30877"
-msgid "digital"
-msgstr "digitální"
-
-msgctxt "#30878"
-msgid "coarse"
-msgstr "hrubý"
-
-msgctxt "#30879"
-msgid "accurate"
-msgstr "přesný"
-
-msgctxt "#30880"
-msgid "oversampled"
-msgstr "s nadvzorkováním"
-
-msgctxt "#30881"
-msgid "MT-32 reverb mode"
-msgstr "Režim dozvuku MT-32"
-
-msgctxt "#30882"
-msgid "Reverb emulation mode. \"Auto\" will automatically adjust reverb parameters to match the loaded control ROM version."
-msgstr "Režim emulace dozvuku. Automatický režim nastaví parametry dozvuku podle verze načtené řídicí ROM."
-
-msgctxt "#30883"
-msgid "room"
-msgstr "místnost"
-
-msgctxt "#30884"
-msgid "hall"
-msgstr "sál"
-
-msgctxt "#30885"
-msgid "plate"
-msgstr "deska"
-
-msgctxt "#30886"
-msgid "tap delay"
-msgstr "zpoždění s odbočkami"
-
-msgctxt "#30887"
-msgid "MT-32 reverb decay time"
-msgstr "Doba dozvuku MT-32"
-
-msgctxt "#30888"
-msgid "MT-32 reverb level"
-msgstr "Úroveň dozvuku MT-32"
-
-msgctxt "#30889"
-msgid "MT-32 sample rate"
-msgstr "Vzorkovací frekvence MT-32"
-
-msgctxt "#30890"
-msgid "49.716kHz"
-msgstr "49,716 kHz"
-
-msgctxt "#30891"
-msgid "MT-32 resampling quality"
-msgstr "Kvalita převzorkování MT-32"
-
-msgctxt "#30892"
-msgid "fastest"
-msgstr "nejrychlejší"
-
-msgctxt "#30893"
-msgid "good"
-msgstr "dobrá"
-
-msgctxt "#30894"
-msgid "best"
-msgstr "nejlepší"
-
-msgctxt "#30895"
-msgid "MT-32 nice amp ramp"
-msgstr "Plynulé změny amplitudy u MT-32"
-
-msgctxt "#30896"
-msgid "Improves amplitude ramp for sustaining instruments. Quick changes of volume or expression on a MIDI channel may result in amp jumps on real hardware. Enabling this option prevents this from happening. Disabling this options preserves emulation accuracy."
-msgstr "Zajišťuje plynulejší změny amplitudy u nástrojů s drženým tónem. Rychlé změny hlasitosti nebo exprese na kanálu MIDI mohou na skutečném hardwaru způsobit skokové změny amplitudy. Zapnutím této volby se jim předejde. Vypnutím této volby se zachová věrnost emulace."
-
-msgctxt "#30897"
-msgid "Pinhack"
-msgstr "Pinhack"
-
-msgctxt "#30898"
-msgid "Pinhack configuration options. Pinhack is a no-scroll hack for some pinball games."
-msgstr "Nastavení Pinhacku. Pinhack je úprava, která u některých pinballových her umožňuje zobrazení bez posouvání obrazu."
-
-msgctxt "#30899"
-msgid "A hack that allows some pinball games to display the whole table without scrolling. Do not enable this unless you're playing a game that works with it. It will cause severe issues with other games. See https://github.com/DeXteRrBDN/dosbox-pinhack for more information."
-msgstr "Úprava, která u některých pinballových her umožňuje zobrazit celý stůl bez posouvání obrazu. Povolte ji pouze při hraní her, se kterými funguje. U ostatních her způsobí vážné problémy. Další informace najdete na https://github.com/DeXteRrBDN/dosbox-pinhack."
-
-msgctxt "#30900"
-msgid "on"
-msgstr "zapnuto"
-
-msgctxt "#30901"
-msgid "off"
-msgstr "vypnuto"
-
-msgctxt "#30902"
-msgid "Initial mode"
-msgstr "Počáteční režim"
-
-msgctxt "#30903"
-msgid "Whether or not to start with pinhack toggled on or off. It can be toggled on and off at any point with the Insert key."
-msgstr "Určuje, zda bude Pinhack při spuštění zapnutý, nebo vypnutý. Kdykoli ho lze zapnout nebo vypnout klávesou Insert."
-
-msgctxt "#30904"
-msgid "activated"
-msgstr "aktivováno"
-
-msgctxt "#30905"
-msgid "deactivated"
-msgstr "deaktivováno"
-
-msgctxt "#30906"
-msgid "Horizontal trigger range"
-msgstr "Rozsah vodorovného rozlišení pro aktivaci"
-
-msgctxt "#30907"
-msgid "The horizontal resolution range the pinball hack should trigger at. Usually not needed."
-msgstr "Rozsah vodorovného rozlišení, při kterém se má Pinhack aktivovat. Obvykle není potřeba ho nastavovat."
-
-msgctxt "#30908"
-msgid "disabled"
-msgstr "vypnuto"
-
-msgctxt "#30909"
-msgid "300-310"
-msgstr "300-310"
-
-msgctxt "#30910"
-msgid "311-320"
-msgstr "311-320"
-
-msgctxt "#30911"
-msgid "321-330"
-msgstr "321-330"
-
-msgctxt "#30912"
-msgid "331-340"
-msgstr "331-340"
-
-msgctxt "#30913"
-msgid "341-350"
-msgstr "341-350"
-
-msgctxt "#30914"
-msgid "351-360"
-msgstr "351-360"
-
-msgctxt "#30915"
-msgid "361-370"
-msgstr "361-370"
-
-msgctxt "#30916"
-msgid "371-380"
-msgstr "371-380"
-
-msgctxt "#30917"
-msgid "381-390"
-msgstr "381-390"
-
-msgctxt "#30918"
-msgid "391-400"
-msgstr "391-400"
-
-msgctxt "#30919"
-msgid "401-410"
-msgstr "401-410"
-
-msgctxt "#30920"
-msgid "411-420"
-msgstr "411-420"
-
-msgctxt "#30921"
-msgid "421-430"
-msgstr "421-430"
-
-msgctxt "#30922"
-msgid "431-440"
-msgstr "431-440"
-
-msgctxt "#30923"
-msgid "441-450"
-msgstr "441-450"
-
-msgctxt "#30924"
-msgid "451-460"
-msgstr "451-460"
-
-msgctxt "#30925"
-msgid "461-470"
-msgstr "461-470"
-
-msgctxt "#30926"
-msgid "471-480"
-msgstr "471-480"
-
-msgctxt "#30927"
-msgid "481-490"
-msgstr "481-490"
-
-msgctxt "#30928"
-msgid "491-500"
-msgstr "491-500"
-
-msgctxt "#30929"
-msgid "501-510"
-msgstr "501-510"
-
-msgctxt "#30930"
-msgid "511-520"
-msgstr "511-520"
-
-msgctxt "#30931"
-msgid "521-530"
-msgstr "521-530"
-
-msgctxt "#30932"
-msgid "531-540"
-msgstr "531-540"
-
-msgctxt "#30933"
-msgid "541-550"
-msgstr "541-550"
-
-msgctxt "#30934"
-msgid "551-560"
-msgstr "551-560"
-
-msgctxt "#30935"
-msgid "561-570"
-msgstr "561-570"
-
-msgctxt "#30936"
-msgid "571-580"
-msgstr "571-580"
-
-msgctxt "#30937"
-msgid "581-590"
-msgstr "581-590"
-
-msgctxt "#30938"
-msgid "591-600"
-msgstr "591-600"
-
-msgctxt "#30939"
-msgid "601-610"
-msgstr "601-610"
-
-msgctxt "#30940"
-msgid "611-620"
-msgstr "611-620"
-
-msgctxt "#30941"
-msgid "621-630"
-msgstr "621-630"
-
-msgctxt "#30942"
-msgid "631-640"
-msgstr "631-640"
-
-msgctxt "#30943"
-msgid "Vertical trigger range"
-msgstr "Rozsah svislého rozlišení pro aktivaci"
-
-msgctxt "#30944"
-msgid "The vertical resolution range the pinball hack should trigger at."
-msgstr "Rozsah svislého rozlišení, při kterém se má Pinhack aktivovat."
-
-msgctxt "#30945"
-msgid "200-210"
-msgstr "200-210"
-
-msgctxt "#30946"
-msgid "211-220"
-msgstr "211-220"
-
-msgctxt "#30947"
-msgid "221-230"
-msgstr "221-230"
-
-msgctxt "#30948"
-msgid "231-240"
-msgstr "231-240"
-
-msgctxt "#30949"
-msgid "241-250"
-msgstr "241-250"
-
-msgctxt "#30950"
-msgid "251-260"
-msgstr "251-260"
-
-msgctxt "#30951"
-msgid "261-270"
-msgstr "261-270"
-
-msgctxt "#30952"
-msgid "271-280"
-msgstr "271-280"
-
-msgctxt "#30953"
-msgid "281-290"
-msgstr "281-290"
-
-msgctxt "#30954"
-msgid "291-300"
-msgstr "291-300"
-
-msgctxt "#30955"
-msgid "301-310"
-msgstr "301-310"
-
-msgctxt "#30956"
-msgid "Coarse expand height"
-msgstr "Hrubé nastavení cílové výšky obrazu"
-
-msgctxt "#30957"
-msgid "The coarse vertical resolution to expand the game to. You need the correct value for each individual game."
-msgstr "Hrubá hodnota svislého rozlišení, na které se má obraz hry zvětšit. Pro každou hru je potřeba zvolit správnou hodnotu."
-
-msgctxt "#30958"
-msgid "Fine expand height"
-msgstr "Jemné nastavení cílové výšky obrazu"
-
-msgctxt "#30959"
-msgid "Combine this with the coarse expand height to get a final value. For example setting coarse to 600 and fine to 9 will result in an expand height of 609 (Pinball Fantasies)."
-msgstr "Přičtením této hodnoty k hrubému nastavení cílové výšky obrazu získáte výslednou výšku. Například při hrubém nastavení 600 a jemném nastavení 9 bude výsledná výška 609 (Pinball Fantasies)."
-
-msgctxt "#30960"
-msgid "Logging"
-msgstr "Protokolování"
-
-msgctxt "#30961"
-msgid "Event logging."
-msgstr "Záznam událostí."
-
-msgctxt "#30962"
-msgid "Output method"
-msgstr "Způsob výstupu"
-
-msgctxt "#30963"
-msgid "Where to send log output. \"Frontend\" will send it to the frontend, while \"stdout/stderr\" will print it to standard output or standard error (warnings and errors go to stderr, debug and informational messages to stdout.)"
-msgstr "Určuje, kam se bude odesílat výstup protokolu. Volba „frontend“ jej předá frontendu, zatímco volba „stdout/stderr“ jej vypíše na standardní výstup nebo standardní chybový výstup (varování a chyby se vypisují na stderr, ladicí a informační zprávy na stdout)."
-
-msgctxt "#30964"
-msgid "frontend"
-msgstr "frontend"
-
-msgctxt "#30965"
-msgid "stdout/stderr"
-msgstr "stdout/stderr"
-
-msgctxt "#30966"
-msgid "Verbosity level"
-msgstr "Úroveň podrobnosti protokolu"
-
-msgctxt "#30967"
-msgid "debug"
-msgstr "ladění"
-
-msgctxt "#30968"
-msgid "info"
-msgstr "informace"
-
-msgctxt "#30969"
-msgid "warnings"
-msgstr "varování"
-
-msgctxt "#30970"
-msgid "errors"
-msgstr "chyby"
+#~ msgctxt "#30007"
+#~ msgid "CPU core"
+#~ msgstr "Jádro CPU"
+
+#~ msgctxt "#30008"
+#~ msgid "CPU type"
+#~ msgstr "Typ CPU"
+
+#~ msgctxt "#30014"
+#~ msgid "normal2x"
+#~ msgstr "normal2x"
+
+#~ msgctxt "#30015"
+#~ msgid "normal3x"
+#~ msgstr "normal3x"
+
+#~ msgctxt "#30030"
+#~ msgid "Enable IPX networking"
+#~ msgstr "Povolit síťovou komunikaci přes IPX"
+
+#~ msgctxt "#30031"
+#~ msgid "Enable IPX over UDP tunneling."
+#~ msgstr "Povolit tunelování IPX přes UDP."
+
+#~ msgctxt "#30032"
+#~ msgid "true"
+#~ msgstr "ano"
+
+#~ msgctxt "#30033"
+#~ msgid "false"
+#~ msgstr "ne"
+
+#~ msgctxt "#30034"
+#~ msgid "Core option behavior"
+#~ msgstr "Chování voleb jádra"
+
+#~ msgctxt "#30035"
+#~ msgid "Options relating to the behavior of the core options themselves."
+#~ msgstr "Volby týkající se chování samotných voleb jádra."
+
+#~ msgctxt "#30036"
+#~ msgid "Core option handling"
+#~ msgstr "Zpracování voleb jádra"
+
+#~ msgctxt "#30037"
+#~ msgid ""
+#~ "When configuring emulation settings using the loaded .conf file's INI properties or with DOSBox commands (like \"config -set\",) there will be conflicts with the core options. This setting specifies how those conflicts should be handled.\n"
+#~ "\n"
+#~ "Lock changed options: Lock the core option to a single value. No changes will be allowed through the core options UI. The core option becomes purely informational, simply displaying the current value that was set in the .conf file or through DOSBox commands.\n"
+#~ "\n"
+#~ "Disable changed options: Disable and hide the core option. Its current value will not be changed. If the frontend doesn't support option hiding, changing the option will have no effect."
+#~ msgstr ""
+#~ "Při nastavování emulace pomocí parametrů INI z načteného souboru .conf nebo pomocí příkazů DOSBoxu (například „config -set“) dochází ke konfliktům s volbami jádra. Toto nastavení určuje, jak se mají tyto konflikty řešit.\n"
+#~ "\n"
+#~ "Zamknout změněné volby: Volba jádra se uzamkne na jedné hodnotě. V rozhraní voleb jádra ji už nelze změnit. Slouží pouze pro informaci a zobrazuje aktuální hodnotu nastavenou v souboru .conf nebo příkazem DOSBoxu.\n"
+#~ "\n"
+#~ "Zakázat změněné volby: Volba jádra se zakáže a skryje. Její aktuální hodnota zůstane stejná. Pokud frontend nepodporuje skrývání voleb, změna volby nebude mít žádný účinek."
+
+#~ msgctxt "#30038"
+#~ msgid "lock changed options"
+#~ msgstr "zamknout změněné volby"
+
+#~ msgctxt "#30039"
+#~ msgid "disable changed options"
+#~ msgstr "zakázat změněné volby"
+
+#~ msgctxt "#30040"
+#~ msgid "Always load DOSBox.conf"
+#~ msgstr "Vždy načíst DOSBox.conf"
+
+#~ msgctxt "#30041"
+#~ msgid ""
+#~ "Always load the DOSBox.conf file if it exists in the libretro saves directory. Normally, this is not done when loading a custom conf file as content. This is the equivalent to using the \"-userconf\" option with stand-alone dosbox.\n"
+#~ "\n"
+#~ "A DOSBox.conf file based on the current dosbox settings can be generated with the \"config -wcd\" command."
+#~ msgstr ""
+#~ "Vždy načíst soubor DOSBox.conf, pokud existuje v adresáři uložených dat Libretro. Při načítání vlastního konfiguračního souboru jako obsahu se to běžně nedělá. Odpovídá to použití přepínače „-userconf“ v samostatném DOSBoxu.\n"
+#~ "\n"
+#~ "Soubor DOSBox.conf lze podle aktuálního nastavení DOSBoxu vytvořit příkazem „config -wcd“."
+
+#~ msgctxt "#30042"
+#~ msgid "Show all options"
+#~ msgstr "Zobrazit všechny volby"
+
+#~ msgctxt "#30043"
+#~ msgid "Show all options, including those that usually do not require changing."
+#~ msgstr "Zobrazit všechny volby včetně těch, které obvykle není třeba měnit."
+
+#~ msgctxt "#30044"
+#~ msgid "Show keyboard mapping options"
+#~ msgstr "Zobrazit volby mapování klávesnice"
+
+#~ msgctxt "#30045"
+#~ msgid "Timing"
+#~ msgstr "Časování"
+
+#~ msgctxt "#30046"
+#~ msgid "Timing and synchronization."
+#~ msgstr "Časování a synchronizace."
+
+#~ msgctxt "#30047"
+#~ msgid "Frame timing mode"
+#~ msgstr "Režim časování snímků"
+
+#~ msgctxt "#30048"
+#~ msgid "External mode is the recommended setting. It enables the frontend to drive frame pacing. It has no input lag and allows frontend features like DRC and Frame Delay to work correctly. Internal mode runs out of sync with the frontend. This allows for 60FPS output when running 70FPS games, but input lag and stutter/judder are increased. If you have a high refresh rate display (70Hz or better,) then use external mode. It also works great with VRR (g-sync/freesync.) Internal mode is mostly only useful for 60Hz displays in order to get rid of tearing in 70FPS games."
+#~ msgstr "Doporučuje se externí režim. Umožňuje frontendu řídit časování výstupu snímků. Nevnáší zpoždění vstupu a umožňuje správné fungování funkcí frontendu, jako jsou DRC a Frame Delay. Interní režim běží bez synchronizace s frontendem. Umožňuje výstup při 60 FPS u her běžících při 70 FPS, zvyšuje ale zpoždění vstupu, zadrhávání a nerovnoměrnost pohybu. Pokud máte displej s vysokou obnovovací frekvencí (70 Hz nebo vyšší), použijte externí režim. Funguje velmi dobře i s VRR (G-SYNC/FreeSync). Interní režim se hodí prakticky jen u displejů s frekvencí 60 Hz k odstranění trhání obrazu ve hrách běžících při 70 FPS."
+
+#~ msgctxt "#30049"
+#~ msgid "external"
+#~ msgstr "externí"
+
+#~ msgctxt "#30050"
+#~ msgid "internal (fixed 60FPS)"
+#~ msgstr "interní (pevně 60 FPS)"
+
+#~ msgctxt "#30051"
+#~ msgid "Override emulated video refresh rate"
+#~ msgstr "Vynutit obnovovací frekvenci emulovaného obrazu"
+
+#~ msgctxt "#30052"
+#~ msgid ""
+#~ "Forces the emulated refresh rate to a specific value. This can be useful as a method of slowing down game speed without affecting audio speed. Only works in games that use vsync to limit their speed. Keep in mind that this is a hack and might break some games. Using external timing mode is recommended when enabling this.\n"
+#~ "\n"
+#~ "Example use cases for this option are forcing Turrican 2 to run at 50Hz in order to match the speed of the original Amiga version, or forcing a 70Hz game to run at a slower 60Hz if you don't have a high refresh rate display and you don't mind the slower game speed."
+#~ msgstr ""
+#~ "Vynutí konkrétní hodnotu emulované obnovovací frekvence. To se může hodit ke zpomalení hry při zachování rychlosti zvuku. Funguje pouze u her, které svou rychlost omezují pomocí VSync. Jde o obezličku, která může u některých her způsobit nesprávné fungování. Při použití této volby se doporučuje externí režim časování.\n"
+#~ "\n"
+#~ "Tuto volbu můžete například použít k vynucení frekvence 50 Hz ve hře Turrican 2, aby běžela stejnou rychlostí jako původní verze pro Amigu. Můžete také snížit frekvenci hry ze 70 Hz na 60 Hz, pokud nemáte displej s vysokou obnovovací frekvencí a pomalejší běh hry vám nevadí."
+
+#~ msgctxt "#30053"
+#~ msgid "OFF"
+#~ msgstr "Vypnuto"
+
+#~ msgctxt "#30054"
+#~ msgid "50Hz"
+#~ msgstr "50 Hz"
+
+#~ msgctxt "#30055"
+#~ msgid "51Hz"
+#~ msgstr "51 Hz"
+
+#~ msgctxt "#30056"
+#~ msgid "52Hz"
+#~ msgstr "52 Hz"
+
+#~ msgctxt "#30057"
+#~ msgid "53Hz"
+#~ msgstr "53 Hz"
+
+#~ msgctxt "#30058"
+#~ msgid "54Hz"
+#~ msgstr "54 Hz"
+
+#~ msgctxt "#30059"
+#~ msgid "55Hz"
+#~ msgstr "55 Hz"
+
+#~ msgctxt "#30060"
+#~ msgid "56Hz"
+#~ msgstr "56 Hz"
+
+#~ msgctxt "#30061"
+#~ msgid "57Hz"
+#~ msgstr "57 Hz"
+
+#~ msgctxt "#30062"
+#~ msgid "58Hz"
+#~ msgstr "58 Hz"
+
+#~ msgctxt "#30063"
+#~ msgid "59Hz"
+#~ msgstr "59 Hz"
+
+#~ msgctxt "#30064"
+#~ msgid "60Hz"
+#~ msgstr "60 Hz"
+
+#~ msgctxt "#30065"
+#~ msgid "61Hz"
+#~ msgstr "61 Hz"
+
+#~ msgctxt "#30066"
+#~ msgid "62Hz"
+#~ msgstr "62 Hz"
+
+#~ msgctxt "#30067"
+#~ msgid "63Hz"
+#~ msgstr "63 Hz"
+
+#~ msgctxt "#30068"
+#~ msgid "64Hz"
+#~ msgstr "64 Hz"
+
+#~ msgctxt "#30069"
+#~ msgid "65Hz"
+#~ msgstr "65 Hz"
+
+#~ msgctxt "#30070"
+#~ msgid "66Hz"
+#~ msgstr "66 Hz"
+
+#~ msgctxt "#30071"
+#~ msgid "67Hz"
+#~ msgstr "67 Hz"
+
+#~ msgctxt "#30072"
+#~ msgid "68Hz"
+#~ msgstr "68 Hz"
+
+#~ msgctxt "#30073"
+#~ msgid "69Hz"
+#~ msgstr "69 Hz"
+
+#~ msgctxt "#30074"
+#~ msgid "70Hz"
+#~ msgstr "70 Hz"
+
+#~ msgctxt "#30075"
+#~ msgid "Frame duping (minor speedup)"
+#~ msgstr "Opakované zobrazení snímků (mírné zrychlení)"
+
+#~ msgctxt "#30076"
+#~ msgid "Can provide a (very) minor performance benefit by instructing the frontend to present the previous frame again without re-uploading it if there is no new frame. Some drivers might not correctly support this however. If you run into issues where you get a black screen that lasts until your next input, you can disable frame duping as a workaround."
+#~ msgstr "Pokud není k dispozici nový snímek, frontend znovu zobrazí předchozí snímek bez opětovného přenosu jeho dat. Výkon se tak může (velmi) mírně zvýšit. Některé ovladače ale tuto funkci nemusí správně podporovat. Pokud se objeví černá obrazovka, která zmizí až při dalším vstupu, můžete problém obejít vypnutím opakovaného zobrazování snímků."
+
+#~ msgctxt "#30077"
+#~ msgid "Thread synchronization method"
+#~ msgstr "Způsob synchronizace vláken"
+
+#~ msgctxt "#30078"
+#~ msgid "\"Wait\" is the recommended method and should work well on most systems. If for some reason it doesn't and you're seeing stutter, setting this to \"spin\" might help (or it might make it worse.) However, \"spin\" will also result in 100% usage on one of your CPU cores. This is \"idle load\" and doesn't increase CPU temperatures by much, but it will prevent the CPU from clocking down which on laptops will affect battery life. "
+#~ msgstr "Doporučuje se metoda „čekání“, která by měla fungovat dobře na většině systémů. Pokud z nějakého důvodu nefunguje dobře a obraz se zadrhává, může pomoci přepnutí na „aktivní čekání“ (může ale situaci i zhoršit). Aktivní čekání také vytíží jedno jádro CPU na 100 %. Jde o „zátěž při nečinnosti“, která teplotu CPU příliš nezvýší, ale zabrání snížení jeho taktovací frekvence. U notebooků to ovlivní výdrž baterie. "
+
+#~ msgctxt "#30079"
+#~ msgid "wait"
+#~ msgstr "čekání"
+
+#~ msgctxt "#30080"
+#~ msgid "spin"
+#~ msgstr "aktivní čekání"
+
+#~ msgctxt "#30081"
+#~ msgid "Storage"
+#~ msgstr "Úložiště"
+
+#~ msgctxt "#30082"
+#~ msgid "File and disk options."
+#~ msgstr "Volby souborů a disků."
+
+#~ msgctxt "#30083"
+#~ msgid "Mount drive C as"
+#~ msgstr "Připojit jako jednotku C"
+
+#~ msgctxt "#30084"
+#~ msgid "When directly loading a DOS executable rather than a .conf file, the C drive can be mounted to be either the executable's directory, or its parent directory. For example, when loading DUKE3D.EXE that is located in a directory called DUKE3D, setting this option to \"content\" will result in DOS finding the file in C:\\DUKE3D.EXE. If this option is set to \"parent\", the file will be found in C:\\DUKE3D\\DUKE3D.EXE instead."
+#~ msgstr "Při přímém načítání spustitelného souboru pro DOS místo souboru .conf lze jako jednotku C připojit adresář spustitelného souboru nebo jeho nadřazený adresář. Pokud je například soubor DUKE3D.EXE v adresáři DUKE3D a vyberete „adresář obsahu“ (content), DOS soubor najde na cestě C:\\DUKE3D.EXE. Pokud vyberete „nadřazený adresář obsahu“ (parent), soubor bude na cestě C:\\DUKE3D\\DUKE3D.EXE."
+
+#~ msgctxt "#30085"
+#~ msgid "content directory"
+#~ msgstr "adresář obsahu"
+
+#~ msgctxt "#30086"
+#~ msgid "parent directory of content"
+#~ msgstr "nadřazený adresář obsahu"
+
+#~ msgctxt "#30087"
+#~ msgid "Free space for default-mounted drive C"
+#~ msgstr "Volné místo na jednotce C při výchozím připojení"
+
+#~ msgctxt "#30088"
+#~ msgid "This is the \"-freesize\" value to use for drive C when loading a DOS executable instead of a .conf file that contains its own MOUNT command."
+#~ msgstr "Hodnota přepínače „-freesize“, která se použije pro jednotku C při načítání spustitelného souboru pro DOS místo souboru .conf s vlastním příkazem MOUNT."
+
+#~ msgctxt "#30089"
+#~ msgid "256MB"
+#~ msgstr "256 MB"
+
+#~ msgctxt "#30090"
+#~ msgid "384MB"
+#~ msgstr "384 MB"
+
+#~ msgctxt "#30091"
+#~ msgid "512MB"
+#~ msgstr "512 MB"
+
+#~ msgctxt "#30092"
+#~ msgid "768MB"
+#~ msgstr "768 MB"
+
+#~ msgctxt "#30093"
+#~ msgid "1GB"
+#~ msgstr "1 GB"
+
+#~ msgctxt "#30094"
+#~ msgid "1.25GB"
+#~ msgstr "1,25 GB"
+
+#~ msgctxt "#30095"
+#~ msgid "1.5GB"
+#~ msgstr "1,5 GB"
+
+#~ msgctxt "#30096"
+#~ msgid "1.75GB"
+#~ msgstr "1,75 GB"
+
+#~ msgctxt "#30097"
+#~ msgid "Start menu for ZIP content"
+#~ msgstr "Nabídka spuštění obsahu ZIP"
+
+#~ msgctxt "#30098"
+#~ msgid "When a ZIP holds several programs, or its programs are on a disk image inside it, show a menu to pick the one to start. Disabled, the core stops at the C:\\> prompt instead. A game that is the only program in the ZIP starts either way."
+#~ msgstr "Pokud archiv ZIP obsahuje několik programů nebo jsou jeho programy v obrazu disku uvnitř archivu, zobrazí se nabídka pro výběr programu ke spuštění. Při vypnutí této volby se jádro zastaví na příkazovém řádku s výzvou C:\\>. Hra, která je v archivu ZIP jediným programem, se spustí v obou případech."
+
+#~ msgctxt "#30099"
+#~ msgid "Enable overlay file system (restart)"
+#~ msgstr "Povolit překryvný systém souborů (restart)"
+
+#~ msgctxt "#30100"
+#~ msgid "Enable overlay file system to redirect filesystem changes to the save directory. Disable if you have problems starting some games."
+#~ msgstr "Povolte překryvný systém souborů, aby se změny v systému souborů přesměrovaly do adresáře uložených dat. Pokud máte potíže se spouštěním některých her, volbu vypněte."
+
+#~ msgctxt "#30101"
+#~ msgid "Video card"
+#~ msgstr "Grafická karta"
+
+#~ msgctxt "#30102"
+#~ msgid "Configuration of the emulated video card."
+#~ msgstr "Konfigurace emulované grafické karty."
+
+#~ msgctxt "#30103"
+#~ msgid "Emulated machine (restart)"
+#~ msgstr "Emulovaný stroj (restart)"
+
+#~ msgctxt "#30104"
+#~ msgid "The type of video hardware DOSBox will emulate."
+#~ msgstr "Typ grafického hardwaru, který bude DOSBox emulovat."
+
+#~ msgctxt "#30105"
+#~ msgid "Hercules"
+#~ msgstr "Hercules"
+
+#~ msgctxt "#30106"
+#~ msgid "CGA"
+#~ msgstr "CGA"
+
+#~ msgctxt "#30107"
+#~ msgid "Tandy"
+#~ msgstr "Tandy"
+
+#~ msgctxt "#30108"
+#~ msgid "PCjr"
+#~ msgstr "PCjr"
+
+#~ msgctxt "#30109"
+#~ msgid "EGA"
+#~ msgstr "EGA"
+
+#~ msgctxt "#30110"
+#~ msgid "VGA"
+#~ msgstr "VGA"
+
+#~ msgctxt "#30111"
+#~ msgid "SVGA (S3 Trio64)"
+#~ msgstr "SVGA (S3 Trio64)"
+
+#~ msgctxt "#30112"
+#~ msgid "SVGA (S3 Trio64 no-line buffer hack)"
+#~ msgstr "SVGA (S3 Trio64, bez lineárního framebufferu kvůli kompatibilitě)"
+
+#~ msgctxt "#30113"
+#~ msgid "SVGA (S3 Trio64 VESA 1.3)"
+#~ msgstr "SVGA (S3 Trio64 VESA 1.3)"
+
+#~ msgctxt "#30114"
+#~ msgid "SVGA (Tseng Labs ET3000)"
+#~ msgstr "SVGA (Tseng Labs ET3000)"
+
+#~ msgctxt "#30115"
+#~ msgid "SVGA (Tseng Labs ET4000)"
+#~ msgstr "SVGA (Tseng Labs ET4000)"
+
+#~ msgctxt "#30116"
+#~ msgid "SVGA (Paradise PVGA1A)"
+#~ msgstr "SVGA (Paradise PVGA1A)"
+
+#~ msgctxt "#30117"
+#~ msgid "Hercules color mode"
+#~ msgstr "Barevný režim karty Hercules"
+
+#~ msgctxt "#30118"
+#~ msgid "The color scheme for hercules emulation."
+#~ msgstr "Barevné schéma emulace karty Hercules."
+
+#~ msgctxt "#30119"
+#~ msgid "black & white"
+#~ msgstr "černá a bílá"
+
+#~ msgctxt "#30120"
+#~ msgid "black & amber"
+#~ msgstr "černá a jantarová"
+
+#~ msgctxt "#30121"
+#~ msgid "black & green"
+#~ msgstr "černá a zelená"
+
+#~ msgctxt "#30122"
+#~ msgid "CGA composite mode toggle"
+#~ msgstr "Přepínač kompozitního režimu CGA"
+
+#~ msgctxt "#30123"
+#~ msgid "Enable or disable CGA composite mode."
+#~ msgstr "Povolit nebo zakázat kompozitní režim CGA."
+
+#~ msgctxt "#30124"
+#~ msgid "auto"
+#~ msgstr "automaticky"
+
+#~ msgctxt "#30125"
+#~ msgid "CGA model"
+#~ msgstr "Model CGA"
+
+#~ msgctxt "#30126"
+#~ msgid "The type of CGA model in the emulated system."
+#~ msgstr "Typ modelu CGA v emulovaném systému."
+
+#~ msgctxt "#30127"
+#~ msgid "late"
+#~ msgstr "pozdní"
+
+#~ msgctxt "#30128"
+#~ msgid "early"
+#~ msgstr "raný"
+
+#~ msgctxt "#30129"
+#~ msgid "3dfx Voodoo emulation (restart)"
+#~ msgstr "Emulace 3dfx Voodoo (restart)"
+
+#~ msgctxt "#30130"
+#~ msgid ""
+#~ "This emulates the actual 3dfx hardware. This is not a glide emulator and as a result a glide wrapper is neither needed nor supported.\n"
+#~ "Only slow (VERY slow), software-based emulation is supported at the moment. It is probably not possible to get playable speeds in most games."
+#~ msgstr ""
+#~ "Emuluje přímo hardware 3dfx. Emulaci Glide neposkytuje, takže žádnou obalovou vrstvu pro Glide nevyžaduje ani nepodporuje.\n"
+#~ "V současnosti je podporována pouze pomalá (VELMI pomalá) softwarová emulace. U většiny her pravděpodobně nelze dosáhnout hratelné rychlosti."
+
+#~ msgctxt "#30131"
+#~ msgid "software"
+#~ msgstr "softwarově"
+
+#~ msgctxt "#30132"
+#~ msgid "none"
+#~ msgstr "vypnuto"
+
+#~ msgctxt "#30133"
+#~ msgid "Voodoo memory size (restart)"
+#~ msgstr "Velikost paměti Voodoo (restart)"
+
+#~ msgctxt "#30134"
+#~ msgid "The amount of memory that the emulated Voodoo card has. 4MB is the standard memory configuration for the original Voodoo. 12MB is a non-standard configuration."
+#~ msgstr "Množství paměti emulované karty Voodoo. Původní karta Voodoo má ve standardní konfiguraci 4 MB. Konfigurace s 12 MB je nestandardní."
+
+#~ msgctxt "#30135"
+#~ msgid "4MB"
+#~ msgstr "4 MB"
+
+#~ msgctxt "#30136"
+#~ msgid "12MB"
+#~ msgstr "12 MB"
+
+#~ msgctxt "#30137"
+#~ msgid "Specs"
+#~ msgstr "Parametry"
+
+#~ msgctxt "#30138"
+#~ msgid "CPU and RAM specifications of the emulated DOS PC."
+#~ msgstr "Parametry CPU a RAM emulovaného počítače s DOSem."
+
+#~ msgctxt "#30139"
+#~ msgid "Memory size (restart)"
+#~ msgstr "Velikost paměti (restart)"
+
+#~ msgctxt "#30140"
+#~ msgid "The amount of memory that the emulated machine has. This value is best left at its default to avoid problems with some games, though few games might require a higher value."
+#~ msgstr "Množství paměti emulovaného stroje. Nejlepší je ponechat výchozí hodnotu, abyste předešli potížím s některými hrami. Několik her však může vyžadovat vyšší hodnotu."
+
+#~ msgctxt "#30141"
+#~ msgid "1MB"
+#~ msgstr "1 MB"
+
+#~ msgctxt "#30142"
+#~ msgid "2MB"
+#~ msgstr "2 MB"
+
+#~ msgctxt "#30143"
+#~ msgid "3MB"
+#~ msgstr "3 MB"
+
+#~ msgctxt "#30144"
+#~ msgid "5MB"
+#~ msgstr "5MB"
+
+#~ msgctxt "#30145"
+#~ msgid "6MB"
+#~ msgstr "6 MB"
+
+#~ msgctxt "#30146"
+#~ msgid "7MB"
+#~ msgstr "7 MB"
+
+#~ msgctxt "#30147"
+#~ msgid "8MB"
+#~ msgstr "8 MB"
+
+#~ msgctxt "#30148"
+#~ msgid "9MB"
+#~ msgstr "9 MB"
+
+#~ msgctxt "#30149"
+#~ msgid "10MB"
+#~ msgstr "10 MB"
+
+#~ msgctxt "#30150"
+#~ msgid "11MB"
+#~ msgstr "11 MB"
+
+#~ msgctxt "#30151"
+#~ msgid "13MB"
+#~ msgstr "13 MB"
+
+#~ msgctxt "#30152"
+#~ msgid "14MB"
+#~ msgstr "14 MB"
+
+#~ msgctxt "#30153"
+#~ msgid "15MB"
+#~ msgstr "15 MB"
+
+#~ msgctxt "#30154"
+#~ msgid "16MB"
+#~ msgstr "16 MB"
+
+#~ msgctxt "#30155"
+#~ msgid "17MB"
+#~ msgstr "17 MB"
+
+#~ msgctxt "#30156"
+#~ msgid "18MB"
+#~ msgstr "18 MB"
+
+#~ msgctxt "#30157"
+#~ msgid "19MB"
+#~ msgstr "19 MB"
+
+#~ msgctxt "#30158"
+#~ msgid "20MB"
+#~ msgstr "20 MB"
+
+#~ msgctxt "#30159"
+#~ msgid "21MB"
+#~ msgstr "21 MB"
+
+#~ msgctxt "#30160"
+#~ msgid "22MB"
+#~ msgstr "22 MB"
+
+#~ msgctxt "#30161"
+#~ msgid "23MB"
+#~ msgstr "23 MB"
+
+#~ msgctxt "#30162"
+#~ msgid "24MB"
+#~ msgstr "24 MB"
+
+#~ msgctxt "#30163"
+#~ msgid "25MB"
+#~ msgstr "25 MB"
+
+#~ msgctxt "#30164"
+#~ msgid "26MB"
+#~ msgstr "26 MB"
+
+#~ msgctxt "#30165"
+#~ msgid "27MB"
+#~ msgstr "27 MB"
+
+#~ msgctxt "#30166"
+#~ msgid "28MB"
+#~ msgstr "28 MB"
+
+#~ msgctxt "#30167"
+#~ msgid "29MB"
+#~ msgstr "29 MB"
+
+#~ msgctxt "#30168"
+#~ msgid "30MB"
+#~ msgstr "30 MB"
+
+#~ msgctxt "#30169"
+#~ msgid "31MB"
+#~ msgstr "31 MB"
+
+#~ msgctxt "#30170"
+#~ msgid "32MB"
+#~ msgstr "32 MB"
+
+#~ msgctxt "#30171"
+#~ msgid "33MB"
+#~ msgstr "33 MB"
+
+#~ msgctxt "#30172"
+#~ msgid "34MB"
+#~ msgstr "34 MB"
+
+#~ msgctxt "#30173"
+#~ msgid "35MB"
+#~ msgstr "35 MB"
+
+#~ msgctxt "#30174"
+#~ msgid "36MB"
+#~ msgstr "36 MB"
+
+#~ msgctxt "#30175"
+#~ msgid "37MB"
+#~ msgstr "37 MB"
+
+#~ msgctxt "#30176"
+#~ msgid "38MB"
+#~ msgstr "38 MB"
+
+#~ msgctxt "#30177"
+#~ msgid "39MB"
+#~ msgstr "39 MB"
+
+#~ msgctxt "#30178"
+#~ msgid "40MB"
+#~ msgstr "40 MB"
+
+#~ msgctxt "#30179"
+#~ msgid "41MB"
+#~ msgstr "41 MB"
+
+#~ msgctxt "#30180"
+#~ msgid "42MB"
+#~ msgstr "42 MB"
+
+#~ msgctxt "#30181"
+#~ msgid "43MB"
+#~ msgstr "43 MB"
+
+#~ msgctxt "#30182"
+#~ msgid "44MB"
+#~ msgstr "44 MB"
+
+#~ msgctxt "#30183"
+#~ msgid "45MB"
+#~ msgstr "45 MB"
+
+#~ msgctxt "#30184"
+#~ msgid "46MB"
+#~ msgstr "46 MB"
+
+#~ msgctxt "#30185"
+#~ msgid "47MB"
+#~ msgstr "47 MB"
+
+#~ msgctxt "#30186"
+#~ msgid "48MB"
+#~ msgstr "48 MB"
+
+#~ msgctxt "#30187"
+#~ msgid "49MB"
+#~ msgstr "49 MB"
+
+#~ msgctxt "#30188"
+#~ msgid "50MB"
+#~ msgstr "50 MB"
+
+#~ msgctxt "#30189"
+#~ msgid "51MB"
+#~ msgstr "51 MB"
+
+#~ msgctxt "#30190"
+#~ msgid "52MB"
+#~ msgstr "52 MB"
+
+#~ msgctxt "#30191"
+#~ msgid "53MB"
+#~ msgstr "53 MB"
+
+#~ msgctxt "#30192"
+#~ msgid "54MB"
+#~ msgstr "54 MB"
+
+#~ msgctxt "#30193"
+#~ msgid "55MB"
+#~ msgstr "55 MB"
+
+#~ msgctxt "#30194"
+#~ msgid "56MB"
+#~ msgstr "56 MB"
+
+#~ msgctxt "#30195"
+#~ msgid "57MB"
+#~ msgstr "57 MB"
+
+#~ msgctxt "#30196"
+#~ msgid "58MB"
+#~ msgstr "58 MB"
+
+#~ msgctxt "#30197"
+#~ msgid "59MB"
+#~ msgstr "59 MB"
+
+#~ msgctxt "#30198"
+#~ msgid "60MB"
+#~ msgstr "60 MB"
+
+#~ msgctxt "#30199"
+#~ msgid "61MB"
+#~ msgstr "61 MB"
+
+#~ msgctxt "#30200"
+#~ msgid "62MB"
+#~ msgstr "62 MB"
+
+#~ msgctxt "#30201"
+#~ msgid "63MB"
+#~ msgstr "63 MB"
+
+#~ msgctxt "#30202"
+#~ msgid "XMS support"
+#~ msgstr "Podpora XMS"
+
+#~ msgctxt "#30203"
+#~ msgid "Extended memory (XMS) is usually required by protected mode games."
+#~ msgstr "Hry běžící v chráněném režimu obvykle vyžadují rozšířenou paměť (XMS)."
+
+#~ msgctxt "#30204"
+#~ msgid "EMS support"
+#~ msgstr "Podpora EMS"
+
+#~ msgctxt "#30205"
+#~ msgid ""
+#~ "Expanded memory (EMS) is needed or recommended by some older games. However, some games will not run at all with it enabled (Ultima 7, for example,) or will run better with it disabled.\n"
+#~ "\n"
+#~ "Mixed mode is the most compatible setting for most games that use EMS memory."
+#~ msgstr ""
+#~ "Některé starší hry stránkovanou paměť (EMS) vyžadují nebo doporučují. Některé hry s povolenou pamětí EMS ovšem vůbec nepoběží (například Ultima 7) nebo poběží lépe s vypnutou pamětí EMS.\n"
+#~ "\n"
+#~ "Smíšený režim je nejkompatibilnější volbou pro většinu her využívajících paměť EMS."
+
+#~ msgctxt "#30206"
+#~ msgid "mixed mode"
+#~ msgstr "smíšený režim"
+
+#~ msgctxt "#30207"
+#~ msgid "map EMS to XMS (EMM386)"
+#~ msgstr "mapovat EMS na XMS (EMM386)"
+
+#~ msgctxt "#30208"
+#~ msgid "emulate physical EMS memory board"
+#~ msgstr "emulovat fyzickou paměťovou kartu EMS"
+
+#~ msgctxt "#30209"
+#~ msgid "UMB support"
+#~ msgstr "Podpora UMB"
+
+#~ msgctxt "#30210"
+#~ msgid "The upper memory block (UMB) is usually not needed by games, but can be used to load TSR programs into it without using any of the 640KB base memory."
+#~ msgstr "Hry blok horní paměti (UMB) obvykle nepotřebují. Lze do něj ale načíst programy TSR, aniž by zabíraly místo v 640 KB základní paměti."
+
+#~ msgctxt "#30211"
+#~ msgid "CPU core used for emulation. When set to \"auto\", the \"normal\" interpreter core will be used for real mode games, while the faster \"dynamic\" recompiler core will be used for protected mode games. The \"simple\" interpreter core is optimized for old real mode games."
+#~ msgstr "Jádro CPU používané k emulaci. Při nastavení na „automaticky“ se pro hry v reálném režimu použije interpretační jádro „normal“ a pro hry v chráněném režimu rychlejší jádro s dynamickou rekompilací („dynamic“). Interpretační jádro „simple“ je optimalizované pro staré hry v reálném režimu."
+
+#~ msgctxt "#30212"
+#~ msgid "dynamic recompiler (x86-64 optimized)"
+#~ msgstr "dynamický rekompilátor (optimalizovaný pro x86-64)"
+
+#~ msgctxt "#30213"
+#~ msgid "Emulated CPU type. \"Auto\" is the fastest choice."
+#~ msgstr "Typ emulovaného CPU. Nejrychlejší volbou je „automaticky“."
+
+#~ msgctxt "#30214"
+#~ msgid "386 (slow)"
+#~ msgstr "386 (pomalý)"
+
+#~ msgctxt "#30215"
+#~ msgid "386 (prefetch queue emulation)"
+#~ msgstr "386 (emulace fronty předběžného načítání)"
+
+#~ msgctxt "#30216"
+#~ msgid "486 (slow)"
+#~ msgstr "486 (pomalý)"
+
+#~ msgctxt "#30217"
+#~ msgid "pentium (slow)"
+#~ msgstr "Pentium (pomalý)"
+
+#~ msgctxt "#30218"
+#~ msgid "CPU speed from the game's year"
+#~ msgstr "Rychlost CPU podle roku vydání hry"
+
+#~ msgctxt "#30219"
+#~ msgid "When the game's year is known - from its name, as in \"Game (1993).zip\", or from the automatic gamepad mapping database - emulate a CPU of that time in real mode (capped at 1996's) and run protected mode games at full speed, as DOSBox Pure does. This takes the place of the cycle options below for such games."
+#~ msgstr "Pokud je znám rok vydání hry, ať už z jejího názvu, například „Game (1993).zip“, nebo z databáze automatického mapování gamepadu, v reálném režimu se emuluje CPU z té doby (nejpozději však z roku 1996) a hry v chráněném režimu běží plnou rychlostí stejně jako v DOSBox Pure. U těchto her se toto nastavení použije místo níže uvedených voleb cyklů."
+
+#~ msgctxt "#30220"
+#~ msgid "CPU cycles mode"
+#~ msgstr "Režim cyklů CPU"
+
+#~ msgctxt "#30221"
+#~ msgid "Method to determine the amount of emulated CPU cycles per millisecond. \"Fixed\" mode emulates the amount of cycles you have set. \"Max\" mode will emulate as many cycles as possible, depending on the limits you have set. You can configure a maximum CPU load percentage as well as a cycle amount as limits. \"Auto\" will emulate the fixed cycle amount set in the \"real mode\" cycles options when running real mode games, while for protected mode games it will switch to \"max\" mode. \"Fixed\" mode in combination with an appropriate cycle amount is the most compatible setting, as \"auto\" and \"max\" have issues on many systems."
+#~ msgstr "Způsob určení počtu emulovaných cyklů CPU za milisekundu. V režimu „pevný“ se emuluje nastavený počet cyklů. V režimu „maximum“ se emuluje co nejvíce cyklů v mezích nastavených limitů. Jako limity můžete nastavit maximální procentuální vytížení CPU i počet cyklů. Režim „automaticky“ u her v reálném režimu emuluje pevný počet cyklů nastavený ve volbách cyklů pro reálný režim. U her v chráněném režimu přepíná na režim „maximum“. Pevný režim s vhodným počtem cyklů je nejkompatibilnější nastavení, protože režimy „automaticky“ a „maximum“ mají na mnoha systémech potíže."
+
+#~ msgctxt "#30222"
+#~ msgid "fixed"
+#~ msgstr "pevný"
+
+#~ msgctxt "#30224"
+#~ msgid "Real mode coarse CPU cycles multiplier"
+#~ msgstr "Násobitel pro hrubé nastavení cyklů CPU v reálném režimu"
+
+#~ msgctxt "#30225"
+#~ msgid "Multiplier for coarse CPU cycles tuning when running real mode games in \"auto\" cycles mode."
+#~ msgstr "Násobitel pro hrubé nastavení cyklů CPU pro hry v reálném režimu při nastavení cyklů na „automaticky“."
+
+#~ msgctxt "#30226"
+#~ msgid "100"
+#~ msgstr "100"
+
+#~ msgctxt "#30227"
+#~ msgid "1000"
+#~ msgstr "1000"
+
+#~ msgctxt "#30228"
+#~ msgid "10000"
+#~ msgstr "10000"
+
+#~ msgctxt "#30230"
+#~ msgid "Real mode coarse CPU cycles value"
+#~ msgstr "Hodnota pro hrubé nastavení cyklů CPU v reálném režimu"
+
+#~ msgctxt "#30231"
+#~ msgid "Value for coarse CPU cycles tuning when running real mode games in \"auto\" cycles mode."
+#~ msgstr "Hodnota pro hrubé nastavení cyklů CPU pro hry v reálném režimu při nastavení cyklů na „automaticky“."
+
+#~ msgctxt "#30232"
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgctxt "#30233"
+#~ msgid "1"
+#~ msgstr "1"
+
+#~ msgctxt "#30234"
+#~ msgid "2"
+#~ msgstr "2"
+
+#~ msgctxt "#30235"
+#~ msgid "3"
+#~ msgstr "3"
+
+#~ msgctxt "#30236"
+#~ msgid "4"
+#~ msgstr "4"
+
+#~ msgctxt "#30237"
+#~ msgid "5"
+#~ msgstr "5"
+
+#~ msgctxt "#30238"
+#~ msgid "6"
+#~ msgstr "6"
+
+#~ msgctxt "#30239"
+#~ msgid "7"
+#~ msgstr "7"
+
+#~ msgctxt "#30240"
+#~ msgid "8"
+#~ msgstr "8"
+
+#~ msgctxt "#30241"
+#~ msgid "9"
+#~ msgstr "9"
+
+#~ msgctxt "#30242"
+#~ msgid "Real mode fine CPU cycles multiplier"
+#~ msgstr "Násobitel pro jemné nastavení cyklů CPU v reálném režimu"
+
+#~ msgctxt "#30243"
+#~ msgid "Multiplier for fine CPU cycles tuning when running real mode games in \"auto\" cycles mode."
+#~ msgstr "Násobitel pro jemné nastavení cyklů CPU pro hry v reálném režimu při nastavení cyklů na „automaticky“."
+
+#~ msgctxt "#30244"
+#~ msgid "10"
+#~ msgstr "10"
+
+#~ msgctxt "#30245"
+#~ msgid "Real mode fine CPU cycles value"
+#~ msgstr "Hodnota pro jemné nastavení cyklů CPU v reálném režimu"
+
+#~ msgctxt "#30246"
+#~ msgid "Value for fine CPU cycles tuning when running real mode games in \"auto\" cycles mode."
+#~ msgstr "Hodnota pro jemné nastavení cyklů CPU pro hry v reálném režimu při nastavení cyklů na „automaticky“."
+
+#~ msgctxt "#30247"
+#~ msgid "Max CPU cycles limit"
+#~ msgstr "Horní limit počtu cyklů CPU"
+
+#~ msgctxt "#30248"
+#~ msgid "Limit the maximum amount of CPU cycles used when using \"max\" mode."
+#~ msgstr "Omezí maximální počet cyklů CPU v režimu „maximum“."
+
+#~ msgctxt "#30249"
+#~ msgid "10%"
+#~ msgstr "10 %"
+
+#~ msgctxt "#30250"
+#~ msgid "20%"
+#~ msgstr "20 %"
+
+#~ msgctxt "#30251"
+#~ msgid "30%"
+#~ msgstr "30 %"
+
+#~ msgctxt "#30252"
+#~ msgid "40%"
+#~ msgstr "40 %"
+
+#~ msgctxt "#30253"
+#~ msgid "50%"
+#~ msgstr "50 %"
+
+#~ msgctxt "#30254"
+#~ msgid "60%"
+#~ msgstr "60 %"
+
+#~ msgctxt "#30255"
+#~ msgid "70%"
+#~ msgstr "70 %"
+
+#~ msgctxt "#30256"
+#~ msgid "80%"
+#~ msgstr "80 %"
+
+#~ msgctxt "#30257"
+#~ msgid "90%"
+#~ msgstr "90 %"
+
+#~ msgctxt "#30258"
+#~ msgid "100%"
+#~ msgstr "100 %"
+
+#~ msgctxt "#30259"
+#~ msgid "105%"
+#~ msgstr "105 %"
+
+#~ msgctxt "#30260"
+#~ msgid "Coarse CPU cycles multiplier"
+#~ msgstr "Násobitel pro hrubé nastavení cyklů CPU"
+
+#~ msgctxt "#30261"
+#~ msgid "Multiplier for coarse CPU cycles tuning."
+#~ msgstr "Násobitel pro hrubé nastavení cyklů CPU."
+
+#~ msgctxt "#30262"
+#~ msgid "Coarse CPU cycles value"
+#~ msgstr "Hodnota pro hrubé nastavení cyklů CPU"
+
+#~ msgctxt "#30263"
+#~ msgid "Value for coarse CPU cycles tuning."
+#~ msgstr "Hodnota pro hrubé nastavení cyklů CPU."
+
+#~ msgctxt "#30264"
+#~ msgid "Fine CPU cycles multiplier"
+#~ msgstr "Násobitel pro jemné nastavení cyklů CPU"
+
+#~ msgctxt "#30265"
+#~ msgid "Multiplier for fine CPU cycles tuning."
+#~ msgstr "Násobitel pro jemné doladění počtu cyklů CPU."
+
+#~ msgctxt "#30266"
+#~ msgid "Fine CPU cycles value"
+#~ msgstr "Hodnota pro jemné doladění počtu cyklů CPU"
+
+#~ msgctxt "#30267"
+#~ msgid "Value for fine CPU cycles tuning."
+#~ msgstr "Hodnota pro jemné doladění počtu cyklů CPU."
+
+#~ msgctxt "#30268"
+#~ msgid "Cycle increment for Ctrl-F12"
+#~ msgstr "Krok zvýšení počtu cyklů při stisku Ctrl-F12"
+
+#~ msgctxt "#30269"
+#~ msgid "Values from 100 and up are cycles. Values below 100 are percentages."
+#~ msgstr "Hodnoty od 100 výše udávají počet cyklů. Hodnoty pod 100 udávají procenta."
+
+#~ msgctxt "#30270"
+#~ msgid "1%"
+#~ msgstr "1 %"
+
+#~ msgctxt "#30271"
+#~ msgid "2%"
+#~ msgstr "2 %"
+
+#~ msgctxt "#30272"
+#~ msgid "3%"
+#~ msgstr "3 %"
+
+#~ msgctxt "#30273"
+#~ msgid "4%"
+#~ msgstr "4 %"
+
+#~ msgctxt "#30274"
+#~ msgid "5%"
+#~ msgstr "5 %"
+
+#~ msgctxt "#30275"
+#~ msgid "6%"
+#~ msgstr "6 %"
+
+#~ msgctxt "#30276"
+#~ msgid "7%"
+#~ msgstr "7 %"
+
+#~ msgctxt "#30277"
+#~ msgid "8%"
+#~ msgstr "8 %"
+
+#~ msgctxt "#30278"
+#~ msgid "9%"
+#~ msgstr "9 %"
+
+#~ msgctxt "#30279"
+#~ msgid "15%"
+#~ msgstr "15 %"
+
+#~ msgctxt "#30280"
+#~ msgid "25%"
+#~ msgstr "25 %"
+
+#~ msgctxt "#30281"
+#~ msgid "35%"
+#~ msgstr "35 %"
+
+#~ msgctxt "#30282"
+#~ msgid "45%"
+#~ msgstr "45 %"
+
+#~ msgctxt "#30283"
+#~ msgid "150"
+#~ msgstr "150"
+
+#~ msgctxt "#30284"
+#~ msgid "200"
+#~ msgstr "200"
+
+#~ msgctxt "#30285"
+#~ msgid "250"
+#~ msgstr "250"
+
+#~ msgctxt "#30286"
+#~ msgid "300"
+#~ msgstr "300"
+
+#~ msgctxt "#30287"
+#~ msgid "400"
+#~ msgstr "400"
+
+#~ msgctxt "#30288"
+#~ msgid "450"
+#~ msgstr "450"
+
+#~ msgctxt "#30289"
+#~ msgid "500"
+#~ msgstr "500"
+
+#~ msgctxt "#30290"
+#~ msgid "600"
+#~ msgstr "600"
+
+#~ msgctxt "#30291"
+#~ msgid "700"
+#~ msgstr "700"
+
+#~ msgctxt "#30292"
+#~ msgid "800"
+#~ msgstr "800"
+
+#~ msgctxt "#30293"
+#~ msgid "900"
+#~ msgstr "900"
+
+#~ msgctxt "#30294"
+#~ msgid "1500"
+#~ msgstr "1500"
+
+#~ msgctxt "#30295"
+#~ msgid "2000"
+#~ msgstr "2000"
+
+#~ msgctxt "#30296"
+#~ msgid "2500"
+#~ msgstr "2500"
+
+#~ msgctxt "#30298"
+#~ msgid "3500"
+#~ msgstr "3500"
+
+#~ msgctxt "#30299"
+#~ msgid "4000"
+#~ msgstr "4000"
+
+#~ msgctxt "#30300"
+#~ msgid "4500"
+#~ msgstr "4500"
+
+#~ msgctxt "#30301"
+#~ msgid "5000"
+#~ msgstr "5000"
+
+#~ msgctxt "#30302"
+#~ msgid "6000"
+#~ msgstr "6000"
+
+#~ msgctxt "#30303"
+#~ msgid "7000"
+#~ msgstr "7000"
+
+#~ msgctxt "#30305"
+#~ msgid "9000"
+#~ msgstr "9000"
+
+#~ msgctxt "#30306"
+#~ msgid "15000"
+#~ msgstr "15000"
+
+#~ msgctxt "#30308"
+#~ msgid "25000"
+#~ msgstr "25000"
+
+#~ msgctxt "#30309"
+#~ msgid "30000"
+#~ msgstr "30000"
+
+#~ msgctxt "#30310"
+#~ msgid "Cycle decrement for Ctrl-F11"
+#~ msgstr "Krok snížení počtu cyklů při stisku Ctrl-F11"
+
+#~ msgctxt "#30311"
+#~ msgid "Scaling"
+#~ msgstr "Škálování"
+
+#~ msgctxt "#30312"
+#~ msgid "Image scaling options."
+#~ msgstr "Volby škálování obrazu."
+
+#~ msgctxt "#30313"
+#~ msgid "Aspect ratio correction"
+#~ msgstr "Korekce poměru stran"
+
+#~ msgctxt "#30314"
+#~ msgid "When enabled, the aspect ratio will match that of a CRT monitor. This is required for non-square pixel resolutions to look as intended. Disable this if you want unscaled square pixel aspect ratios (at the cost of a squashed or stretched image), or if the result looks clearly wrong (games that use 640x350 for example will look stretched with this enabled.)"
+#~ msgstr "Po zapnutí bude poměr stran odpovídat zobrazení na monitoru CRT. Tato korekce je nutná, aby se obraz v rozlišeních s nečtvercovými pixely zobrazoval tak, jak bylo zamýšleno. Vypněte ji, pokud chcete zachovat poměr stran daný čtvercovými pixely bez změny měřítka (za cenu stlačeného nebo roztaženého obrazu) nebo pokud výsledek vypadá zjevně nesprávně (hry používající například rozlišení 640x350 budou při zapnuté korekci vypadat roztaženě)."
+
+#~ msgctxt "#30315"
+#~ msgid "DOSBox scaler"
+#~ msgstr "Škálovač DOSBoxu"
+
+#~ msgctxt "#30316"
+#~ msgid "Built-in, CPU-based DOSBox scalers. These are provided here only as a last resort. You should generally set this to \"none\" and instead use the scaling options and shaders that are provided by your frontend."
+#~ msgstr "Vestavěné škálovače DOSBoxu využívající CPU. Jsou zde jen jako krajní možnost. Obvykle je vhodné nastavit tuto volbu na „vypnuto“ a místo toho použít možnosti škálování a shadery, které nabízí frontend."
+
+#~ msgctxt "#30317"
+#~ msgid "advmame2x"
+#~ msgstr "advmame2x"
+
+#~ msgctxt "#30318"
+#~ msgid "advmame3x"
+#~ msgstr "advmame3x"
+
+#~ msgctxt "#30319"
+#~ msgid "advinterp2x"
+#~ msgstr "advinterp2x"
+
+#~ msgctxt "#30320"
+#~ msgid "advinterp3x"
+#~ msgstr "advinterp3x"
+
+#~ msgctxt "#30321"
+#~ msgid "hq2x"
+#~ msgstr "hq2x"
+
+#~ msgctxt "#30322"
+#~ msgid "hq3x"
+#~ msgstr "hq3x"
+
+#~ msgctxt "#30323"
+#~ msgid "2xsai"
+#~ msgstr "2xsai"
+
+#~ msgctxt "#30324"
+#~ msgid "super2xsai"
+#~ msgstr "super2xsai"
+
+#~ msgctxt "#30325"
+#~ msgid "supereagle"
+#~ msgstr "supereagle"
+
+#~ msgctxt "#30326"
+#~ msgid "tv2x"
+#~ msgstr "tv2x"
+
+#~ msgctxt "#30327"
+#~ msgid "tv3x"
+#~ msgstr "tv3x"
+
+#~ msgctxt "#30328"
+#~ msgid "rgb2x"
+#~ msgstr "rgb2x"
+
+#~ msgctxt "#30329"
+#~ msgid "rgb3x"
+#~ msgstr "rgb3x"
+
+#~ msgctxt "#30330"
+#~ msgid "scan2x"
+#~ msgstr "scan2x"
+
+#~ msgctxt "#30331"
+#~ msgid "scan3x"
+#~ msgstr "scan3x"
+
+#~ msgctxt "#30332"
+#~ msgid "Input"
+#~ msgstr "Vstup"
+
+#~ msgctxt "#30333"
+#~ msgid "Emulated joystick and mouse."
+#~ msgstr "Emulovaný joystick a myš."
+
+#~ msgctxt "#30334"
+#~ msgid "Automatic gamepad mapping"
+#~ msgstr "Automatické mapování gamepadu"
+
+#~ msgctxt "#30335"
+#~ msgid "For games in the Keyb2Joypad database (from DOSBox Pure), map the first gamepad to the game's keys instead of the emulated joystick. Takes effect when content is loaded."
+#~ msgstr "U her v databázi Keyb2Joypad (z DOSBox Pure) namapuje první gamepad na klávesy hry místo na emulovaný joystick. Nastavení se projeví při načtení obsahu."
+
+#~ msgctxt "#30336"
+#~ msgid "Force 2-axis/2-button"
+#~ msgstr "Vynutit 2 osy a 2 tlačítka"
+
+#~ msgctxt "#30337"
+#~ msgid "Normally, when only one port is assigned a joystick or gamepad, 4 axes and 4 buttons are emulated on that port. Some (usually older) games however do not work correctly without a classic 2-axis/2-button joystick."
+#~ msgstr "Pokud je joystickem nebo gamepadem obsazen jen jeden port, standardně se na něm emulují 4 osy a 4 tlačítka. Některé hry (obvykle starší) však bez klasického joysticku se 2 osami a 2 tlačítky nefungují správně."
+
+#~ msgctxt "#30338"
+#~ msgid "Enable joystick timed intervals"
+#~ msgstr "Povolit časované intervaly joysticku"
+
+#~ msgctxt "#30339"
+#~ msgid "Enable timed intervals for joystick axes. Experiment with this option if your joystick drifts."
+#~ msgstr "Povolí časované intervaly pro osy joysticku. Pokud joystick samovolně hlásí pohyb, vyzkoušejte tuto volbu."
+
+#~ msgctxt "#30340"
+#~ msgid "Gamepad emulated mouse deadzone"
+#~ msgstr "Mrtvá zóna myši emulované gamepadem"
+
+#~ msgctxt "#30341"
+#~ msgid "Deadzone of the gamepad emulated mouse. Experiment with this value if the mouse cursor drifts."
+#~ msgstr "Mrtvá zóna myši emulované gamepadem. Pokud se kurzor myši samovolně pohybuje, vyzkoušejte jinou hodnotu."
+
+#~ msgctxt "#30342"
+#~ msgid "0%"
+#~ msgstr "0 %"
+
+#~ msgctxt "#30343"
+#~ msgid "Horizontal mouse speed"
+#~ msgstr "Vodorovná rychlost myši"
+
+#~ msgctxt "#30344"
+#~ msgid "Experiment with this value if the mouse is too fast when moving left/right."
+#~ msgstr "Pokud je pohyb myši doleva nebo doprava příliš rychlý, vyzkoušejte jinou hodnotu."
+
+#~ msgctxt "#30345"
+#~ msgid "11"
+#~ msgstr "11"
+
+#~ msgctxt "#30346"
+#~ msgid "12"
+#~ msgstr "12"
+
+#~ msgctxt "#30347"
+#~ msgid "13"
+#~ msgstr "13"
+
+#~ msgctxt "#30348"
+#~ msgid "14"
+#~ msgstr "14"
+
+#~ msgctxt "#30349"
+#~ msgid "15"
+#~ msgstr "15"
+
+#~ msgctxt "#30350"
+#~ msgid "16"
+#~ msgstr "16"
+
+#~ msgctxt "#30351"
+#~ msgid "17"
+#~ msgstr "17"
+
+#~ msgctxt "#30352"
+#~ msgid "18"
+#~ msgstr "18"
+
+#~ msgctxt "#30353"
+#~ msgid "19"
+#~ msgstr "19"
+
+#~ msgctxt "#30354"
+#~ msgid "20"
+#~ msgstr "20"
+
+#~ msgctxt "#30355"
+#~ msgid "21"
+#~ msgstr "21"
+
+#~ msgctxt "#30356"
+#~ msgid "22"
+#~ msgstr "22"
+
+#~ msgctxt "#30357"
+#~ msgid "23"
+#~ msgstr "23"
+
+#~ msgctxt "#30358"
+#~ msgid "24"
+#~ msgstr "24"
+
+#~ msgctxt "#30359"
+#~ msgid "25"
+#~ msgstr "25"
+
+#~ msgctxt "#30360"
+#~ msgid "26"
+#~ msgstr "26"
+
+#~ msgctxt "#30361"
+#~ msgid "27"
+#~ msgstr "27"
+
+#~ msgctxt "#30362"
+#~ msgid "28"
+#~ msgstr "28"
+
+#~ msgctxt "#30363"
+#~ msgid "29"
+#~ msgstr "29"
+
+#~ msgctxt "#30364"
+#~ msgid "30"
+#~ msgstr "30"
+
+#~ msgctxt "#30365"
+#~ msgid "31"
+#~ msgstr "31"
+
+#~ msgctxt "#30366"
+#~ msgid "32"
+#~ msgstr "32"
+
+#~ msgctxt "#30367"
+#~ msgid "33"
+#~ msgstr "33"
+
+#~ msgctxt "#30368"
+#~ msgid "34"
+#~ msgstr "34"
+
+#~ msgctxt "#30369"
+#~ msgid "35"
+#~ msgstr "35"
+
+#~ msgctxt "#30370"
+#~ msgid "36"
+#~ msgstr "36"
+
+#~ msgctxt "#30371"
+#~ msgid "37"
+#~ msgstr "37"
+
+#~ msgctxt "#30372"
+#~ msgid "38"
+#~ msgstr "38"
+
+#~ msgctxt "#30373"
+#~ msgid "39"
+#~ msgstr "39"
+
+#~ msgctxt "#30374"
+#~ msgid "40"
+#~ msgstr "40"
+
+#~ msgctxt "#30375"
+#~ msgid "41"
+#~ msgstr "41"
+
+#~ msgctxt "#30376"
+#~ msgid "42"
+#~ msgstr "42"
+
+#~ msgctxt "#30377"
+#~ msgid "43"
+#~ msgstr "43"
+
+#~ msgctxt "#30378"
+#~ msgid "44"
+#~ msgstr "44"
+
+#~ msgctxt "#30379"
+#~ msgid "45"
+#~ msgstr "45"
+
+#~ msgctxt "#30380"
+#~ msgid "46"
+#~ msgstr "46"
+
+#~ msgctxt "#30381"
+#~ msgid "47"
+#~ msgstr "47"
+
+#~ msgctxt "#30382"
+#~ msgid "48"
+#~ msgstr "48"
+
+#~ msgctxt "#30383"
+#~ msgid "49"
+#~ msgstr "49"
+
+#~ msgctxt "#30384"
+#~ msgid "50"
+#~ msgstr "50"
+
+#~ msgctxt "#30385"
+#~ msgid "51"
+#~ msgstr "51"
+
+#~ msgctxt "#30386"
+#~ msgid "52"
+#~ msgstr "52"
+
+#~ msgctxt "#30387"
+#~ msgid "53"
+#~ msgstr "53"
+
+#~ msgctxt "#30388"
+#~ msgid "54"
+#~ msgstr "54"
+
+#~ msgctxt "#30389"
+#~ msgid "55"
+#~ msgstr "55"
+
+#~ msgctxt "#30390"
+#~ msgid "56"
+#~ msgstr "56"
+
+#~ msgctxt "#30391"
+#~ msgid "57"
+#~ msgstr "57"
+
+#~ msgctxt "#30392"
+#~ msgid "58"
+#~ msgstr "58"
+
+#~ msgctxt "#30393"
+#~ msgid "59"
+#~ msgstr "59"
+
+#~ msgctxt "#30394"
+#~ msgid "60"
+#~ msgstr "60"
+
+#~ msgctxt "#30395"
+#~ msgid "61"
+#~ msgstr "61"
+
+#~ msgctxt "#30396"
+#~ msgid "62"
+#~ msgstr "62"
+
+#~ msgctxt "#30397"
+#~ msgid "63"
+#~ msgstr "63"
+
+#~ msgctxt "#30398"
+#~ msgid "64"
+#~ msgstr "64"
+
+#~ msgctxt "#30399"
+#~ msgid "65"
+#~ msgstr "65"
+
+#~ msgctxt "#30400"
+#~ msgid "66"
+#~ msgstr "66"
+
+#~ msgctxt "#30401"
+#~ msgid "67"
+#~ msgstr "67"
+
+#~ msgctxt "#30402"
+#~ msgid "68"
+#~ msgstr "68"
+
+#~ msgctxt "#30403"
+#~ msgid "69"
+#~ msgstr "69"
+
+#~ msgctxt "#30404"
+#~ msgid "70"
+#~ msgstr "70"
+
+#~ msgctxt "#30405"
+#~ msgid "71"
+#~ msgstr "71"
+
+#~ msgctxt "#30406"
+#~ msgid "72"
+#~ msgstr "72"
+
+#~ msgctxt "#30407"
+#~ msgid "73"
+#~ msgstr "73"
+
+#~ msgctxt "#30408"
+#~ msgid "74"
+#~ msgstr "74"
+
+#~ msgctxt "#30409"
+#~ msgid "75"
+#~ msgstr "75"
+
+#~ msgctxt "#30410"
+#~ msgid "76"
+#~ msgstr "76"
+
+#~ msgctxt "#30411"
+#~ msgid "77"
+#~ msgstr "77"
+
+#~ msgctxt "#30412"
+#~ msgid "78"
+#~ msgstr "78"
+
+#~ msgctxt "#30413"
+#~ msgid "79"
+#~ msgstr "79"
+
+#~ msgctxt "#30414"
+#~ msgid "80"
+#~ msgstr "80"
+
+#~ msgctxt "#30415"
+#~ msgid "81"
+#~ msgstr "81"
+
+#~ msgctxt "#30416"
+#~ msgid "82"
+#~ msgstr "82"
+
+#~ msgctxt "#30417"
+#~ msgid "83"
+#~ msgstr "83"
+
+#~ msgctxt "#30418"
+#~ msgid "84"
+#~ msgstr "84"
+
+#~ msgctxt "#30419"
+#~ msgid "85"
+#~ msgstr "85"
+
+#~ msgctxt "#30420"
+#~ msgid "86"
+#~ msgstr "86"
+
+#~ msgctxt "#30421"
+#~ msgid "87"
+#~ msgstr "87"
+
+#~ msgctxt "#30422"
+#~ msgid "88"
+#~ msgstr "88"
+
+#~ msgctxt "#30423"
+#~ msgid "89"
+#~ msgstr "89"
+
+#~ msgctxt "#30424"
+#~ msgid "90"
+#~ msgstr "90"
+
+#~ msgctxt "#30425"
+#~ msgid "91"
+#~ msgstr "91"
+
+#~ msgctxt "#30426"
+#~ msgid "92"
+#~ msgstr "92"
+
+#~ msgctxt "#30427"
+#~ msgid "93"
+#~ msgstr "93"
+
+#~ msgctxt "#30428"
+#~ msgid "94"
+#~ msgstr "94"
+
+#~ msgctxt "#30429"
+#~ msgid "95"
+#~ msgstr "95"
+
+#~ msgctxt "#30430"
+#~ msgid "96"
+#~ msgstr "96"
+
+#~ msgctxt "#30431"
+#~ msgid "97"
+#~ msgstr "97"
+
+#~ msgctxt "#30432"
+#~ msgid "98"
+#~ msgstr "98"
+
+#~ msgctxt "#30433"
+#~ msgid "99"
+#~ msgstr "99"
+
+#~ msgctxt "#30434"
+#~ msgid "101"
+#~ msgstr "101"
+
+#~ msgctxt "#30435"
+#~ msgid "102"
+#~ msgstr "102"
+
+#~ msgctxt "#30436"
+#~ msgid "103"
+#~ msgstr "103"
+
+#~ msgctxt "#30437"
+#~ msgid "104"
+#~ msgstr "104"
+
+#~ msgctxt "#30438"
+#~ msgid "105"
+#~ msgstr "105"
+
+#~ msgctxt "#30439"
+#~ msgid "106"
+#~ msgstr "106"
+
+#~ msgctxt "#30440"
+#~ msgid "107"
+#~ msgstr "107"
+
+#~ msgctxt "#30441"
+#~ msgid "108"
+#~ msgstr "108"
+
+#~ msgctxt "#30442"
+#~ msgid "109"
+#~ msgstr "109"
+
+#~ msgctxt "#30443"
+#~ msgid "110"
+#~ msgstr "110"
+
+#~ msgctxt "#30444"
+#~ msgid "111"
+#~ msgstr "111"
+
+#~ msgctxt "#30445"
+#~ msgid "112"
+#~ msgstr "112"
+
+#~ msgctxt "#30446"
+#~ msgid "113"
+#~ msgstr "113"
+
+#~ msgctxt "#30447"
+#~ msgid "114"
+#~ msgstr "114"
+
+#~ msgctxt "#30448"
+#~ msgid "115"
+#~ msgstr "115"
+
+#~ msgctxt "#30449"
+#~ msgid "116"
+#~ msgstr "116"
+
+#~ msgctxt "#30450"
+#~ msgid "117"
+#~ msgstr "117"
+
+#~ msgctxt "#30451"
+#~ msgid "118"
+#~ msgstr "118"
+
+#~ msgctxt "#30452"
+#~ msgid "119"
+#~ msgstr "119"
+
+#~ msgctxt "#30453"
+#~ msgid "120"
+#~ msgstr "120"
+
+#~ msgctxt "#30454"
+#~ msgid "121"
+#~ msgstr "121"
+
+#~ msgctxt "#30455"
+#~ msgid "122"
+#~ msgstr "122"
+
+#~ msgctxt "#30456"
+#~ msgid "123"
+#~ msgstr "123"
+
+#~ msgctxt "#30457"
+#~ msgid "124"
+#~ msgstr "124"
+
+#~ msgctxt "#30458"
+#~ msgid "125"
+#~ msgstr "125"
+
+#~ msgctxt "#30459"
+#~ msgid "126"
+#~ msgstr "126"
+
+#~ msgctxt "#30460"
+#~ msgid "127"
+#~ msgstr "127"
+
+#~ msgctxt "#30461"
+#~ msgid "Vertical mouse speed"
+#~ msgstr "Svislá rychlost myši"
+
+#~ msgctxt "#30462"
+#~ msgid "Experiment with this value if the mouse is too fast when moving up/down."
+#~ msgstr "Pokud je pohyb myši nahoru nebo dolů příliš rychlý, vyzkoušejte jinou hodnotu."
+
+#~ msgctxt "#30463"
+#~ msgid "Mouse speed multiplier"
+#~ msgstr "Násobitel rychlosti myši"
+
+#~ msgctxt "#30464"
+#~ msgid "Since the possible mouse speed range is 1 to 127 due to a libretro limitation, this option can be used to increase mouse speed further."
+#~ msgstr "Libretro omezuje rychlost myši na hodnoty od 1 do 127. Touto volbou ji lze ještě zvýšit."
+
+#~ msgctxt "#30465"
+#~ msgid "1x"
+#~ msgstr "1x"
+
+#~ msgctxt "#30466"
+#~ msgid "2x"
+#~ msgstr "2x"
+
+#~ msgctxt "#30467"
+#~ msgid "3x"
+#~ msgstr "3x"
+
+#~ msgctxt "#30468"
+#~ msgid "4x"
+#~ msgstr "4x"
+
+#~ msgctxt "#30469"
+#~ msgid "5x"
+#~ msgstr "5x"
+
+#~ msgctxt "#30470"
+#~ msgid "Vertical mouse sensitivity correction"
+#~ msgstr "Korekce svislé citlivosti myši"
+
+#~ msgctxt "#30471"
+#~ msgid "A hack that modifies vertical sensitivity depending on the current video mode. Try enabling this for games that switch between different video modes and result in inconsistent vertical mouse speed."
+#~ msgstr "Tato pomocná úprava mění svislou citlivost myši podle aktuálního režimu zobrazení. Zkuste ji zapnout u her, které přepínají mezi různými režimy zobrazení a kvůli tomu se v nich mění rychlost svislého pohybu myši."
+
+#~ msgctxt "#30472"
+#~ msgid "Clamp minimum mouse speed"
+#~ msgstr "Vynutit minimální rychlost myši"
+
+#~ msgctxt "#30473"
+#~ msgid "Forces very slow mouse movements to be registered as slightly faster. This can be useful in games that don't register mouse movements that are slower than a certain threshold. Flight of the Amazon Queen is an example of such a game. Do not enable this option in games that don't have this problem. It makes mouse movement worse."
+#~ msgstr "Tato volba vynutí, aby se velmi pomalé pohyby myši vyhodnocovaly jako o něco rychlejší. To se může hodit ve hrách, které nezaznamenávají pohyby myši pomalejší než určitá mez. Příkladem je Flight of the Amazon Queen. Ve hrách, které tento problém nemají, tuto volbu nezapínejte. Zhoršuje ovládání myši."
+
+#~ msgctxt "#30474"
+#~ msgid "Virtual keyboard"
+#~ msgstr "Virtuální klávesnice"
+
+#~ msgctxt "#30475"
+#~ msgid "On-screen virtual keyboard."
+#~ msgstr "Virtuální klávesnice na obrazovce."
+
+#~ msgctxt "#30476"
+#~ msgid "Virtual Keyboard Support"
+#~ msgstr "Podpora virtuální klávesnice"
+
+#~ msgctxt "#30477"
+#~ msgid "Color theme"
+#~ msgstr "Barevný motiv"
+
+#~ msgctxt "#30478"
+#~ msgid "Light (shadow)"
+#~ msgstr "Světlý (se stínem)"
+
+#~ msgctxt "#30479"
+#~ msgid "Light (outline)"
+#~ msgstr "Světlý (s obrysem)"
+
+#~ msgctxt "#30480"
+#~ msgid "Dark (shadow)"
+#~ msgstr "Tmavý (se stínem)"
+
+#~ msgctxt "#30481"
+#~ msgid "Dark (outline)"
+#~ msgstr "Tmavý (s obrysem)"
+
+#~ msgctxt "#30482"
+#~ msgid "Transparency"
+#~ msgstr "Průhlednost"
+
+#~ msgctxt "#30483"
+#~ msgid "75%"
+#~ msgstr "75 %"
+
+#~ msgctxt "#30484"
+#~ msgid "Gamepad/Joystick 1 keyboard mappings"
+#~ msgstr "Mapování gamepadu/joysticku 1 na klávesy"
+
+#~ msgctxt "#30485"
+#~ msgid "It's impossible to map \"Gamepad\" or \"Joystick\" port inputs to keyboard keys using the frontend's UI. You need to use these core options instead."
+#~ msgstr "V uživatelském rozhraní frontendu nelze vstupy z portů s přiřazeným zařízením typu „Gamepad“ nebo „Joystick“ namapovat na klávesy. K tomu je nutné použít tyto volby jádra."
+
+#~ msgctxt "#30486"
+#~ msgid "(J1) D-Pad Up"
+#~ msgstr "(J1) Směrový ovladač nahoru"
+
+#~ msgctxt "#30487"
+#~ msgid "---"
+#~ msgstr "---"
+
+#~ msgctxt "#30488"
+#~ msgid "A"
+#~ msgstr "A"
+
+#~ msgctxt "#30489"
+#~ msgid "B"
+#~ msgstr "B"
+
+#~ msgctxt "#30490"
+#~ msgid "C"
+#~ msgstr "C"
+
+#~ msgctxt "#30491"
+#~ msgid "D"
+#~ msgstr "D"
+
+#~ msgctxt "#30492"
+#~ msgid "E"
+#~ msgstr "E"
+
+#~ msgctxt "#30493"
+#~ msgid "F"
+#~ msgstr "F"
+
+#~ msgctxt "#30494"
+#~ msgid "G"
+#~ msgstr "G"
+
+#~ msgctxt "#30495"
+#~ msgid "H"
+#~ msgstr "H"
+
+#~ msgctxt "#30496"
+#~ msgid "I"
+#~ msgstr "I"
+
+#~ msgctxt "#30497"
+#~ msgid "J"
+#~ msgstr "J"
+
+#~ msgctxt "#30498"
+#~ msgid "K"
+#~ msgstr "K"
+
+#~ msgctxt "#30499"
+#~ msgid "L"
+#~ msgstr "L"
+
+#~ msgctxt "#30500"
+#~ msgid "M"
+#~ msgstr "M"
+
+#~ msgctxt "#30501"
+#~ msgid "N"
+#~ msgstr "N"
+
+#~ msgctxt "#30502"
+#~ msgid "O"
+#~ msgstr "O"
+
+#~ msgctxt "#30503"
+#~ msgid "P"
+#~ msgstr "P"
+
+#~ msgctxt "#30504"
+#~ msgid "Q"
+#~ msgstr "Q"
+
+#~ msgctxt "#30505"
+#~ msgid "R"
+#~ msgstr "R"
+
+#~ msgctxt "#30506"
+#~ msgid "S"
+#~ msgstr "S"
+
+#~ msgctxt "#30507"
+#~ msgid "T"
+#~ msgstr "T"
+
+#~ msgctxt "#30508"
+#~ msgid "U"
+#~ msgstr "U"
+
+#~ msgctxt "#30509"
+#~ msgid "V"
+#~ msgstr "V"
+
+#~ msgctxt "#30510"
+#~ msgid "W"
+#~ msgstr "W"
+
+#~ msgctxt "#30511"
+#~ msgid "X"
+#~ msgstr "X"
+
+#~ msgctxt "#30512"
+#~ msgid "Y"
+#~ msgstr "Y"
+
+#~ msgctxt "#30513"
+#~ msgid "Z"
+#~ msgstr "Z"
+
+#~ msgctxt "#30514"
+#~ msgid "F1"
+#~ msgstr "F1"
+
+#~ msgctxt "#30515"
+#~ msgid "F2"
+#~ msgstr "F2"
+
+#~ msgctxt "#30516"
+#~ msgid "F3"
+#~ msgstr "F3"
+
+#~ msgctxt "#30517"
+#~ msgid "F4"
+#~ msgstr "F4"
+
+#~ msgctxt "#30518"
+#~ msgid "F5"
+#~ msgstr "F5"
+
+#~ msgctxt "#30519"
+#~ msgid "F6"
+#~ msgstr "F6"
+
+#~ msgctxt "#30520"
+#~ msgid "F7"
+#~ msgstr "F7"
+
+#~ msgctxt "#30521"
+#~ msgid "F8"
+#~ msgstr "F8"
+
+#~ msgctxt "#30522"
+#~ msgid "F9"
+#~ msgstr "F9"
+
+#~ msgctxt "#30523"
+#~ msgid "F10"
+#~ msgstr "F10"
+
+#~ msgctxt "#30524"
+#~ msgid "F11"
+#~ msgstr "F11"
+
+#~ msgctxt "#30525"
+#~ msgid "F12"
+#~ msgstr "F12"
+
+#~ msgctxt "#30526"
+#~ msgid "Esc"
+#~ msgstr "Esc"
+
+#~ msgctxt "#30527"
+#~ msgid "Tab"
+#~ msgstr "Tab"
+
+#~ msgctxt "#30528"
+#~ msgid "Backspace"
+#~ msgstr "Backspace"
+
+#~ msgctxt "#30529"
+#~ msgid "Return/Enter"
+#~ msgstr "Return/Enter"
+
+#~ msgctxt "#30530"
+#~ msgid "Space"
+#~ msgstr "Mezerník"
+
+#~ msgctxt "#30531"
+#~ msgid "Left Alt"
+#~ msgstr "Levý Alt"
+
+#~ msgctxt "#30532"
+#~ msgid "Right Alt"
+#~ msgstr "Pravý Alt"
+
+#~ msgctxt "#30533"
+#~ msgid "Left Ctrl"
+#~ msgstr "Levý Ctrl"
+
+#~ msgctxt "#30534"
+#~ msgid "Right Ctrl"
+#~ msgstr "Pravý Ctrl"
+
+#~ msgctxt "#30535"
+#~ msgid "Left Shift"
+#~ msgstr "Levý Shift"
+
+#~ msgctxt "#30536"
+#~ msgid "Right Shift"
+#~ msgstr "Pravý Shift"
+
+#~ msgctxt "#30537"
+#~ msgid "Caps Lock"
+#~ msgstr "Caps Lock"
+
+#~ msgctxt "#30538"
+#~ msgid "Scroll Lock"
+#~ msgstr "Scroll Lock"
+
+#~ msgctxt "#30539"
+#~ msgid "Num Lock"
+#~ msgstr "Num Lock"
+
+#~ msgctxt "#30540"
+#~ msgid "-"
+#~ msgstr "-"
+
+#~ msgctxt "#30541"
+#~ msgid "="
+#~ msgstr "="
+
+#~ msgctxt "#30542"
+#~ msgid "\\"
+#~ msgstr "\\"
+
+#~ msgctxt "#30543"
+#~ msgid "["
+#~ msgstr "["
+
+#~ msgctxt "#30544"
+#~ msgid "]"
+#~ msgstr "]"
+
+#~ msgctxt "#30545"
+#~ msgid ";"
+#~ msgstr ";"
+
+#~ msgctxt "#30546"
+#~ msgid "'"
+#~ msgstr "'"
+
+#~ msgctxt "#30547"
+#~ msgid "."
+#~ msgstr "."
+
+#~ msgctxt "#30548"
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgctxt "#30549"
+#~ msgid "/"
+#~ msgstr "/"
+
+#~ msgctxt "#30550"
+#~ msgid "SysReq/PrintScr"
+#~ msgstr "SysReq/PrintScr"
+
+#~ msgctxt "#30551"
+#~ msgid "Pause"
+#~ msgstr "Pause"
+
+#~ msgctxt "#30552"
+#~ msgid "Insert"
+#~ msgstr "Insert"
+
+#~ msgctxt "#30553"
+#~ msgid "Home"
+#~ msgstr "Home"
+
+#~ msgctxt "#30554"
+#~ msgid "Page Up"
+#~ msgstr "Page Up"
+
+#~ msgctxt "#30555"
+#~ msgid "Page Down"
+#~ msgstr "Page Down"
+
+#~ msgctxt "#30556"
+#~ msgid "Delete"
+#~ msgstr "Delete"
+
+#~ msgctxt "#30557"
+#~ msgid "End"
+#~ msgstr "End"
+
+#~ msgctxt "#30558"
+#~ msgid "Left"
+#~ msgstr "Šipka vlevo"
+
+#~ msgctxt "#30559"
+#~ msgid "Up"
+#~ msgstr "Šipka nahoru"
+
+#~ msgctxt "#30560"
+#~ msgid "Down"
+#~ msgstr "Šipka dolů"
+
+#~ msgctxt "#30561"
+#~ msgid "Right"
+#~ msgstr "Šipka vpravo"
+
+#~ msgctxt "#30562"
+#~ msgid "Keypad 1"
+#~ msgstr "Numerická klávesnice 1"
+
+#~ msgctxt "#30563"
+#~ msgid "Keypad 2"
+#~ msgstr "Numerická klávesnice 2"
+
+#~ msgctxt "#30564"
+#~ msgid "Keypad 3"
+#~ msgstr "Numerická klávesnice 3"
+
+#~ msgctxt "#30565"
+#~ msgid "Keypad 4"
+#~ msgstr "Numerická klávesnice 4"
+
+#~ msgctxt "#30566"
+#~ msgid "Keypad 5"
+#~ msgstr "Numerická klávesnice 5"
+
+#~ msgctxt "#30567"
+#~ msgid "Keypad 6"
+#~ msgstr "Numerická klávesnice 6"
+
+#~ msgctxt "#30568"
+#~ msgid "Keypad 7"
+#~ msgstr "Numerická klávesnice 7"
+
+#~ msgctxt "#30569"
+#~ msgid "Keypad 8"
+#~ msgstr "Numerická klávesnice 8"
+
+#~ msgctxt "#30570"
+#~ msgid "Keypad 9"
+#~ msgstr "Numerická klávesnice 9"
+
+#~ msgctxt "#30571"
+#~ msgid "Keypad 0"
+#~ msgstr "Numerická klávesnice 0"
+
+#~ msgctxt "#30572"
+#~ msgid "Keypad /"
+#~ msgstr "Numerická klávesnice /"
+
+#~ msgctxt "#30573"
+#~ msgid "Keypad *"
+#~ msgstr "Numerická klávesnice *"
+
+#~ msgctxt "#30574"
+#~ msgid "Keypad -"
+#~ msgstr "Numerická klávesnice -"
+
+#~ msgctxt "#30575"
+#~ msgid "Keypad +"
+#~ msgstr "Numerická klávesnice +"
+
+#~ msgctxt "#30576"
+#~ msgid "Keypad Enter"
+#~ msgstr "Numerická klávesnice Enter"
+
+#~ msgctxt "#30577"
+#~ msgid "Keypad ."
+#~ msgstr "Numerická klávesnice ."
+
+#~ msgctxt "#30578"
+#~ msgid "`"
+#~ msgstr "`"
+
+#~ msgctxt "#30579"
+#~ msgid "(J1) D-Pad Down"
+#~ msgstr "(J1) Směrový ovladač dolů"
+
+#~ msgctxt "#30580"
+#~ msgid "(J1) D-Pad Left"
+#~ msgstr "(J1) Směrový ovladač vlevo"
+
+#~ msgctxt "#30581"
+#~ msgid "(J1) D-Pad Right"
+#~ msgstr "(J1) Směrový ovladač vpravo"
+
+#~ msgctxt "#30582"
+#~ msgid "(J1) B"
+#~ msgstr "(J1) B"
+
+#~ msgctxt "#30583"
+#~ msgid "(J1) A"
+#~ msgstr "(J1) A"
+
+#~ msgctxt "#30584"
+#~ msgid "(J1) Y"
+#~ msgstr "(J1) Y"
+
+#~ msgctxt "#30585"
+#~ msgid "(J1) X"
+#~ msgstr "(J1) X"
+
+#~ msgctxt "#30586"
+#~ msgid "(J1) Select"
+#~ msgstr "(J1) Select"
+
+#~ msgctxt "#30587"
+#~ msgid "(J1) Start"
+#~ msgstr "(J1) Start"
+
+#~ msgctxt "#30588"
+#~ msgid "(J1) Left Bumper"
+#~ msgstr "(J1) Levé ramenní tlačítko"
+
+#~ msgctxt "#30589"
+#~ msgid "(J1) Right Bumper"
+#~ msgstr "(J1) Pravé ramenní tlačítko"
+
+#~ msgctxt "#30590"
+#~ msgid "(J1) Left Trigger"
+#~ msgstr "(J1) Levá spoušť"
+
+#~ msgctxt "#30591"
+#~ msgid "(J1) Right Trigger"
+#~ msgstr "(J1) Pravá spoušť"
+
+#~ msgctxt "#30592"
+#~ msgid "(J1) Left Thumb"
+#~ msgstr "(J1) Stisknutí levé analogové páčky"
+
+#~ msgctxt "#30593"
+#~ msgid "(J1) Right Thumb"
+#~ msgstr "(J1) Stisknutí pravé analogové páčky"
+
+#~ msgctxt "#30594"
+#~ msgid "(J1) Left Analog Up"
+#~ msgstr "(J1) Levá analogová páčka nahoru"
+
+#~ msgctxt "#30595"
+#~ msgid "(J1) Left Analog Down"
+#~ msgstr "(J1) Levá analogová páčka dolů"
+
+#~ msgctxt "#30596"
+#~ msgid "(J1) Left Analog Left"
+#~ msgstr "(J1) Levá analogová páčka vlevo"
+
+#~ msgctxt "#30597"
+#~ msgid "(J1) Left Analog Right"
+#~ msgstr "(J1) Levá analogová páčka vpravo"
+
+#~ msgctxt "#30598"
+#~ msgid "(J1) Right Analog Up"
+#~ msgstr "(J1) Pravá analogová páčka nahoru"
+
+#~ msgctxt "#30599"
+#~ msgid "(J1) Right Analog Down"
+#~ msgstr "(J1) Pravá analogová páčka dolů"
+
+#~ msgctxt "#30600"
+#~ msgid "(J1) Right Analog Left"
+#~ msgstr "(J1) Pravá analogová páčka vlevo"
+
+#~ msgctxt "#30601"
+#~ msgid "(J1) Right Analog Right"
+#~ msgstr "(J1) Pravá analogová páčka vpravo"
+
+#~ msgctxt "#30602"
+#~ msgid "Gamepad/Joystick 2 keyboard mappings"
+#~ msgstr "Mapování gamepadu/joysticku 2 na klávesy"
+
+#~ msgctxt "#30603"
+#~ msgid "(J2) D-Pad Up"
+#~ msgstr "(J2) Směrový ovladač nahoru"
+
+#~ msgctxt "#30604"
+#~ msgid "(J2) D-Pad Down"
+#~ msgstr "(J2) Směrový ovladač dolů"
+
+#~ msgctxt "#30605"
+#~ msgid "(J2) D-Pad Left"
+#~ msgstr "(J2) Směrový ovladač vlevo"
+
+#~ msgctxt "#30606"
+#~ msgid "(J2) D-Pad Right"
+#~ msgstr "(J2) Směrový ovladač vpravo"
+
+#~ msgctxt "#30607"
+#~ msgid "(J2) B"
+#~ msgstr "(J2) B"
+
+#~ msgctxt "#30608"
+#~ msgid "(J2) A"
+#~ msgstr "(J2) A"
+
+#~ msgctxt "#30609"
+#~ msgid "(J2) Y"
+#~ msgstr "(J2) Y"
+
+#~ msgctxt "#30610"
+#~ msgid "(J2) X"
+#~ msgstr "(J2) X"
+
+#~ msgctxt "#30611"
+#~ msgid "(J2) Select"
+#~ msgstr "(J2) Select"
+
+#~ msgctxt "#30612"
+#~ msgid "(J2) Start"
+#~ msgstr "(J2) Start"
+
+#~ msgctxt "#30613"
+#~ msgid "(J2) Left Bumper"
+#~ msgstr "(J2) Levé ramenní tlačítko"
+
+#~ msgctxt "#30614"
+#~ msgid "(J2) Right Bumper"
+#~ msgstr "(J2) Pravé ramenní tlačítko"
+
+#~ msgctxt "#30615"
+#~ msgid "(J2) Left Trigger"
+#~ msgstr "(J2) Levá spoušť"
+
+#~ msgctxt "#30616"
+#~ msgid "(J2) Right Trigger"
+#~ msgstr "(J2) Pravá spoušť"
+
+#~ msgctxt "#30617"
+#~ msgid "(J2) Left Thumb"
+#~ msgstr "(J2) Stisknutí levé analogové páčky"
+
+#~ msgctxt "#30618"
+#~ msgid "(J2) Right Thumb"
+#~ msgstr "(J2) Stisknutí pravé analogové páčky"
+
+#~ msgctxt "#30619"
+#~ msgid "(J2) Left Analog Up"
+#~ msgstr "(J2) Levá analogová páčka nahoru"
+
+#~ msgctxt "#30620"
+#~ msgid "(J2) Left Analog Down"
+#~ msgstr "(J2) Levá analogová páčka dolů"
+
+#~ msgctxt "#30621"
+#~ msgid "(J2) Left Analog Left"
+#~ msgstr "(J2) Levá analogová páčka vlevo"
+
+#~ msgctxt "#30622"
+#~ msgid "(J2) Left Analog Right"
+#~ msgstr "(J2) Levá analogová páčka vpravo"
+
+#~ msgctxt "#30623"
+#~ msgid "(J2) Right Analog Up"
+#~ msgstr "(J2) Pravá analogová páčka nahoru"
+
+#~ msgctxt "#30624"
+#~ msgid "(J2) Right Analog Down"
+#~ msgstr "(J2) Pravá analogová páčka dolů"
+
+#~ msgctxt "#30625"
+#~ msgid "(J2) Right Analog Left"
+#~ msgstr "(J2) Pravá analogová páčka vlevo"
+
+#~ msgctxt "#30626"
+#~ msgid "(J2) Right Analog Right"
+#~ msgstr "(J2) Pravá analogová páčka vpravo"
+
+#~ msgctxt "#30627"
+#~ msgid "Sound"
+#~ msgstr "Zvuk"
+
+#~ msgctxt "#30628"
+#~ msgid "Emulated audio device parameters."
+#~ msgstr "Parametry emulovaných zvukových zařízení."
+
+#~ msgctxt "#30629"
+#~ msgid "SoundBlaster type"
+#~ msgstr "Typ Sound Blasteru"
+
+#~ msgctxt "#30630"
+#~ msgid "Type of emulated SoundBlaster card."
+#~ msgstr "Typ emulované karty Sound Blaster."
+
+#~ msgctxt "#30631"
+#~ msgid "SoundBlaster 1.0"
+#~ msgstr "Sound Blaster 1.0"
+
+#~ msgctxt "#30632"
+#~ msgid "SoundBlaster 2.0"
+#~ msgstr "Sound Blaster 2.0"
+
+#~ msgctxt "#30633"
+#~ msgid "SoundBlaster Pro"
+#~ msgstr "Sound Blaster Pro"
+
+#~ msgctxt "#30634"
+#~ msgid "SoundBlaster Pro 2"
+#~ msgstr "Sound Blaster Pro 2"
+
+#~ msgctxt "#30635"
+#~ msgid "SoundBlaster 16"
+#~ msgstr "Sound Blaster 16"
+
+#~ msgctxt "#30636"
+#~ msgid "GameBlaster"
+#~ msgstr "Game Blaster"
+
+#~ msgctxt "#30637"
+#~ msgid "SoundBlaster Base Address"
+#~ msgstr "Základní adresa karty Sound Blaster"
+
+#~ msgctxt "#30638"
+#~ msgid "The I/O address for the emulated SoundBlaster card."
+#~ msgstr "Vstupně-výstupní adresa emulované karty Sound Blaster."
+
+#~ msgctxt "#30639"
+#~ msgid "220"
+#~ msgstr "220"
+
+#~ msgctxt "#30640"
+#~ msgid "240"
+#~ msgstr "240"
+
+#~ msgctxt "#30641"
+#~ msgid "260"
+#~ msgstr "260"
+
+#~ msgctxt "#30642"
+#~ msgid "280"
+#~ msgstr "280"
+
+#~ msgctxt "#30643"
+#~ msgid "2a0"
+#~ msgstr "2a0"
+
+#~ msgctxt "#30644"
+#~ msgid "2c0"
+#~ msgstr "2c0"
+
+#~ msgctxt "#30645"
+#~ msgid "2e0"
+#~ msgstr "2e0"
+
+#~ msgctxt "#30646"
+#~ msgid "SoundBlaster IRQ Number"
+#~ msgstr "Číslo IRQ karty Sound Blaster"
+
+#~ msgctxt "#30647"
+#~ msgid "The IRQ number for the emulated SoundBlaster card."
+#~ msgstr "Číslo IRQ emulované karty Sound Blaster."
+
+#~ msgctxt "#30648"
+#~ msgid "SoundBlaster DMA Number"
+#~ msgstr "Číslo kanálu DMA karty Sound Blaster"
+
+#~ msgctxt "#30649"
+#~ msgid "The DMA number for the emulated SoundBlaster card."
+#~ msgstr "Číslo kanálu DMA emulované karty Sound Blaster."
+
+#~ msgctxt "#30650"
+#~ msgid "SoundBlaster High DMA Number"
+#~ msgstr "Číslo vysokého kanálu DMA karty Sound Blaster"
+
+#~ msgctxt "#30651"
+#~ msgid "The High DMA number for the emulated SoundBlaster card."
+#~ msgstr "Číslo vysokého kanálu DMA emulované karty Sound Blaster."
+
+#~ msgctxt "#30652"
+#~ msgid "SoundBlaster mixer"
+#~ msgstr "Směšovač Sound Blasteru"
+
+#~ msgctxt "#30653"
+#~ msgid "This exposes the DOSBox mixer to games as a SoundBlaster mixer. Disable this if you don't want games to be able to override your custom mixer volume levels."
+#~ msgstr "Tato volba zpřístupní hrám směšovač DOSBoxu jako směšovač Sound Blasteru. Vypněte ji, pokud nechcete, aby hry mohly přepsat úrovně hlasitosti, které jste ve směšovači nastavili."
+
+#~ msgctxt "#30654"
+#~ msgid "SoundBlaster OPL mode"
+#~ msgstr "Režim OPL Sound Blasteru"
+
+#~ msgctxt "#30655"
+#~ msgid "The SoundBlaster emulated OPL mode. All modes are Adlib compatible except cms."
+#~ msgstr "Režim OPL emulované karty Sound Blaster. Všechny režimy kromě CMS jsou kompatibilní se systémem AdLib."
+
+#~ msgctxt "#30656"
+#~ msgid "auto (select based on the SoundBlaster type)"
+#~ msgstr "Automaticky (vybrat podle typu Sound Blasteru)"
+
+#~ msgctxt "#30657"
+#~ msgid "CMS (Creative Music System / GameBlaster)"
+#~ msgstr "CMS (Creative Music System / Game Blaster)"
+
+#~ msgctxt "#30658"
+#~ msgid "OPL-2 (AdLib / OPL-2 / Yamaha 3812)"
+#~ msgstr "OPL-2 (AdLib / OPL-2 / Yamaha 3812)"
+
+#~ msgctxt "#30659"
+#~ msgid "Dual OPL-2 (used by SoundBlaster Pro 1.0 for stereo sound)"
+#~ msgstr "Dvojice OPL-2 (karta Sound Blaster Pro 1.0 ji používá pro stereofonní zvuk)"
+
+#~ msgctxt "#30660"
+#~ msgid "OPL-3 (AdLib / OPL-3 / Yamaha YMF262)"
+#~ msgstr "OPL-3 (AdLib / OPL-3 / Yamaha YMF262)"
+
+#~ msgctxt "#30661"
+#~ msgid "OPL-3 Gold (AdLib Gold / OPL-3 / Yamaha YMF262)"
+#~ msgstr "OPL-3 Gold (AdLib Gold / OPL-3 / Yamaha YMF262)"
+
+#~ msgctxt "#30662"
+#~ msgid "SoundBlaster OPL provider"
+#~ msgstr "Implementace emulace OPL pro Sound Blaster"
+
+#~ msgctxt "#30663"
+#~ msgid "\"Nuked OPL3\" is a cycle-accurate OPL3 (YMF262) emulator. It offers the best quality, but is quite demanding on the CPU. \"Compat\" is the next best option. It is less accurate, but also less demanding."
+#~ msgstr "„Nuked OPL3“ je emulátor OPL3 (YMF262) s přesností na jednotlivé cykly. Nabízí nejlepší kvalitu, ale je poměrně náročný na výkon CPU. Druhou nejlepší volbou je „Kompatibilní (compat)“. Je méně přesná, ale také méně náročná."
+
+#~ msgctxt "#30664"
+#~ msgid "Nuked OPL3"
+#~ msgstr "Nuked OPL3"
+
+#~ msgctxt "#30665"
+#~ msgid "compat"
+#~ msgstr "Kompatibilní (compat)"
+
+#~ msgctxt "#30666"
+#~ msgid "mame"
+#~ msgstr "MAME"
+
+#~ msgctxt "#30667"
+#~ msgid "fast"
+#~ msgstr "Rychlá (fast)"
+
+#~ msgctxt "#30668"
+#~ msgid "Gravis Ultrasound support"
+#~ msgstr "Podpora Gravis UltraSound"
+
+#~ msgctxt "#30669"
+#~ msgid "Enables Gravis Ultrasound emulation. The ULTRADIR directory is not configurable. It is always set to C:\\ULTRASND."
+#~ msgstr "Povolí emulaci karty Gravis UltraSound. Cestu ULTRADIR nelze změnit. Je vždy nastavena na C:\\ULTRASND."
+
+#~ msgctxt "#30670"
+#~ msgid "Ultrasound IO address"
+#~ msgstr "Vstupně-výstupní adresa karty UltraSound"
+
+#~ msgctxt "#30671"
+#~ msgid "The IO base address for the emulated Gravis Ultrasound card."
+#~ msgstr "Základní vstupně-výstupní adresa emulované karty Gravis UltraSound."
+
+#~ msgctxt "#30672"
+#~ msgid "Ultrasound IRQ"
+#~ msgstr "IRQ karty UltraSound"
+
+#~ msgctxt "#30673"
+#~ msgid "The IRQ number for the emulated Gravis Ultrasound card."
+#~ msgstr "Číslo IRQ emulované karty Gravis UltraSound."
+
+#~ msgctxt "#30674"
+#~ msgid "Ultrasound DMA"
+#~ msgstr "DMA karty UltraSound"
+
+#~ msgctxt "#30675"
+#~ msgid "The DMA channel for the emulated Gravis Ultrasound card."
+#~ msgstr "Kanál DMA emulované karty Gravis UltraSound."
+
+#~ msgctxt "#30676"
+#~ msgid "Enable PC speaker"
+#~ msgstr "Povolit PC speaker"
+
+#~ msgctxt "#30677"
+#~ msgid "Enable PC speaker emulation."
+#~ msgstr "Povolí emulaci PC speakeru."
+
+#~ msgctxt "#30678"
+#~ msgid "Enable Tandy Sound System"
+#~ msgstr "Povolit Tandy Sound System"
+
+#~ msgctxt "#30679"
+#~ msgid "Enable Tandy Sound System Emulation. Auto only works if machine is set to tandy."
+#~ msgstr "Povolí emulaci Tandy Sound System. Automatický režim funguje pouze při nastavení typu emulovaného počítače na „tandy“."
+
+#~ msgctxt "#30680"
+#~ msgid "Enable Disney Sound Source"
+#~ msgstr "Povolit Disney Sound Source"
+
+#~ msgctxt "#30681"
+#~ msgid "Enable Disney Sound Source Emulation."
+#~ msgstr "Povolí emulaci Disney Sound Source."
+
+#~ msgctxt "#30682"
+#~ msgid "MIDI"
+#~ msgstr "MIDI"
+
+#~ msgctxt "#30683"
+#~ msgid "MIDI emulation and output."
+#~ msgstr "Emulace a výstup MIDI."
+
+#~ msgctxt "#30684"
+#~ msgid "MPU-401 type"
+#~ msgstr "Typ rozhraní MPU-401"
+
+#~ msgctxt "#30685"
+#~ msgid "Type of MPU-401 MIDI interface to emulate. \"Intelligent\" mode is the best choice."
+#~ msgstr "Typ rozhraní MIDI MPU-401, které se má emulovat. Nejlepší volbou je režim „Inteligentní“."
+
+#~ msgctxt "#30686"
+#~ msgid "intelligent"
+#~ msgstr "Inteligentní"
+
+#~ msgctxt "#30687"
+#~ msgid "UART"
+#~ msgstr "UART"
+
+#~ msgctxt "#30688"
+#~ msgid "MIDI driver"
+#~ msgstr "Ovladač MIDI"
+
+#~ msgctxt "#30689"
+#~ msgid ""
+#~ "The MT-32 emulation driver uses Munt and needs the correct ROMs in the frontend's system directory.\n"
+#~ "The SC-55 driver uses Nuked-SC55 (from DOSBox Pure) and needs the ROMs of a Roland SC-55 family module - ROM1.BIN, ROM2.BIN and the WAVEROM files - in an SC-55 directory in the system directory, or a ZIP of them named SC-55.zip.\n"
+#~ "For BASSMIDI, you need to download the BASS and BASSMIDI libraries for your OS from https://www.un4seen.com and place them in the frontend's system directory.\n"
+#~ "The libretro driver forwards MIDI to the frontend, in which case you need to configure MIDI output there."
+#~ msgstr ""
+#~ "Ovladač emulace MT-32 používá Munt a vyžaduje odpovídající soubory ROM v systémovém adresáři frontendu.\n"
+#~ "Ovladač SC-55 používá Nuked-SC55 (z DOSBoxu Pure) a vyžaduje soubory ROM z modulu řady Roland SC-55 – ROM1.BIN, ROM2.BIN a soubory WAVEROM – buď v podadresáři SC-55 v systémovém adresáři, nebo v archivu ZIP s názvem SC-55.zip.\n"
+#~ "Pro BASSMIDI je třeba z https://www.un4seen.com stáhnout knihovny BASS a BASSMIDI pro váš operační systém a umístit je do systémového adresáře frontendu.\n"
+#~ "Ovladač libretro předává MIDI frontendu. V takovém případě je třeba ve frontendu nastavit výstup MIDI."
+
+#~ msgctxt "#30690"
+#~ msgid "ALSA"
+#~ msgstr "ALSA"
+
+#~ msgctxt "#30691"
+#~ msgid "BASSMIDI"
+#~ msgstr "BASSMIDI"
+
+#~ msgctxt "#30692"
+#~ msgid "FluidSynth"
+#~ msgstr "FluidSynth"
+
+#~ msgctxt "#30693"
+#~ msgid "MT-32 emulator"
+#~ msgstr "Emulátor MT-32"
+
+#~ msgctxt "#30694"
+#~ msgid "Roland SC-55 (Nuked-SC55)"
+#~ msgstr "Roland SC-55 (Nuked-SC55)"
+
+#~ msgctxt "#30695"
+#~ msgid "libretro"
+#~ msgstr "libretro"
+
+#~ msgctxt "#30696"
+#~ msgid "ALSA MIDI port"
+#~ msgstr "Port MIDI v ALSA"
+
+#~ msgctxt "#30697"
+#~ msgid "ALSA port to send MIDI to."
+#~ msgstr "Port ALSA, na který se má odesílat MIDI."
+
+#~ msgctxt "#30698"
+#~ msgid "Autodetect GS port (use GM if GS is not found)"
+#~ msgstr "Automaticky rozpoznat port GS (použít GM, pokud se GS nenajde)"
+
+#~ msgctxt "#30699"
+#~ msgid "Autodetect GM port"
+#~ msgstr "Automaticky rozpoznat port GM"
+
+#~ msgctxt "#30700"
+#~ msgid "Autodetect MT-32 port"
+#~ msgstr "Automaticky rozpoznat port MT-32"
+
+#~ msgctxt "#30701"
+#~ msgid "Autodetect XG port"
+#~ msgstr "Automaticky rozpoznat port XG"
+
+#~ msgctxt "#30702"
+#~ msgid "Autodetect GM2 port"
+#~ msgstr "Automaticky rozpoznat port GM2"
+
+#~ msgctxt "#30703"
+#~ msgid "BASSMIDI soundfont"
+#~ msgstr "Zvuková banka pro BASSMIDI"
+
+#~ msgctxt "#30704"
+#~ msgid "Soundfonts are looked for in the \"soundfonts\" directory inside the frontend's system directory. Supported formats are SF2 and SFZ."
+#~ msgstr "Zvukové banky se hledají v podadresáři „soundfonts“ v systémovém adresáři frontendu. Podporované jsou formáty SF2 a SFZ."
+
+#~ msgctxt "#30705"
+#~ msgid "(no soundfonts found)"
+#~ msgstr "(žádné zvukové banky nebyly nalezeny)"
+
+#~ msgctxt "#30706"
+#~ msgid "BASSMIDI soundfont volume"
+#~ msgstr "Hlasitost SoundFontu v BASSMIDI"
+
+#~ msgctxt "#30707"
+#~ msgid "0.0"
+#~ msgstr "0.0"
+
+#~ msgctxt "#30708"
+#~ msgid "0.1"
+#~ msgstr "0.1"
+
+#~ msgctxt "#30709"
+#~ msgid "0.2"
+#~ msgstr "0.2"
+
+#~ msgctxt "#30710"
+#~ msgid "0.3"
+#~ msgstr "0.3"
+
+#~ msgctxt "#30711"
+#~ msgid "0.4"
+#~ msgstr "0.4"
+
+#~ msgctxt "#30712"
+#~ msgid "0.5"
+#~ msgstr "0.5"
+
+#~ msgctxt "#30713"
+#~ msgid "0.6"
+#~ msgstr "0.6"
+
+#~ msgctxt "#30714"
+#~ msgid "0.7"
+#~ msgstr "0.7"
+
+#~ msgctxt "#30715"
+#~ msgid "0.8"
+#~ msgstr "0.8"
+
+#~ msgctxt "#30716"
+#~ msgid "0.9"
+#~ msgstr "0.9"
+
+#~ msgctxt "#30717"
+#~ msgid "1.0"
+#~ msgstr "1.0"
+
+#~ msgctxt "#30718"
+#~ msgid "1.1"
+#~ msgstr "1.1"
+
+#~ msgctxt "#30719"
+#~ msgid "1.2"
+#~ msgstr "1.2"
+
+#~ msgctxt "#30720"
+#~ msgid "1.3"
+#~ msgstr "1.3"
+
+#~ msgctxt "#30721"
+#~ msgid "1.4"
+#~ msgstr "1.4"
+
+#~ msgctxt "#30722"
+#~ msgid "1.5"
+#~ msgstr "1.5"
+
+#~ msgctxt "#30723"
+#~ msgid "1.6"
+#~ msgstr "1.6"
+
+#~ msgctxt "#30724"
+#~ msgid "1.7"
+#~ msgstr "1.7"
+
+#~ msgctxt "#30725"
+#~ msgid "1.8"
+#~ msgstr "1.8"
+
+#~ msgctxt "#30726"
+#~ msgid "1.9"
+#~ msgstr "1.9"
+
+#~ msgctxt "#30727"
+#~ msgid "2.0"
+#~ msgstr "2.0"
+
+#~ msgctxt "#30728"
+#~ msgid "2.5"
+#~ msgstr "2.5"
+
+#~ msgctxt "#30729"
+#~ msgid "3.0"
+#~ msgstr "3.0"
+
+#~ msgctxt "#30730"
+#~ msgid "3.5"
+#~ msgstr "3.5"
+
+#~ msgctxt "#30731"
+#~ msgid "4.0"
+#~ msgstr "4.0"
+
+#~ msgctxt "#30732"
+#~ msgid "4.5"
+#~ msgstr "4.5"
+
+#~ msgctxt "#30733"
+#~ msgid "5.0"
+#~ msgstr "5.0"
+
+#~ msgctxt "#30734"
+#~ msgid "6.0"
+#~ msgstr "6.0"
+
+#~ msgctxt "#30735"
+#~ msgid "7.0"
+#~ msgstr "7.0"
+
+#~ msgctxt "#30736"
+#~ msgid "8.0"
+#~ msgstr "8.0"
+
+#~ msgctxt "#30737"
+#~ msgid "9.0"
+#~ msgstr "9.0"
+
+#~ msgctxt "#30738"
+#~ msgid "10.0"
+#~ msgstr "10.0"
+
+#~ msgctxt "#30739"
+#~ msgid "BASSMIDI voice count"
+#~ msgstr "Počet hlasů BASSMIDI"
+
+#~ msgctxt "#30740"
+#~ msgid "Maximum number of samples that can play together. This is not the same thing as the maximum number of notes; multiple samples may be played for a single note. "
+#~ msgstr "Maximální počet vzorků, které lze přehrávat současně. Tento limit se liší od maximálního počtu tónů, protože pro jeden tón se může přehrávat více vzorků. "
+
+#~ msgctxt "#30741"
+#~ msgid "140"
+#~ msgstr "140"
+
+#~ msgctxt "#30742"
+#~ msgid "160"
+#~ msgstr "160"
+
+#~ msgctxt "#30743"
+#~ msgid "180"
+#~ msgstr "180"
+
+#~ msgctxt "#30744"
+#~ msgid "350"
+#~ msgstr "350"
+
+#~ msgctxt "#30745"
+#~ msgid "FluidSynth soundfont"
+#~ msgstr "Zvuková banka pro FluidSynth"
+
+#~ msgctxt "#30746"
+#~ msgid "Soundfonts are looked for in the \"soundfonts\" directory inside the frontend's system directory. Supported formats are SF2, SF3, DLS and GIG. SF2 and SF3 are the recommended formats."
+#~ msgstr "Zvukové banky se hledají v adresáři „soundfonts“ uvnitř systémového adresáře frontendu. Podporované formáty jsou SF2, SF3, DLS a GIG. Doporučené formáty jsou SF2 a SF3."
+
+#~ msgctxt "#30747"
+#~ msgid "FluidSynth sample rate"
+#~ msgstr "Vzorkovací frekvence FluidSynthu"
+
+#~ msgctxt "#30748"
+#~ msgid "The sample rate of the audio generated by the synthesizer."
+#~ msgstr "Vzorkovací frekvence zvuku generovaného syntetizérem."
+
+#~ msgctxt "#30749"
+#~ msgid "8kHz"
+#~ msgstr "8 kHz"
+
+#~ msgctxt "#30750"
+#~ msgid "11.025kHz"
+#~ msgstr "11,025 kHz"
+
+#~ msgctxt "#30751"
+#~ msgid "16kHz"
+#~ msgstr "16 kHz"
+
+#~ msgctxt "#30752"
+#~ msgid "22.05kHz"
+#~ msgstr "22,05 kHz"
+
+#~ msgctxt "#30753"
+#~ msgid "32kHz"
+#~ msgstr "32 kHz"
+
+#~ msgctxt "#30754"
+#~ msgid "44.1kHz"
+#~ msgstr "44,1 kHz"
+
+#~ msgctxt "#30755"
+#~ msgid "48kHz"
+#~ msgstr "48 kHz"
+
+#~ msgctxt "#30756"
+#~ msgid "96kHz"
+#~ msgstr "96 kHz"
+
+#~ msgctxt "#30757"
+#~ msgid "FluidSynth volume gain"
+#~ msgstr "Výstupní zesílení FluidSynthu"
+
+#~ msgctxt "#30758"
+#~ msgid "The volume gain is applied to the final output of the synthesizer. Usually this needs to be rather low (0.2-0.5) for most soundfonts to avoid audio clipping and distortion. "
+#~ msgstr "Zesílení se použije na konečný výstup syntetizéru. U většiny souborů SoundFont bývá potřeba nastavit poměrně nízkou hodnotu (0,2–0,5), aby nedocházelo k ořezávání signálu a zkreslení zvuku. "
+
+#~ msgctxt "#30759"
+#~ msgid "FluidSynth polyphony"
+#~ msgstr "Polyfonie FluidSynthu"
+
+#~ msgctxt "#30760"
+#~ msgid "The polyphony defines how many voices can be played in parallel. Higher values are more CPU intensive."
+#~ msgstr "Polyfonie určuje, kolik hlasů může znít současně. Vyšší hodnoty více zatěžují CPU."
+
+#~ msgctxt "#30761"
+#~ msgid "128"
+#~ msgstr "128"
+
+#~ msgctxt "#30762"
+#~ msgid "256"
+#~ msgstr "256"
+
+#~ msgctxt "#30763"
+#~ msgid "384"
+#~ msgstr "384"
+
+#~ msgctxt "#30764"
+#~ msgid "512"
+#~ msgstr "512"
+
+#~ msgctxt "#30765"
+#~ msgid "768"
+#~ msgstr "768"
+
+#~ msgctxt "#30766"
+#~ msgid "1024"
+#~ msgstr "1024"
+
+#~ msgctxt "#30767"
+#~ msgid "1536"
+#~ msgstr "1536"
+
+#~ msgctxt "#30768"
+#~ msgid "2048"
+#~ msgstr "2048"
+
+#~ msgctxt "#30769"
+#~ msgid "3072"
+#~ msgstr "3072"
+
+#~ msgctxt "#30770"
+#~ msgid "4096"
+#~ msgstr "4096"
+
+#~ msgctxt "#30771"
+#~ msgid "FluidSynth CPU cores"
+#~ msgstr "Počet jader CPU pro FluidSynth"
+
+#~ msgctxt "#30772"
+#~ msgid "Sets the number of synthesis CPU cores. If set to a value greater than 1, then additional synthesis threads will be created to take advantage of a multi CPU or CPU core system."
+#~ msgstr "Nastavuje počet jader CPU používaných pro syntézu. Pokud je nastavena hodnota větší než 1, vytvoří se další vlákna pro syntézu, aby bylo možné využít více procesorů nebo více jader CPU."
+
+#~ msgctxt "#30773"
+#~ msgid "FluidSynth enable reverb"
+#~ msgstr "Povolit dozvuk ve FluidSynthu"
+
+#~ msgctxt "#30774"
+#~ msgid "FluidSynth reverb room size"
+#~ msgstr "Velikost místnosti pro dozvuk ve FluidSynthu"
+
+#~ msgctxt "#30775"
+#~ msgid "FluidSynth reverb damping"
+#~ msgstr "Tlumení dozvuku ve FluidSynthu"
+
+#~ msgctxt "#30776"
+#~ msgid "FluidSynth reverb width"
+#~ msgstr "Šířka dozvuku ve FluidSynthu"
+
+#~ msgctxt "#30777"
+#~ msgid "12.0"
+#~ msgstr "12.0"
+
+#~ msgctxt "#30778"
+#~ msgid "14.0"
+#~ msgstr "14.0"
+
+#~ msgctxt "#30779"
+#~ msgid "16.0"
+#~ msgstr "16.0"
+
+#~ msgctxt "#30780"
+#~ msgid "18.0"
+#~ msgstr "18.0"
+
+#~ msgctxt "#30781"
+#~ msgid "20.0"
+#~ msgstr "20.0"
+
+#~ msgctxt "#30782"
+#~ msgid "25.0"
+#~ msgstr "25.0"
+
+#~ msgctxt "#30783"
+#~ msgid "30.0"
+#~ msgstr "30.0"
+
+#~ msgctxt "#30784"
+#~ msgid "35.0"
+#~ msgstr "35.0"
+
+#~ msgctxt "#30785"
+#~ msgid "40.0"
+#~ msgstr "40.0"
+
+#~ msgctxt "#30786"
+#~ msgid "45.0"
+#~ msgstr "45.0"
+
+#~ msgctxt "#30787"
+#~ msgid "50.0"
+#~ msgstr "50.0"
+
+#~ msgctxt "#30788"
+#~ msgid "60.0"
+#~ msgstr "60.0"
+
+#~ msgctxt "#30789"
+#~ msgid "70.0"
+#~ msgstr "70.0"
+
+#~ msgctxt "#30790"
+#~ msgid "80.0"
+#~ msgstr "80.0"
+
+#~ msgctxt "#30791"
+#~ msgid "90.0"
+#~ msgstr "90.0"
+
+#~ msgctxt "#30792"
+#~ msgid "100.0"
+#~ msgstr "100.0"
+
+#~ msgctxt "#30793"
+#~ msgid "FluidSynth reverb level"
+#~ msgstr "Úroveň dozvuku ve FluidSynthu"
+
+#~ msgctxt "#30794"
+#~ msgid "FluidSynth enable chorus"
+#~ msgstr "Povolit efekt chorus ve FluidSynthu"
+
+#~ msgctxt "#30795"
+#~ msgid "FluidSynth chorus voices"
+#~ msgstr "Počet hlasů efektu chorus ve FluidSynthu"
+
+#~ msgctxt "#30796"
+#~ msgid "FluidSynth chorus level"
+#~ msgstr "Úroveň efektu chorus ve FluidSynthu"
+
+#~ msgctxt "#30797"
+#~ msgid "2.2"
+#~ msgstr "2.2"
+
+#~ msgctxt "#30798"
+#~ msgid "2.4"
+#~ msgstr "2.4"
+
+#~ msgctxt "#30799"
+#~ msgid "2.6"
+#~ msgstr "2.6"
+
+#~ msgctxt "#30800"
+#~ msgid "2.8"
+#~ msgstr "2.8"
+
+#~ msgctxt "#30801"
+#~ msgid "5.5"
+#~ msgstr "5.5"
+
+#~ msgctxt "#30802"
+#~ msgid "6.5"
+#~ msgstr "6.5"
+
+#~ msgctxt "#30803"
+#~ msgid "7.5"
+#~ msgstr "7.5"
+
+#~ msgctxt "#30804"
+#~ msgid "8.5"
+#~ msgstr "8.5"
+
+#~ msgctxt "#30805"
+#~ msgid "9.5"
+#~ msgstr "9.5"
+
+#~ msgctxt "#30806"
+#~ msgid "FluidSynth chorus speed"
+#~ msgstr "Rychlost efektu chorus ve FluidSynthu"
+
+#~ msgctxt "#30807"
+#~ msgid "2.1"
+#~ msgstr "2.1"
+
+#~ msgctxt "#30808"
+#~ msgid "2.3"
+#~ msgstr "2.3"
+
+#~ msgctxt "#30809"
+#~ msgid "2.7"
+#~ msgstr "2.7"
+
+#~ msgctxt "#30810"
+#~ msgid "2.9"
+#~ msgstr "2.9"
+
+#~ msgctxt "#30811"
+#~ msgid "3.1"
+#~ msgstr "3.1"
+
+#~ msgctxt "#30812"
+#~ msgid "3.2"
+#~ msgstr "3.2"
+
+#~ msgctxt "#30813"
+#~ msgid "3.3"
+#~ msgstr "3.3"
+
+#~ msgctxt "#30814"
+#~ msgid "3.4"
+#~ msgstr "3.4"
+
+#~ msgctxt "#30815"
+#~ msgid "3.6"
+#~ msgstr "3.6"
+
+#~ msgctxt "#30816"
+#~ msgid "3.7"
+#~ msgstr "3.7"
+
+#~ msgctxt "#30817"
+#~ msgid "3.8"
+#~ msgstr "3.8"
+
+#~ msgctxt "#30818"
+#~ msgid "3.9"
+#~ msgstr "3.9"
+
+#~ msgctxt "#30819"
+#~ msgid "4.1"
+#~ msgstr "4.1"
+
+#~ msgctxt "#30820"
+#~ msgid "4.2"
+#~ msgstr "4.2"
+
+#~ msgctxt "#30821"
+#~ msgid "4.3"
+#~ msgstr "4.3"
+
+#~ msgctxt "#30822"
+#~ msgid "4.4"
+#~ msgstr "4.4"
+
+#~ msgctxt "#30823"
+#~ msgid "4.6"
+#~ msgstr "4.6"
+
+#~ msgctxt "#30824"
+#~ msgid "4.7"
+#~ msgstr "4.7"
+
+#~ msgctxt "#30825"
+#~ msgid "4.8"
+#~ msgstr "4.8"
+
+#~ msgctxt "#30826"
+#~ msgid "4.9"
+#~ msgstr "4.9"
+
+#~ msgctxt "#30827"
+#~ msgid "FluidSynth chorus depth"
+#~ msgstr "Hloubka efektu chorus ve FluidSynthu"
+
+#~ msgctxt "#30828"
+#~ msgid "192"
+#~ msgstr "192"
+
+#~ msgctxt "#30829"
+#~ msgid "224"
+#~ msgstr "224"
+
+#~ msgctxt "#30830"
+#~ msgid "MT-32 hardware type"
+#~ msgstr "Typ hardwaru MT-32"
+
+#~ msgctxt "#30831"
+#~ msgid "Type of MT-32 module to emulate. MT-32 is the older, original model. The CM-32L and LAPC-I are later models that provide some extra instruments not found on the original MT-32. Some games make use of these extra sounds and won't sound correct on the original MT-32."
+#~ msgstr "Typ modulu MT-32, který se má emulovat. MT-32 je starší, původní model. CM-32L a LAPC-I jsou pozdější modely, které nabízejí i nástroje, jež původní MT-32 nemá. Některé hry tyto dodatečné zvuky využívají a na původním MT-32 nebudou znít správně."
+
+#~ msgctxt "#30832"
+#~ msgid "MT-32"
+#~ msgstr "MT-32"
+
+#~ msgctxt "#30833"
+#~ msgid "CM-32L/LAPC-I"
+#~ msgstr "CM-32L/LAPC-I"
+
+#~ msgctxt "#30834"
+#~ msgid "MT-32 reverse stereo channels"
+#~ msgstr "Prohodit stereofonní kanály MT-32"
+
+#~ msgctxt "#30835"
+#~ msgid "MT-32 threaded emulation"
+#~ msgstr "Emulace MT-32 v samostatném vlákně"
+
+#~ msgctxt "#30836"
+#~ msgid "Run MT-32 emulation in its own thread. Improves performance on multi-core CPUs."
+#~ msgstr "Spustí emulaci MT-32 v samostatném vlákně. Zvyšuje výkon na vícejádrových procesorech."
+
+#~ msgctxt "#30837"
+#~ msgid "MT-32 threaded chunk size"
+#~ msgstr "Velikost bloku při emulaci MT-32 ve vlákně"
+
+#~ msgctxt "#30838"
+#~ msgid "Minimum milliseconds of data to render at once. Increasing this value reduces rendering overhead which may improve performance but also increases audio lag."
+#~ msgstr "Udává minimální počet milisekund zvuku, které se vygenerují najednou. Zvýšení hodnoty snižuje režii generování zvuku, což může zvýšit výkon, ale také zvětšuje zpoždění zvuku."
+
+#~ msgctxt "#30839"
+#~ msgid "2ms"
+#~ msgstr "2 ms"
+
+#~ msgctxt "#30840"
+#~ msgid "3ms"
+#~ msgstr "3 ms"
+
+#~ msgctxt "#30841"
+#~ msgid "4ms"
+#~ msgstr "4 ms"
+
+#~ msgctxt "#30842"
+#~ msgid "5ms"
+#~ msgstr "5 ms"
+
+#~ msgctxt "#30843"
+#~ msgid "7ms"
+#~ msgstr "7 ms"
+
+#~ msgctxt "#30844"
+#~ msgid "10ms"
+#~ msgstr "10 ms"
+
+#~ msgctxt "#30845"
+#~ msgid "13ms"
+#~ msgstr "13 ms"
+
+#~ msgctxt "#30846"
+#~ msgid "16ms"
+#~ msgstr "16 ms"
+
+#~ msgctxt "#30847"
+#~ msgid "20ms"
+#~ msgstr "20 ms"
+
+#~ msgctxt "#30848"
+#~ msgid "24ms"
+#~ msgstr "24 ms"
+
+#~ msgctxt "#30849"
+#~ msgid "28ms"
+#~ msgstr "28 ms"
+
+#~ msgctxt "#30850"
+#~ msgid "32ms"
+#~ msgstr "32 ms"
+
+#~ msgctxt "#30851"
+#~ msgid "40ms"
+#~ msgstr "40 ms"
+
+#~ msgctxt "#30852"
+#~ msgid "48ms"
+#~ msgstr "48 ms"
+
+#~ msgctxt "#30853"
+#~ msgid "56ms"
+#~ msgstr "56 ms"
+
+#~ msgctxt "#30854"
+#~ msgid "64ms"
+#~ msgstr "64 ms"
+
+#~ msgctxt "#30855"
+#~ msgid "80ms"
+#~ msgstr "80 ms"
+
+#~ msgctxt "#30856"
+#~ msgid "96ms"
+#~ msgstr "96 ms"
+
+#~ msgctxt "#30857"
+#~ msgid "MT-32 threaded prebuffer size"
+#~ msgstr "Velikost předběžné vyrovnávací paměti při emulaci MT-32 ve vlákně"
+
+#~ msgctxt "#30858"
+#~ msgid "How many milliseconds of data to render ahead. Increasing this value may help to avoid underruns but also increases audio lag. Cannot be set less than or equal to the chunk size value."
+#~ msgstr "Udává, kolik milisekund zvuku se má vygenerovat předem. Zvýšení hodnoty může pomoci zabránit výpadkům způsobeným nedostatkem dat ve vyrovnávací paměti, ale také zvětšuje zpoždění zvuku. Hodnota musí být větší než velikost bloku."
+
+#~ msgctxt "#30859"
+#~ msgid "112ms"
+#~ msgstr "112 ms"
+
+#~ msgctxt "#30860"
+#~ msgid "128ms"
+#~ msgstr "128 ms"
+
+#~ msgctxt "#30861"
+#~ msgid "144ms"
+#~ msgstr "144 ms"
+
+#~ msgctxt "#30862"
+#~ msgid "160ms"
+#~ msgstr "160 ms"
+
+#~ msgctxt "#30863"
+#~ msgid "176ms"
+#~ msgstr "176 ms"
+
+#~ msgctxt "#30864"
+#~ msgid "192ms"
+#~ msgstr "192 ms"
+
+#~ msgctxt "#30865"
+#~ msgid "MT-32 max partials"
+#~ msgstr "Maximální počet zvukových složek MT-32"
+
+#~ msgctxt "#30866"
+#~ msgid "The maximum number of partials playing simultaneously. A value of 32 matches real MT-32 hardware. Lowering this value increases performance at the cost of notes getting cut off sooner. Increasing it allows more notes to stay audible compared to real hardware at the cost of performance."
+#~ msgstr "Maximální počet zvukových složek, které mohou znít současně. Hodnota 32 odpovídá skutečnému hardwaru MT-32. Snížení hodnoty zvyšuje výkon, ale tóny se ukončují dříve. Zvýšení hodnoty umožňuje, aby oproti skutečnému hardwaru zůstalo slyšitelných více tónů, ale snižuje výkon."
+
+#~ msgctxt "#30867"
+#~ msgid "144"
+#~ msgstr "144"
+
+#~ msgctxt "#30868"
+#~ msgid "176"
+#~ msgstr "176"
+
+#~ msgctxt "#30869"
+#~ msgid "MT-32 DAC input emulation mode"
+#~ msgstr "Režim emulace vstupu DAC u MT-32"
+
+#~ msgctxt "#30870"
+#~ msgid ""
+#~ "High quality: Produces samples at double the volume, without tricks. Higher quality than the real devices.\n"
+#~ "Pure: Produces samples that exactly match the bits output from the emulated LA32. Nicer overdrive characteristics than the DAC hacks (it simply clips samples within range.) Much less likely to overdrive than any other mode. Half the volume of any of the other modes.\n"
+#~ "Gen 1: Re-orders the LA32 output bits as in the early generation MT-32.\n"
+#~ "Gen 2: Re-orders the LA32 output bits as in the later generations MT-32 and CM-32Ls."
+#~ msgstr ""
+#~ "Vysoká kvalita: Generuje vzorky s dvojnásobnou hlasitostí bez zvláštních úprav. Nabízí vyšší kvalitu než skutečná zařízení.\n"
+#~ "Čistý: Generuje vzorky, které bitově přesně odpovídají výstupu emulovaného čipu LA32. Při přebuzení se chová lépe než režimy s úpravami pro DAC (hodnoty vzorků jednoduše omezí na povolený rozsah). Pravděpodobnost přebuzení je mnohem nižší než v kterémkoli jiném režimu. Má poloviční hlasitost oproti kterémukoli jinému režimu.\n"
+#~ "1. generace: Mění pořadí výstupních bitů čipu LA32 stejně jako raná generace MT-32.\n"
+#~ "2. generace: Mění pořadí výstupních bitů čipu LA32 stejně jako pozdější verze MT-32 a model CM-32L."
+
+#~ msgctxt "#30871"
+#~ msgid "high quality"
+#~ msgstr "vysoká kvalita"
+
+#~ msgctxt "#30872"
+#~ msgid "pure"
+#~ msgstr "čistý"
+
+#~ msgctxt "#30873"
+#~ msgid "gen 1"
+#~ msgstr "1. generace"
+
+#~ msgctxt "#30874"
+#~ msgid "gen 2"
+#~ msgstr "2. generace"
+
+#~ msgctxt "#30875"
+#~ msgid "MT-32 analog output emulation mode"
+#~ msgstr "Režim emulace analogového výstupu MT-32"
+
+#~ msgctxt "#30876"
+#~ msgid ""
+#~ "Digital: Only digital path is emulated. The output samples correspond to the digital output signal appeared at the DAC entrance. Fastest mode.\n"
+#~ "Coarse: Coarse emulation of LPF circuit. High frequencies are boosted, sample rate remains unchanged. A bit better sounding but also a bit slower.\n"
+#~ "Accurate: Finer emulation of LPF circuit. Output signal is upsampled to 48 kHz to allow emulation of audible mirror spectra above 16 kHz, which is passed through the LPF circuit without significant attenuation. Sounding is closer to the analog output from real hardware but also slower than \"digital\" and \"coarse\".\n"
+#~ "Oversampled: Same as \"accurate\" but the output signal is 2x oversampled, i.e. the output sample rate is 96 kHz. Even slower than all the other modes but better retains highest frequencies while further resampled in DOSBox mixer."
+#~ msgstr ""
+#~ "Digitální: Emuluje se pouze digitální cesta signálu. Výstupní vzorky odpovídají digitálnímu signálu na vstupu DAC. Nejrychlejší režim.\n"
+#~ "Hrubý: Hrubá emulace obvodu dolní propusti (LPF). Vysoké frekvence se zesilují a vzorkovací frekvence zůstává stejná. Zvuk je o něco lepší, zpracování však o něco pomalejší.\n"
+#~ "Přesný: Jemnější emulace obvodu LPF. Vzorkovací frekvence výstupního signálu se zvyšuje na 48 kHz, aby bylo možné emulovat slyšitelné zrcadlové složky spektra nad 16 kHz, které procházejí obvodem LPF bez výrazného útlumu. Zvuk se více blíží analogovému výstupu skutečného hardwaru, zpracování je však pomalejší než v režimech „digitální“ a „hrubý“.\n"
+#~ "S nadvzorkováním: Stejný jako režim „přesný“, ale výstupní signál se nadvzorkuje 2×, tedy na výstupní vzorkovací frekvenci 96 kHz. Je ještě pomalejší než všechny ostatní režimy, ale lépe zachovává nejvyšší frekvence při následném převzorkování ve směšovači DOSBoxu."
+
+#~ msgctxt "#30877"
+#~ msgid "digital"
+#~ msgstr "digitální"
+
+#~ msgctxt "#30878"
+#~ msgid "coarse"
+#~ msgstr "hrubý"
+
+#~ msgctxt "#30879"
+#~ msgid "accurate"
+#~ msgstr "přesný"
+
+#~ msgctxt "#30880"
+#~ msgid "oversampled"
+#~ msgstr "s nadvzorkováním"
+
+#~ msgctxt "#30881"
+#~ msgid "MT-32 reverb mode"
+#~ msgstr "Režim dozvuku MT-32"
+
+#~ msgctxt "#30882"
+#~ msgid "Reverb emulation mode. \"Auto\" will automatically adjust reverb parameters to match the loaded control ROM version."
+#~ msgstr "Režim emulace dozvuku. Automatický režim nastaví parametry dozvuku podle verze načtené řídicí ROM."
+
+#~ msgctxt "#30883"
+#~ msgid "room"
+#~ msgstr "místnost"
+
+#~ msgctxt "#30884"
+#~ msgid "hall"
+#~ msgstr "sál"
+
+#~ msgctxt "#30885"
+#~ msgid "plate"
+#~ msgstr "deska"
+
+#~ msgctxt "#30886"
+#~ msgid "tap delay"
+#~ msgstr "zpoždění s odbočkami"
+
+#~ msgctxt "#30887"
+#~ msgid "MT-32 reverb decay time"
+#~ msgstr "Doba dozvuku MT-32"
+
+#~ msgctxt "#30888"
+#~ msgid "MT-32 reverb level"
+#~ msgstr "Úroveň dozvuku MT-32"
+
+#~ msgctxt "#30889"
+#~ msgid "MT-32 sample rate"
+#~ msgstr "Vzorkovací frekvence MT-32"
+
+#~ msgctxt "#30890"
+#~ msgid "49.716kHz"
+#~ msgstr "49,716 kHz"
+
+#~ msgctxt "#30891"
+#~ msgid "MT-32 resampling quality"
+#~ msgstr "Kvalita převzorkování MT-32"
+
+#~ msgctxt "#30892"
+#~ msgid "fastest"
+#~ msgstr "nejrychlejší"
+
+#~ msgctxt "#30893"
+#~ msgid "good"
+#~ msgstr "dobrá"
+
+#~ msgctxt "#30894"
+#~ msgid "best"
+#~ msgstr "nejlepší"
+
+#~ msgctxt "#30895"
+#~ msgid "MT-32 nice amp ramp"
+#~ msgstr "Plynulé změny amplitudy u MT-32"
+
+#~ msgctxt "#30896"
+#~ msgid "Improves amplitude ramp for sustaining instruments. Quick changes of volume or expression on a MIDI channel may result in amp jumps on real hardware. Enabling this option prevents this from happening. Disabling this options preserves emulation accuracy."
+#~ msgstr "Zajišťuje plynulejší změny amplitudy u nástrojů s drženým tónem. Rychlé změny hlasitosti nebo exprese na kanálu MIDI mohou na skutečném hardwaru způsobit skokové změny amplitudy. Zapnutím této volby se jim předejde. Vypnutím této volby se zachová věrnost emulace."
+
+#~ msgctxt "#30897"
+#~ msgid "Pinhack"
+#~ msgstr "Pinhack"
+
+#~ msgctxt "#30898"
+#~ msgid "Pinhack configuration options. Pinhack is a no-scroll hack for some pinball games."
+#~ msgstr "Nastavení Pinhacku. Pinhack je úprava, která u některých pinballových her umožňuje zobrazení bez posouvání obrazu."
+
+#~ msgctxt "#30899"
+#~ msgid "A hack that allows some pinball games to display the whole table without scrolling. Do not enable this unless you're playing a game that works with it. It will cause severe issues with other games. See https://github.com/DeXteRrBDN/dosbox-pinhack for more information."
+#~ msgstr "Úprava, která u některých pinballových her umožňuje zobrazit celý stůl bez posouvání obrazu. Povolte ji pouze při hraní her, se kterými funguje. U ostatních her způsobí vážné problémy. Další informace najdete na https://github.com/DeXteRrBDN/dosbox-pinhack."
+
+#~ msgctxt "#30900"
+#~ msgid "on"
+#~ msgstr "zapnuto"
+
+#~ msgctxt "#30901"
+#~ msgid "off"
+#~ msgstr "vypnuto"
+
+#~ msgctxt "#30902"
+#~ msgid "Initial mode"
+#~ msgstr "Počáteční režim"
+
+#~ msgctxt "#30903"
+#~ msgid "Whether or not to start with pinhack toggled on or off. It can be toggled on and off at any point with the Insert key."
+#~ msgstr "Určuje, zda bude Pinhack při spuštění zapnutý, nebo vypnutý. Kdykoli ho lze zapnout nebo vypnout klávesou Insert."
+
+#~ msgctxt "#30904"
+#~ msgid "activated"
+#~ msgstr "aktivováno"
+
+#~ msgctxt "#30905"
+#~ msgid "deactivated"
+#~ msgstr "deaktivováno"
+
+#~ msgctxt "#30906"
+#~ msgid "Horizontal trigger range"
+#~ msgstr "Rozsah vodorovného rozlišení pro aktivaci"
+
+#~ msgctxt "#30907"
+#~ msgid "The horizontal resolution range the pinball hack should trigger at. Usually not needed."
+#~ msgstr "Rozsah vodorovného rozlišení, při kterém se má Pinhack aktivovat. Obvykle není potřeba ho nastavovat."
+
+#~ msgctxt "#30908"
+#~ msgid "disabled"
+#~ msgstr "vypnuto"
+
+#~ msgctxt "#30909"
+#~ msgid "300-310"
+#~ msgstr "300-310"
+
+#~ msgctxt "#30910"
+#~ msgid "311-320"
+#~ msgstr "311-320"
+
+#~ msgctxt "#30911"
+#~ msgid "321-330"
+#~ msgstr "321-330"
+
+#~ msgctxt "#30912"
+#~ msgid "331-340"
+#~ msgstr "331-340"
+
+#~ msgctxt "#30913"
+#~ msgid "341-350"
+#~ msgstr "341-350"
+
+#~ msgctxt "#30914"
+#~ msgid "351-360"
+#~ msgstr "351-360"
+
+#~ msgctxt "#30915"
+#~ msgid "361-370"
+#~ msgstr "361-370"
+
+#~ msgctxt "#30916"
+#~ msgid "371-380"
+#~ msgstr "371-380"
+
+#~ msgctxt "#30917"
+#~ msgid "381-390"
+#~ msgstr "381-390"
+
+#~ msgctxt "#30918"
+#~ msgid "391-400"
+#~ msgstr "391-400"
+
+#~ msgctxt "#30919"
+#~ msgid "401-410"
+#~ msgstr "401-410"
+
+#~ msgctxt "#30920"
+#~ msgid "411-420"
+#~ msgstr "411-420"
+
+#~ msgctxt "#30921"
+#~ msgid "421-430"
+#~ msgstr "421-430"
+
+#~ msgctxt "#30922"
+#~ msgid "431-440"
+#~ msgstr "431-440"
+
+#~ msgctxt "#30923"
+#~ msgid "441-450"
+#~ msgstr "441-450"
+
+#~ msgctxt "#30924"
+#~ msgid "451-460"
+#~ msgstr "451-460"
+
+#~ msgctxt "#30925"
+#~ msgid "461-470"
+#~ msgstr "461-470"
+
+#~ msgctxt "#30926"
+#~ msgid "471-480"
+#~ msgstr "471-480"
+
+#~ msgctxt "#30927"
+#~ msgid "481-490"
+#~ msgstr "481-490"
+
+#~ msgctxt "#30928"
+#~ msgid "491-500"
+#~ msgstr "491-500"
+
+#~ msgctxt "#30929"
+#~ msgid "501-510"
+#~ msgstr "501-510"
+
+#~ msgctxt "#30930"
+#~ msgid "511-520"
+#~ msgstr "511-520"
+
+#~ msgctxt "#30931"
+#~ msgid "521-530"
+#~ msgstr "521-530"
+
+#~ msgctxt "#30932"
+#~ msgid "531-540"
+#~ msgstr "531-540"
+
+#~ msgctxt "#30933"
+#~ msgid "541-550"
+#~ msgstr "541-550"
+
+#~ msgctxt "#30934"
+#~ msgid "551-560"
+#~ msgstr "551-560"
+
+#~ msgctxt "#30935"
+#~ msgid "561-570"
+#~ msgstr "561-570"
+
+#~ msgctxt "#30936"
+#~ msgid "571-580"
+#~ msgstr "571-580"
+
+#~ msgctxt "#30937"
+#~ msgid "581-590"
+#~ msgstr "581-590"
+
+#~ msgctxt "#30938"
+#~ msgid "591-600"
+#~ msgstr "591-600"
+
+#~ msgctxt "#30939"
+#~ msgid "601-610"
+#~ msgstr "601-610"
+
+#~ msgctxt "#30940"
+#~ msgid "611-620"
+#~ msgstr "611-620"
+
+#~ msgctxt "#30941"
+#~ msgid "621-630"
+#~ msgstr "621-630"
+
+#~ msgctxt "#30942"
+#~ msgid "631-640"
+#~ msgstr "631-640"
+
+#~ msgctxt "#30943"
+#~ msgid "Vertical trigger range"
+#~ msgstr "Rozsah svislého rozlišení pro aktivaci"
+
+#~ msgctxt "#30944"
+#~ msgid "The vertical resolution range the pinball hack should trigger at."
+#~ msgstr "Rozsah svislého rozlišení, při kterém se má Pinhack aktivovat."
+
+#~ msgctxt "#30945"
+#~ msgid "200-210"
+#~ msgstr "200-210"
+
+#~ msgctxt "#30946"
+#~ msgid "211-220"
+#~ msgstr "211-220"
+
+#~ msgctxt "#30947"
+#~ msgid "221-230"
+#~ msgstr "221-230"
+
+#~ msgctxt "#30948"
+#~ msgid "231-240"
+#~ msgstr "231-240"
+
+#~ msgctxt "#30949"
+#~ msgid "241-250"
+#~ msgstr "241-250"
+
+#~ msgctxt "#30950"
+#~ msgid "251-260"
+#~ msgstr "251-260"
+
+#~ msgctxt "#30951"
+#~ msgid "261-270"
+#~ msgstr "261-270"
+
+#~ msgctxt "#30952"
+#~ msgid "271-280"
+#~ msgstr "271-280"
+
+#~ msgctxt "#30953"
+#~ msgid "281-290"
+#~ msgstr "281-290"
+
+#~ msgctxt "#30954"
+#~ msgid "291-300"
+#~ msgstr "291-300"
+
+#~ msgctxt "#30955"
+#~ msgid "301-310"
+#~ msgstr "301-310"
+
+#~ msgctxt "#30956"
+#~ msgid "Coarse expand height"
+#~ msgstr "Hrubé nastavení cílové výšky obrazu"
+
+#~ msgctxt "#30957"
+#~ msgid "The coarse vertical resolution to expand the game to. You need the correct value for each individual game."
+#~ msgstr "Hrubá hodnota svislého rozlišení, na které se má obraz hry zvětšit. Pro každou hru je potřeba zvolit správnou hodnotu."
+
+#~ msgctxt "#30958"
+#~ msgid "Fine expand height"
+#~ msgstr "Jemné nastavení cílové výšky obrazu"
+
+#~ msgctxt "#30959"
+#~ msgid "Combine this with the coarse expand height to get a final value. For example setting coarse to 600 and fine to 9 will result in an expand height of 609 (Pinball Fantasies)."
+#~ msgstr "Přičtením této hodnoty k hrubému nastavení cílové výšky obrazu získáte výslednou výšku. Například při hrubém nastavení 600 a jemném nastavení 9 bude výsledná výška 609 (Pinball Fantasies)."
+
+#~ msgctxt "#30960"
+#~ msgid "Logging"
+#~ msgstr "Protokolování"
+
+#~ msgctxt "#30961"
+#~ msgid "Event logging."
+#~ msgstr "Záznam událostí."
+
+#~ msgctxt "#30962"
+#~ msgid "Output method"
+#~ msgstr "Způsob výstupu"
+
+#~ msgctxt "#30963"
+#~ msgid "Where to send log output. \"Frontend\" will send it to the frontend, while \"stdout/stderr\" will print it to standard output or standard error (warnings and errors go to stderr, debug and informational messages to stdout.)"
+#~ msgstr "Určuje, kam se bude odesílat výstup protokolu. Volba „frontend“ jej předá frontendu, zatímco volba „stdout/stderr“ jej vypíše na standardní výstup nebo standardní chybový výstup (varování a chyby se vypisují na stderr, ladicí a informační zprávy na stdout)."
+
+#~ msgctxt "#30964"
+#~ msgid "frontend"
+#~ msgstr "frontend"
+
+#~ msgctxt "#30965"
+#~ msgid "stdout/stderr"
+#~ msgstr "stdout/stderr"
+
+#~ msgctxt "#30966"
+#~ msgid "Verbosity level"
+#~ msgstr "Úroveň podrobnosti protokolu"
+
+#~ msgctxt "#30967"
+#~ msgid "debug"
+#~ msgstr "ladění"
+
+#~ msgctxt "#30968"
+#~ msgid "info"
+#~ msgstr "informace"
+
+#~ msgctxt "#30969"
+#~ msgid "warnings"
+#~ msgstr "varování"
+
+#~ msgctxt "#30970"
+#~ msgid "errors"
+#~ msgstr "chyby"
 
 #~ msgctxt "#30001"
 #~ msgid "Enable core-options"
