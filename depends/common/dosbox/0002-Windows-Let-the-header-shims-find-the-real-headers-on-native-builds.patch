@@ -1,0 +1,89 @@
+From 136993e56dd10ceb6f91edd4bb4a5cca5a5f93b6 Mon Sep 17 00:00:00 2001
+From: Chris <meischris39@hotmail.com>
+Date: Sun, 20 Dec 2026 10:01:59 +0000
+Subject: [PATCH] Windows: Let the header shims find the real headers on native
+ builds
+
+The shims in libretro/win/include give MinGW's lowercase headers the
+names the sources use. On a native Windows build the file system ignores
+case, so Windows.h finds itself again for <windows.h> and recurses until
+GCC stops at its include depth. #include_next starts the search after
+the shim's own directory, which works on both.
+---
+ libretro/win/include/Commdlg.h  | 2 +-
+ libretro/win/include/Shellapi.h | 2 +-
+ libretro/win/include/ShlObj.h   | 2 +-
+ libretro/win/include/Shlwapi.h  | 2 +-
+ libretro/win/include/TCHAR.h    | 2 +-
+ libretro/win/include/Unknwn.h   | 2 +-
+ libretro/win/include/Windows.h  | 2 +-
+ libretro/win/include/Winsock2.h | 2 +-
+ 8 files changed, 8 insertions(+), 8 deletions(-)
+
+diff --git a/libretro/win/include/Commdlg.h b/libretro/win/include/Commdlg.h
+index 988bf56..ab976d2 100644
+--- a/libretro/win/include/Commdlg.h
++++ b/libretro/win/include/Commdlg.h
+@@ -1,2 +1,2 @@
+ /* MinGW: lowercase header */
+-#include <commdlg.h>
++#include_next <commdlg.h>
+diff --git a/libretro/win/include/Shellapi.h b/libretro/win/include/Shellapi.h
+index 8ed35d3..0cae75c 100644
+--- a/libretro/win/include/Shellapi.h
++++ b/libretro/win/include/Shellapi.h
+@@ -1,2 +1,2 @@
+ /* MinGW: lowercase header */
+-#include <shellapi.h>
++#include_next <shellapi.h>
+diff --git a/libretro/win/include/ShlObj.h b/libretro/win/include/ShlObj.h
+index 910d4fb..a475563 100644
+--- a/libretro/win/include/ShlObj.h
++++ b/libretro/win/include/ShlObj.h
+@@ -1,2 +1,2 @@
+ /* MinGW: lowercase header */
+-#include <shlobj.h>
++#include_next <shlobj.h>
+diff --git a/libretro/win/include/Shlwapi.h b/libretro/win/include/Shlwapi.h
+index b0a5562..91ea356 100644
+--- a/libretro/win/include/Shlwapi.h
++++ b/libretro/win/include/Shlwapi.h
+@@ -1,2 +1,2 @@
+ /* MinGW: lowercase header */
+-#include <shlwapi.h>
++#include_next <shlwapi.h>
+diff --git a/libretro/win/include/TCHAR.h b/libretro/win/include/TCHAR.h
+index 6ba2474..a58a10f 100644
+--- a/libretro/win/include/TCHAR.h
++++ b/libretro/win/include/TCHAR.h
+@@ -1,2 +1,2 @@
+ /* MinGW: lowercase header */
+-#include <tchar.h>
++#include_next <tchar.h>
+diff --git a/libretro/win/include/Unknwn.h b/libretro/win/include/Unknwn.h
+index bf80d80..6232e47 100644
+--- a/libretro/win/include/Unknwn.h
++++ b/libretro/win/include/Unknwn.h
+@@ -1,2 +1,2 @@
+ /* MinGW: lowercase header */
+-#include <unknwn.h>
++#include_next <unknwn.h>
+diff --git a/libretro/win/include/Windows.h b/libretro/win/include/Windows.h
+index 7347048..921dccd 100644
+--- a/libretro/win/include/Windows.h
++++ b/libretro/win/include/Windows.h
+@@ -1,2 +1,2 @@
+ /* MinGW: lowercase header */
+-#include <windows.h>
++#include_next <windows.h>
+diff --git a/libretro/win/include/Winsock2.h b/libretro/win/include/Winsock2.h
+index a3b400a..e6bf824 100644
+--- a/libretro/win/include/Winsock2.h
++++ b/libretro/win/include/Winsock2.h
+@@ -1,2 +1,2 @@
+ /* MinGW: lowercase header */
+-#include <winsock2.h>
++#include_next <winsock2.h>
+-- 
+2.53.0
+
