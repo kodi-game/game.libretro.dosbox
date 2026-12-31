@@ -23,6 +23,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">DOS (DOSBox-X)</summary>
 		<summary lang="cs_CZ">DOS (DOSBox)</summary>
 		<summary lang="da_DK">DOS (DOSBox)</summary>
 		<summary lang="en_GB">DOS (DOSBox-X)</summary>
@@ -32,6 +33,7 @@
 		<summary lang="ru_RU">DOS (DOSBox)</summary>
 		<summary lang="sv_SE">DOS (DOSBox)</summary>
 		<summary lang="zh_CN">DOS (DOSBox)</summary>
+		<description lang="ca_ES">DOSBox emula un ordinador compatible amb l&apos;IBM PC que executa MS-DOS.[CR][CR]DOSBox es pot configurar per executar una gran varietat de jocs de DOS, des dels clàssics de CGA/Tandy/PCjr fins als jocs de l&apos;època del Quake.</description>
 		<description lang="cs_CZ">DOSBox emuluje počítač kompatibilní s IBM PC se systémem MS-DOS.[CR][CR]DOSBox lze nakonfigurovat pro spouštění široké škály her pro DOS, od klasik pro CGA/Tandy/PCjr až po hry z éry Quake.</description>
 		<description lang="da_DK">DOSBox emulerer en IBM PC-kompatibel computer, der kører MS-DOS.[CR][CR]DOSBox kan konfigureres til at køre en bred vifte af DOS-spil, fra CGA/Tandy/PCjr-klassikere op til spil fra Quake-æraen.</description>
 		<description lang="de_DE">DOSBox emuliert einen IBM-PC-kompatiblen Computer, auf dem MS-DOS ausgeführt wird.[CR][CR]DOSBox kann so konfiguriert werden, dass eine große Auswahl an DOS-Spielen läuft, von CGA/Tandy/PCjr-Klassikern bis hin zu Spielen aus der Ära von Quake.</description>
